@@ -8,9 +8,10 @@
       "nexus-hr-controleur-de-gestion-junior-nice",
       "emerson-audit-conseil-consultant-tresorerie-paris",
       "ingeniance-analyste-flux-cash-management-paris",
-      "alten-tresorier-middle-office-boulogne-billancourt"
+      "alten-tresorier-middle-office-boulogne-billancourt",
+      "credit-agricole-immobilier-controleur-de-gestion-facturation-asnieres-sur-seine"
     ],
-    "resume": "4 nouvelles offres vérifiées selon les critères élargis (30 jours) : Île-de-France 1 (Emerson Audit & Conseil), Côte d'Azur 2 (Michael Page et Nexus HR, Nice), autres régions 1 (La Maison des Charcutiers, Mordelles). Les autres pistes exigeaient 3 ans ou plus, n'étaient pas des CDI ou dépassaient 30 jours.",
+    "resume": "7 nouvelles offres vérifiées aujourd'hui (critères sur 30 jours) : Île-de-France 4 (Emerson Audit & Conseil, Ingéniance, Alten, Crédit Agricole Immobilier), Côte d'Azur 2 (Michael Page et Nexus HR, Nice), autres régions 1 (La Maison des Charcutiers). Le dernier passage complémentaire, hors Hellowork, a ajouté Crédit Agricole Immobilier.",
     "sources": [
       "Apec",
       "France Travail",
@@ -46,7 +47,14 @@
       "Consort Group",
       "JuniorJobFinance",
       "Offre-emploi-comptable.fr",
-      "Freehire (agrégateur)"
+      "Freehire (agrégateur)",
+      "Robert Half",
+      "Utsit",
+      "Crédit Agricole (groupecreditagricole.jobs)",
+      "Groupe BPCE",
+      "Kyriba / éditeurs TMS",
+      "Job Banque",
+      "ZipRecruiter"
     ]
   },
   "historique": [
@@ -79,6 +87,11 @@
       "date": "2026-12-15",
       "nouvelles": 2,
       "note": "Recherche directe sur l'Apec (navigateur) : Ingéniance et Alten ajoutées."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 1,
+      "note": "Passage complémentaire lancé manuellement, centré sur les sources autres que Hellowork : 1 nouvelle offre vérifiée (Île-de-France : 1 – Crédit Agricole Immobilier, Asnières-sur-Seine). 28 sources consultées."
     }
   ],
   "offres": [
@@ -441,6 +454,24 @@
       "source": "Apec (via Hellowork)",
       "premiere_detection": "2026-12-15",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Trésorier Middle Office F/H (CDI) – Boulogne-Billancourt\n\nMadame, Monsieur,\n\nConstruire des prévisions de trésorerie, gérer les paiements et la relation bancaire, puis contribuer au middle office d'une direction de la trésorerie et des financements internationale : votre poste réunit précisément ce que j'ai pratiqué et ce que je souhaite approfondir au sein du Groupe Alten.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai acquis environ deux ans d'expérience opérationnelle en finance d'entreprise dans le groupe Bouygues, dont une année en apprentissage. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion. J'ai ensuite consacré un an d'alternance à la trésorerie front office de Bouygues Construction : positionnement quotidien, cash pooling, prévisions, paiements et relation bancaire, avec SAP trésorerie, KTP, SWIFT et EBICS.\n\nJe peux ainsi prendre en charge rapidement l'exécution des opérations de trésorerie sur votre périmètre, la construction des prévisionnels et le reporting. Je souhaite aussi m'investir dans les activités de middle office : garanties bancaires, suivi des frais bancaires, financement intra-groupe et risque de change. Utilisateur quotidien d'Excel avancé et de Power BI, je m'intéresse aussi à l'usage de l'IA pour automatiser les tâches répétitives. Je suis prêt à monter rapidement en compétence sur Kyriba.\n\nÀ l'aise en anglais, rigoureux et doté d'un vrai goût pour l'opérationnel, je serais heureux d'accompagner le déploiement de votre modèle de trésorerie à l'international.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "credit-agricole-immobilier-controleur-de-gestion-facturation-asnieres-sur-seine",
+      "intitule": "Contrôleur de gestion & facturation H/F",
+      "entreprise": "Crédit Agricole Immobilier (groupe Crédit Agricole S.A.)",
+      "ville": "Asnières-sur-Seine",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-03",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "Niveau 0 à 2 ans ; « expérience significative en contrôle de gestion, idéalement dans l'immobilier d'exploitation » (sans durée chiffrée) ; Bac+5",
+      "missions": "Suivi de la facturation d'un portefeuille, des impayés et des écarts ; collecte et analyse des données pour les prévisions budgétaires ; contrôle des résultats comptables et analytiques ; reporting trimestriel, notes de synthèse pour le métier et le groupe, suivi des KPI.",
+      "pertinence": "Contrôle de gestion immobilier en Île-de-France, dans la continuité du stage en contrôle de gestion chez Bouygues Immobilier ; à noter : volet facturation et l'annonce souhaite une expérience « significative », à évaluer.",
+      "lien": "https://freehire.me/jobs/controleur-de-gestion-facturation-h-f-credit-agricole-s-a-r3l3bo7y",
+      "source": "Freehire (annonce Talentsoft du groupe Crédit Agricole, réf. 2026-116568), repérée via JuniorJobFinance",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de gestion & facturation H/F (CDI) – Asnières-sur-Seine\n\nMadame, Monsieur,\n\nÊtre à la fois garant de la fiabilité des chiffres et partenaire des équipes opérationnelles dans le secteur immobilier : c'est ce double rôle, au cœur de votre poste de Contrôleur de gestion & facturation chez Crédit Agricole Immobilier, qui me donne envie de vous rejoindre.\n\nDiplômé du Programme Grande École de Grenoble École de Management (majeure Finance d'entreprise), je connais déjà l'immobilier côté finance. Chez Bouygues Immobilier, j'ai passé six mois en contrôle de gestion, à suivre les budgets, analyser les écarts et préparer des reportings pour les opérationnels, après six mois en trésorerie et financements (cash management). J'ai complété ce parcours par une alternance d'un an en Cash Management / Trésorerie Front Office chez Bouygues Construction, où j'ai notamment construit des prévisions de trésorerie.\n\nLes missions que vous décrivez s'inscrivent dans la continuité de ces expériences : suivre la facturation d'un portefeuille, les impayés et les écarts, collecter et analyser les données chiffrées pour établir les prévisions budgétaires, contrôler les résultats comptables et analytiques, et produire le reporting trimestriel ainsi que les notes de synthèse destinées au métier et au groupe. Excel avancé et Power BI me permettront de suivre vos KPI avec rigueur et de les rendre lisibles pour les opérationnels.\n\nRejoindre une filiale immobilière d'un grand groupe bancaire, en Île-de-France, est pour moi l'occasion d'approfondir le contrôle de gestion immobilier dans un cadre exigeant et structuré.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }
