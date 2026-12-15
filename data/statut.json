@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T16:21:11+01:00",
-  "maj": "2026-12-15T16:24:33+01:00",
+  "maj": "2026-12-15T16:25:29+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 4/8 : cabinets et plateformes (Hellowork, France Travail) – trésorerie et contrôle de gestion",
-  "etapes_faites": 3,
+  "etape": "Étape 5/8 : grands groupes, banques et cabinets (contrôle de gestion IDF)",
+  "etapes_faites": 4,
   "etapes_total": 8,
   "sources_faites": [
     "Kering (site carrières)",
@@ -16,9 +16,11 @@
     "Indeed",
     "Welcome to the Jungle",
     "France Travail",
-    "Apec (fiches métiers, recherche ciblée)"
+    "Apec (fiches métiers, recherche ciblée)",
+    "Michael Page",
+    "Galeries Lafayette, Saint-Gobain, MACSF, Segula (via Hellowork)"
   ],
-  "offres_trouvees": 2,
+  "offres_trouvees": 4,
   "journal": [
     {
       "heure": "13:50",
@@ -91,6 +93,10 @@
     {
       "heure": "16:24",
       "texte": "Welcome to the Jungle / France Travail / Apec : 20 pistes (Team Vitality, Crédit Logement, BRED, Kering Analyste financier, Dassault, Fed Finance Le Cannet, Hays Grasse, Mayer Mougins…), 0 retenue de plus (annonces closes, > 30 j ou fiches sans descriptif vérifiable)"
+    },
+    {
+      "heure": "16:25",
+      "texte": "Hellowork contrôle de gestion Paris / Hauts-de-Seine : 14 annonces ouvertes, 2 retenues (Michael Page Puteaux énergie, Michael Page Paris Maintenance & Exploitation) ; écartées : Galeries Lafayette (2-3 ans), Segula, MACSF, Saint-Gobain, Sinclair, SO'Focus, Unis-Cité…"
     }
   ]
 }
