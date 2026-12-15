@@ -2,7 +2,9 @@
   "derniere_mise_a_jour": "2026-12-15",
   "dernier_passage": {
     "date": "2026-12-15",
-    "nouvelles_offres": [],
+    "nouvelles_offres": [
+      "oderis-consultant-junior-cfo-advisory-paris"
+    ],
     "resume": "15 offres retirées car elles exigeaient au moins 2 ans d'expérience. 9 offres conservées, chacune avec sa lettre de motivation."
   },
   "historique": [
@@ -184,6 +186,24 @@
       "source": "Hellowork",
       "premiere_detection": "2026-12-15",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Trésorier Front Office H/F (CDI) – Ronchin\n\nMadame, Monsieur,\n\nLa trésorerie front office est le métier que j'ai choisi et exercé pendant un an en alternance chez Bouygues Construction. Votre offre de Trésorier Front Office correspond donc directement à mon projet professionnel.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai suivi au quotidien la liquidité d'un grand groupe. J'ai participé au positionnement de trésorerie, au cash pooling, aux prévisions et au suivi des indicateurs, et je me suis familiarisé avec les placements et la gestion des risques financiers. J'ai utilisé SAP trésorerie, KTP, SWIFT et EBICS. Chez Bouygues Immobilier, six mois en trésorerie et financements (cash management) puis six mois en contrôle de gestion m'ont donné une vision globale du lien entre performance opérationnelle et trésorerie.\n\nJe souhaite contribuer au pilotage de la trésorerie et de ses indicateurs, au suivi des financements et des placements, ainsi qu'à l'analyse des risques et des stratégies de couverture. Excel avancé et Power BI me permettent de produire rapidement des analyses et des tableaux de bord fiables pour la direction financière.\n\nRigoureux, réactif et à l'aise dans les échanges avec les banques, je souhaite rejoindre une équipe où je pourrai m'investir durablement. Mobile, je suis prêt à m'installer dans la métropole lilloise.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "oderis-consultant-junior-cfo-advisory-paris",
+      "intitule": "Consultant(e) Junior CFO Advisory",
+      "entreprise": "Oderis",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Transformation / Systèmes / Conseil",
+      "date_publication": "2026-12-07",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "Aucune durée exigée : stage ou première expérience en audit, contrôle de gestion, TS, M&A…",
+      "missions": "Projets de transformation finance pour des clients : diagnostic de la fonction finance, processus de clôture et fast close, organisation et outils de pilotage, reporting financier ; analyse des données financières et des KPI ; appui en contrôle de gestion et analyse financière.",
+      "pertinence": "Conseil en transformation finance ouvert aux jeunes diplômés avec stage en contrôle de gestion ; valorise l'expérience de direction financière chez Bouygues et Power BI.",
+      "lien": "https://www.welcometothejungle.com/fr/companies/oderis/jobs/consultant-junior-cfo-advisory_paris",
+      "source": "Welcome to the Jungle",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant(e) Junior CFO Advisory (CDI) – Paris\n\nMadame, Monsieur,\n\nAider des directions financières à mieux piloter leur activité grâce à des processus plus rapides et des outils de reporting fiables : c'est ce qui me motive dans le conseil en transformation finance. Votre poste de Consultant Junior CFO Advisory au sein du département Business Performance d'Oderis correspond exactement à ce projet.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai vu de l'intérieur comment fonctionne la direction financière d'un grand groupe. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion, à suivre les budgets, analyser les écarts et préparer des reportings. J'ai ensuite consacré un an d'alternance à la trésorerie front office de Bouygues Construction, avec SAP trésorerie, KTP, SWIFT et EBICS.\n\nCette expérience « côté client » est un atout pour vos missions : diagnostiquer une fonction finance, repenser les processus de clôture et de fast close, construire des outils de pilotage et de reporting, et analyser les KPI financiers et opérationnels. Mon aisance sur Excel avancé et Power BI me permettra de produire rapidement des analyses et des tableaux de bord utiles aux dirigeants.\n\nLa culture entrepreneuriale d'Oderis et la diversité de ses clients sont pour moi le cadre idéal pour développer rapidement une posture de conseil exigeante.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }
