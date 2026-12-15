@@ -2,29 +2,30 @@
   "derniere_mise_a_jour": "2026-12-15",
   "dernier_passage": {
     "date": "2026-12-15",
-    "nouvelles_offres": [],
-    "resume": "Passage de 16 h (20 sources, navigateur indisponible : recherche web et pages d'origine). Aucune nouvelle offre vérifiée. Une trentaine de pistes IDF et Côte d'Azur examinées, toutes écartées (3 ans ou plus exigés dans le texte, 2 ans sans mention d'alternance, intérim/CDD, ou publication de plus de 30 jours).",
+    "nouvelles_offres": [
+      "pro-seniors-analyste-m-a-corporate-development-rueil-malmaison",
+      "fed-finance-analyste-asset-management-real-estate-paris",
+      "michael-page-controleur-de-gestion-puteaux",
+      "michael-page-controleur-de-gestion-direction-maintenance-exploitation-paris"
+    ],
+    "resume": "Passage manuel de 16 h (« Autres métiers de la finance » en priorité, 16 sources) : 4 nouvelles offres vérifiées, toutes en Île-de-France – Autres métiers de la finance 2 (Pro Seniors Analyste M&A, Fed Finance Analyste Asset Management Real Estate), Finance d'entreprise 2 (Michael Page Puteaux, Michael Page Maintenance & Exploitation). Côte d'Azur : rien de nouveau. Pistes Kering, Pluxee et Saint Laurent écartées (closes ou expérience trop élevée) ; Transdev introuvable.",
     "sources": [
-      "Apec (pages non accessibles hors navigateur, recherche ciblée)",
+      "Apec (recherche ciblée, navigateur indisponible)",
       "France Travail",
       "Hellowork",
       "Indeed",
       "Glassdoor",
       "LinkedIn Jobs (page non accessible)",
       "Welcome to the Jungle",
-      "Meteojob",
       "Jooble",
       "Freehire",
-      "ZipRecruiter",
-      "AFTE",
-      "eFinancialCareers",
+      "Catwalks",
+      "Builtin",
       "Michael Page",
       "Fed Finance",
-      "Hays",
-      "Sinclair Ressources / Ec-Rh / Adsearch (via Hellowork)",
-      "Sites carrières : Thales, SANEF, Klépierre, InVivo, DIOT-SIACI, Pennylane (Ashby), Swan (Teamtailor), Indosuez Wealth Management, Banque Populaire Rives de Paris, Caisse d'Epargne IDF, CASDEN, Crédit Agricole CIB, Icade",
-      "Conseil : Deloitte, EY, Forvis Mazars, Sia Partners, Accenture, BDO, UTSIT",
-      "Côte d'Azur / Monaco : France Travail Nice, JobMonaco, Monaco-emplois, Michael Page Monaco, Eau d'Azur"
+      "Sites carrières : Kering, Pluxee (Workday), Saint Laurent, Transdev (introuvable), Virbac, Galeries Lafayette, Saint-Gobain, MACSF, Segula, Bouygues Construction, Safran, Vinci Energies",
+      "Banques : Crédit Logement, BRED, Crédit Agricole (via Welcome to the Jungle)",
+      "Côte d'Azur / Monaco : France Travail 06, Hellowork Monaco et PACA, Initiative Nice Côte d'Azur"
     ]
   },
   "historique": [
@@ -77,6 +78,11 @@
       "date": "2026-12-15",
       "nouvelles": 0,
       "note": "Passage de 16 h : aucune nouvelle offre vérifiée (Île-de-France 0, Côte d'Azur 0). 20 sources consultées ; pistes écartées notamment Thales (2 ans sans alternance), Michael Page Cagnes et Biot (5 et 2 ans dans le texte), Swan (publiée le 9/11), Indosuez Monaco (3-5 ans)."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 4,
+      "note": "Passage manuel (priorité « Autres métiers de la finance ») : 4 nouvelles offres vérifiées (Île-de-France : 4, Côte d'Azur : 0). Kering Treasury & Back-Office (15/07, close), Pluxee Treasury Analyst (30/07, 2-4 ans), Saint Laurent Junior FC (ancienne annonce ; l'actuelle EMEA FC exige 5 ans) écartées ; Transdev non retrouvée."
     }
   ],
   "offres": [
@@ -331,6 +337,78 @@
       "source": "Welcome to the Jungle",
       "premiere_detection": "2026-12-15",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Chargé de financement H/F (CDI) – Paris 7e\n\nMadame, Monsieur,\n\nFinancer des bornes de recharge haute puissance couplées au stockage, c'est contribuer concrètement à la transition énergétique. Votre poste de Chargé de financement chez NW rejoint à la fois cet intérêt et la partie financements de mon parcours.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, au contact des banques et du suivi des financements, puis six mois en contrôle de gestion. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie et à la relation bancaire quotidienne.\n\nJe souhaite contribuer à vos financements de projet et corporate : construction des modèles financiers, préparation des documents destinés aux financeurs, instruction et suivi des dossiers, reporting et relations avec les banques partenaires. Mon niveau avancé sur Excel me permet de bâtir des modèles structurés, et ma formation en finance d'entreprise me donne une base pour progresser vite sur la structuration des montages. Je travaille aisément en anglais.\n\nRigoureux, autonome et soigneux à l'écrit, je serais heureux d'accompagner la croissance de NW en France, en Europe et aux États-Unis.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "pro-seniors-analyste-m-a-corporate-development-rueil-malmaison",
+      "intitule": "Analyste M&A - Corporate Development H/F",
+      "entreprise": "Pro Seniors (aide et accompagnement à domicile)",
+      "ville": "Rueil-Malmaison",
+      "region": "Île-de-France",
+      "categorie": "Autres métiers de la finance",
+      "date_publication": "2026-12-10",
+      "date_verifiee": true,
+      "salaire": "38 000 – 39 000 € brut / an",
+      "experience": "En-tête : 0 à 2 ans (débutants acceptés) ; texte : 1 à 3 ans d'expérience, stages et alternances compris ; Bac+5 finance / corporate finance",
+      "missions": "Au sein d'une équipe M&A de deux personnes, aux côtés du Directeur M&A : recherche de cibles, analyse financière et valorisation (modèles, business plans, DCF), exécution des opérations (due diligences, documentation jusqu'au closing), préparation de l'intégration post-acquisition, études d'ouverture d'agences et analyses ad hoc pour la Direction Générale.",
+      "pertinence": "Poste corporate finance junior qui compte explicitement stages et alternances dans l'expérience : l'analyse des flux et des prévisions de trésorerie, le suivi des financements chez Bouygues Immobilier et le contrôle de gestion (business plans, écarts) sont directement mobilisables pour la modélisation et la normalisation de l'EBITDA.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86395237.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste d'Analyste M&A - Corporate Development H/F (CDI) – Rueil-Malmaison\n\nMadame, Monsieur,\n\nAccompagner la croissance externe d'un acteur de l'aide à domicile, c'est participer à un projet qui a un sens concret pour les personnes âgées et leurs familles. Votre poste d'Analyste M&A, au plus près du Directeur M&A, m'attire pour cette raison et pour la variété des opérations qu'il couvre.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie et à la relation bancaire. Le stage en contrôle de gestion m'a appris à construire des budgets, à analyser des écarts et à lire une performance au-delà des chiffres.\n\nJe souhaite contribuer à la recherche de cibles, à l'analyse financière et à la valorisation (business plans, DCF), puis à l'exécution des opérations jusqu'au closing et à la préparation de l'intégration. Mon niveau avancé sur Excel me permet de bâtir des modèles structurés, et ma pratique des prévisions de trésorerie m'aide à apprécier la génération de cash d'une cible. Mon stage en contrôle de gestion m'a aussi habitué à synthétiser des analyses pour la direction.\n\nRigoureux, discret et soigneux à l'écrit, je serais heureux de rejoindre une petite équipe où je pourrai apprendre vite sur des dossiers réels.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "fed-finance-analyste-asset-management-real-estate-paris",
+      "intitule": "Analyste Asset Management - Real Estate H/F",
+      "entreprise": "Fed Finance (pour une société de gestion d'actifs immobiliers non nommée)",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Autres métiers de la finance",
+      "date_publication": "2026-12-11",
+      "date_verifiee": true,
+      "salaire": "48 000 – 50 000 € brut / an + variable",
+      "experience": "1 à 7 ans (en-tête), aucune durée précisée dans le texte ; expérience en audit ou en fonds immobiliers « fortement appréciée » ; Bac+5",
+      "missions": "Analyse des données des immeubles de bureaux et de commerces, modélisation des cash-flows pour les business plans, suivi de la performance et des risques des actifs, participation aux budgets et tableaux de bord, évaluation de l'effet des événements immobiliers sur la valorisation, reporting et présentations pour les Asset Managers.",
+      "pertinence": "Analyse financière immobilière où l'expérience chez Bouygues Immobilier (trésorerie et financements des opérations, contrôle de gestion) et la pratique des prévisions de flux sont de vrais atouts. Point d'attention : la fourchette de salaire suggère un profil déjà opérationnel, et Finasset est souhaité.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86429366.html",
+      "source": "Hellowork (annonce Fed Finance, réf. JO-0222628)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste d'Analyste Asset Management - Real Estate H/F (CDI) – Paris\n\nMadame, Monsieur,\n\nL'immobilier est le fil conducteur de mon parcours : votre poste d'Analyste Asset Management, centré sur la performance d'immeubles de bureaux et de commerces, me permettrait de passer du financement des opérations à la création de valeur sur les actifs.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, au suivi des flux des opérations, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie et à la relation bancaire.\n\nJe souhaite contribuer à l'analyse des données locatives et financières des immeubles, à la modélisation des cash-flows des business plans, au suivi de la performance et des risques, aux budgets et tableaux de bord, ainsi qu'au reporting destiné aux Asset Managers. Mon niveau avancé sur Excel et ma pratique de Power BI m'aident à construire des modèles et des tableaux fiables. Je me formerai rapidement à Finasset et aux spécificités des actifs de bureaux et de commerces.\n\nRigoureux et organisé, je serais heureux de mettre ma connaissance de l'immobilier au service de vos équipes.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "michael-page-controleur-de-gestion-puteaux",
+      "intitule": "Contrôleur de Gestion H/F",
+      "entreprise": "Michael Page (pour un groupe français de l'énergie : distribution, logistique, solutions bas carbone)",
+      "ville": "Puteaux",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-12",
+      "date_verifiee": true,
+      "salaire": "42 000 – 44 000 € brut / an + prime d'environ 10 %",
+      "experience": "0 à 1 an, débutants acceptés ; « une première expérience en alternance ou pas idéalement acquise en contrôle de gestion » ; Bac+5",
+      "missions": "Suivi de la performance financière des Certificats d'Économies d'Énergie et des produits bas carbone, analyse des résultats du département Approvisionnements, élaboration des budgets avec les opérationnels, dossiers d'investissement, business plans et analyses de rentabilité, pilotage financier d'une filiale de logistique pétrolière, comités financiers et reporting mensuel à la holding.",
+      "pertinence": "Contrôle de gestion junior ouvert aux débutants et qui valorise l'alternance : correspond directement au stage en contrôle de gestion chez Bouygues Immobilier (budgets, écarts, reporting) ; Excel avancé et Power BI pour les outils de pilotage.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86449837.html",
+      "source": "Hellowork (annonce Michael Page, réf. JN-102026-7121942)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion H/F (CDI) – Puteaux\n\nMadame, Monsieur,\n\nPiloter la performance d'activités liées aux Certificats d'Économies d'Énergie et aux solutions bas carbone, c'est suivre au plus près la transition énergétique d'un groupe. Votre poste de Contrôleur de Gestion à Puteaux, ouvert aux profils issus de l'alternance, correspond à ce que je souhaite construire.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie et à la relation bancaire. Le stage en contrôle de gestion m'a confié la préparation des budgets, le suivi des réalisations et l'analyse des écarts.\n\nJe souhaite contribuer au suivi de la performance des CEE et des produits bas carbone, à l'analyse des résultats des Approvisionnements, à la construction des budgets avec les opérationnels et aux dossiers d'investissement et business plans. Le pilotage financier de la filiale logistique et la préparation des comités et du reporting à la holding m'intéressent particulièrement. Mon niveau avancé sur Excel et ma pratique de Power BI me permettront d'améliorer les outils de pilotage, et ma culture trésorerie m'aide à relier résultat et cash.\n\nRigoureux, curieux des sujets opérationnels et à l'aise avec des interlocuteurs variés, je serais heureux de rejoindre votre direction financière.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "michael-page-controleur-de-gestion-direction-maintenance-exploitation-paris",
+      "intitule": "Contrôleur de Gestion - Direction Maintenance & Exploitation H/F",
+      "entreprise": "Michael Page (pour une entreprise nationale de projets techniques, non nommée)",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-15",
+      "date_verifiee": true,
+      "salaire": "48 500 – 50 000 € / an",
+      "experience": "En-tête : 0 à 1 an (débutants acceptés) ; texte : « expérience reconnue en contrôle de gestion », sans durée chiffrée",
+      "missions": "Préparation des budgets et des révisions avec les directions opérationnelles, animation du reporting mensuel, contrôle budgétaire et analyse des écarts, tableaux de bord pour la direction, analyse de la performance des activités, projets et frais généraux, suivi des investissements, contribution au pilotage de la masse salariale et amélioration des outils de gestion et du contrôle interne.",
+      "pertinence": "Contrôle de gestion budgétaire auprès d'une direction technique, proche du suivi budgétaire pratiqué chez Bouygues Immobilier ; Power BI et Excel avancé demandés. Point d'attention : le texte évoque une « expérience reconnue » sans durée, alors que l'en-tête accepte les débutants ; publiée aujourd'hui.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86510761.html",
+      "source": "Hellowork (annonce Michael Page, réf. JN-102026-7125708)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion - Direction Maintenance & Exploitation H/F (CDI) – Paris\n\nMadame, Monsieur,\n\nAccompagner une direction Maintenance & Exploitation dans le pilotage de ses budgets, c'est travailler au contact direct des équipes techniques et de leurs projets. Votre poste de Contrôleur de Gestion m'attire pour cette dimension de partenaire des opérationnels.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en contrôle de gestion chez Bouygues Immobilier, à préparer les budgets, suivre les réalisations et analyser les écarts, après six mois en trésorerie et financements (cash management) dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a donné l'habitude des prévisions et des échéances serrées.\n\nJe souhaite contribuer à la préparation des budgets et de leurs révisions avec les directions opérationnelles, au reporting mensuel, au contrôle budgétaire et à l'analyse de la performance des activités, des projets et des frais généraux, ainsi qu'au suivi des investissements et de la masse salariale. Je maîtrise Excel à un niveau avancé et Power BI, que j'utiliserai pour produire des tableaux de bord clairs et faire évoluer les outils de gestion.\n\nRigoureux, analytique et attentif aux besoins de mes interlocuteurs, je serais heureux de mettre cette expérience au service de votre direction financière.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }
