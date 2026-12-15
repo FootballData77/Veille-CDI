@@ -3,13 +3,49 @@
   "dernier_passage": {
     "date": "2026-12-15",
     "nouvelles_offres": [
-      "oderis-consultant-junior-cfo-advisory-paris",
-      "exail-tresorier-saint-germain-en-laye",
-      "adae-controleur-de-gestion-nice",
-      "joubert-france-lacour-controleur-de-gestion-industriel-junior-ambert",
-      "geolith-controleur-de-gestion-junior-schiltigheim"
+      "la-maison-des-charcutiers-controleur-de-gestion-junior-mordelles",
+      "michael-page-controleur-de-gestion-nice",
+      "nexus-hr-controleur-de-gestion-junior-nice",
+      "emerson-audit-conseil-consultant-tresorerie-paris"
     ],
-    "resume": "Critères élargis : offres publiées dans les 30 derniers jours et offres « 2 ans, alternance comprise » acceptées. 4 offres réintégrées avec leur lettre ; nouvelle recherche sur 30 jours à venir."
+    "resume": "4 nouvelles offres vérifiées selon les critères élargis (30 jours) : Île-de-France 1 (Emerson Audit & Conseil), Côte d'Azur 2 (Michael Page et Nexus HR, Nice), autres régions 1 (La Maison des Charcutiers, Mordelles). Les autres pistes exigeaient 3 ans ou plus, n'étaient pas des CDI ou dépassaient 30 jours.",
+    "sources": [
+      "Apec",
+      "France Travail",
+      "LinkedIn Jobs",
+      "Welcome to the Jungle",
+      "Indeed",
+      "Hellowork",
+      "Cadremploi",
+      "JobTeaser",
+      "Meteojob",
+      "Jobijoba",
+      "Glassdoor",
+      "Talent.com",
+      "Wizbii",
+      "AFTE",
+      "eFinancialCareers",
+      "Michael Page",
+      "Page Personnel",
+      "Robert Walters / Walters People",
+      "Hays",
+      "Fed Finance",
+      "Nexus HR (Monaco)",
+      "Jobmonaco",
+      "KPMG Monaco",
+      "Deloitte",
+      "EY",
+      "Forvis Mazars",
+      "Oaklen Consulting",
+      "Crédit Agricole CIB",
+      "Kering",
+      "Transdev",
+      "BDO",
+      "Consort Group",
+      "JuniorJobFinance",
+      "Offre-emploi-comptable.fr",
+      "Freehire (agrégateur)"
+    ]
   },
   "historique": [
     {
@@ -31,6 +67,11 @@
       "date": "2026-12-15",
       "nouvelles": 5,
       "note": "Ajout Oderis (Welcome to the Jungle) ; réintégration de 4 offres « 2 ans alternance comprise » (Exail, ADAE, Joubert-Lacour, Geolith)."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 4,
+      "note": "Veille sur 30 jours : 4 nouvelles offres vérifiées (Île-de-France : 1, Côte d'Azur : 2, autres régions : 1). 35 sources consultées."
     }
   ],
   "offres": [
@@ -285,6 +326,78 @@
       "source": "Hellowork",
       "premiere_detection": "2026-12-15",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur·se de Gestion Junior H/F (CDI) – Schiltigheim\n\nMadame, Monsieur,\n\nContribuer au pilotage d'une entreprise engagée dans la géothermie et le lithium bas carbone est un projet qui fait sens pour moi. Votre poste de Contrôleur de Gestion Junior, ouvert aux profils d'école de commerce dont l'expérience inclut stages et alternance, correspond pleinement à mon parcours.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), je compte deux ans d'expérience en finance au sein du groupe Bouygues. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion : suivi budgétaire, analyse des écarts et des marges par opération, reportings mensuels. J'ai complété ce parcours par un an d'alternance en trésorerie chez Bouygues Construction, centré sur les prévisions.\n\nJe peux prendre part rapidement au budget annuel, aux reforecasts et au reporting mensuel, ainsi qu'à l'analyse des marges, des coûts et de la rentabilité par activité. Excel avancé et Power BI me permettent de produire des analyses fiables et lisibles, et je suis à l'aise pour rédiger des reportings en anglais.\n\nLa croissance de Geolith et ses enjeux de transition énergétique sont un cadre motivant pour débuter. Mobile, je suis prêt à m'installer en Alsace.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "la-maison-des-charcutiers-controleur-de-gestion-junior-mordelles",
+      "intitule": "Contrôleur de Gestion Junior H/F",
+      "entreprise": "La Maison des Charcutiers (groupe Agrial)",
+      "ville": "Mordelles (35)",
+      "region": "Autres régions",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-14",
+      "date_verifiee": true,
+      "salaire": "33 000 – 36 000 € brut/an sur 13 mois",
+      "experience": "Première expérience en contrôle de gestion (premier emploi, alternance ou stage significatif) ; aucune durée minimale ; Bac+2 à Bac+4",
+      "missions": "Au sein de l'équipe centrale de la BU IDV (6 sociétés industrielles, 10 sites) : clôtures mensuelles et analyse des résultats, budget annuel et suivi, fiabilisation des reportings financiers. Analyse de la performance commerciale (volumes, CA, marges, tarifs), suivi des achats, tableaux de bord masse salariale et frais fixes. Projets transverses (Egalim, rationalisation de gamme, contrôle interne).",
+      "pertinence": "Poste junior ouvert aux stages et à l'alternance, qui reprend le contrôle de gestion pratiqué chez Bouygues Immobilier ; Excel et Power BI explicitement demandés.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86486609.html",
+      "source": "Hellowork (aussi sur le site carrières Agrial, réf. 12915)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion Junior H/F (CDI) – Mordelles\n\nMadame, Monsieur,\n\nSuivre la performance de six sociétés industrielles et de dix sites de production, de la marge commerciale aux frais fixes : le périmètre de votre poste de Contrôleur de Gestion Junior au sein de la BU IDV de La Maison des Charcutiers m'attire par sa dimension à la fois industrielle et commerciale.\n\nDiplômé du Programme Grande École de Grenoble École de Management (majeure Finance d'entreprise), j'ai passé un an chez Bouygues Immobilier : six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion, où j'ai participé au suivi budgétaire, à l'analyse des écarts et aux reportings mensuels destinés aux opérationnels. Mon année d'alternance en Cash Management / Trésorerie Front Office chez Bouygues Construction m'a appris à produire des chiffres fiables dans des délais serrés, notamment à travers les prévisions de trésorerie.\n\nJe souhaite mettre ces acquis au service de vos missions : participer aux clôtures mensuelles et à l'analyse des résultats, contribuer au budget annuel et à son suivi, fiabiliser les reportings financiers et analyser la performance commerciale (volumes, chiffre d'affaires, marges, tarifs). Ma maîtrise d'Excel avancé et de Power BI, que vous citez, me permettra aussi de contribuer aux tableaux de bord sur la masse salariale et les frais fixes et à l'amélioration des outils de contrôle de gestion.\n\nLes projets transverses que vous mentionnez, comme Egalim ou la remontée des marges, sont une occasion concrète de comprendre les leviers économiques d'un groupe agroalimentaire coopératif. Ma mobilité n'étant pas restreinte, je suis prêt à m'installer en Ille-et-Vilaine pour rejoindre votre équipe.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "michael-page-controleur-de-gestion-nice",
+      "intitule": "Contrôleur de Gestion H/F",
+      "entreprise": "Michael Page (pour un client)",
+      "ville": "Nice",
+      "region": "Côte d'Azur",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-11-27",
+      "date_verifiee": true,
+      "salaire": "35 000 – 38 000 €/an",
+      "experience": "0 à 1 an, débutants acceptés ; première expérience (alternance comprise) en contrôle de gestion, audit ou analyse financière ; Bac+4/5",
+      "missions": "Préparer les reportings mensuels et fiabiliser les données financières, participer aux budgets et prévisions, analyser les écarts de performance, contribuer à l'amélioration des procédures de clôture et de contrôle.",
+      "pertinence": "CDI ouvert aux débutants sur la Côte d'Azur, en ligne avec le stage en contrôle de gestion chez Bouygues Immobilier ; Excel avancé et Power BI valorisables.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/85932256.html",
+      "source": "Hellowork (aussi sur France Travail)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion H/F (CDI) – Nice\n\nMadame, Monsieur,\n\nFiabiliser les données financières, préparer les reportings mensuels et expliquer les écarts de performance aux équipes : c'est le cœur du poste de Contrôleur de Gestion que vous proposez à Nice, ouvert aux profils en début de carrière, et c'est précisément le métier que je souhaite exercer.\n\nDiplômé du Programme Grande École de Grenoble École de Management (majeure Finance d'entreprise), j'ai effectué six mois en contrôle de gestion chez Bouygues Immobilier : suivi budgétaire, analyse des écarts et préparation des reportings mensuels pour les opérationnels. Ce stage faisait suite à six mois en trésorerie et financements (cash management) dans la même entreprise, et à une alternance d'un an en Cash Management / Trésorerie Front Office chez Bouygues Construction, où j'ai notamment construit des prévisions de trésorerie.\n\nJe peux contribuer rapidement à vos missions : préparer et fiabiliser le reporting mensuel, participer aux budgets et aux prévisions, analyser les écarts entre réalisé et objectifs, et proposer des améliorations des procédures de clôture et de contrôle. Excel avancé et Power BI sont mes outils quotidiens pour produire des analyses fiables et des tableaux de bord lisibles.\n\nTravailler sur la Côte d'Azur, l'une des deux régions que je cible en priorité, est un vrai choix de ma part, et je suis disponible pour m'y installer rapidement.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "nexus-hr-controleur-de-gestion-junior-nice",
+      "intitule": "Contrôleur de Gestion Junior H/F",
+      "entreprise": "Nexus HR (pour la filiale française d'un groupe international)",
+      "ville": "Nice",
+      "region": "Côte d'Azur",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-11-27",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "1 an minimum (en-tête) ; première expérience en contrôle de gestion ou fonction financière, stages et alternances compris ; Bac+4/5",
+      "missions": "Rattaché au Responsable du Contrôle de Gestion : facturation et suivi, contrôle des commissions, reporting mensuel dans l'ERP, analyse des écarts budget/réalisé/forecast, clôtures et certification des comptes, analyse de rentabilité, budget annuel et prévisions trimestrielles, formalisation des procédures.",
+      "pertinence": "Poste junior à Nice qui compte stages et alternance comme expérience ; reprend le suivi budgétaire et les reportings pratiqués chez Bouygues Immobilier.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/85934855.html",
+      "source": "Hellowork (aussi sur France Travail et nexus-hr.mc)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion Junior H/F (CDI) – Nice\n\nMadame, Monsieur,\n\nParticiper au pilotage financier de la filiale française d'un groupe international de référence, au plus près du Responsable du Contrôle de Gestion : votre poste de Contrôleur de Gestion Junior à Nice correspond exactement à l'étape que je souhaite franchir, d'autant qu'il reconnaît les stages et l'alternance comme une première expérience.\n\nDiplômé du Programme Grande École de Grenoble École de Management (majeure Finance d'entreprise), j'ai passé six mois en contrôle de gestion chez Bouygues Immobilier, où j'ai suivi les budgets, analysé les écarts et préparé des reportings mensuels. Auparavant, j'y avais effectué six mois en trésorerie et financements (cash management), après une alternance d'un an en Cash Management / Trésorerie Front Office chez Bouygues Construction, consacrée notamment aux prévisions de trésorerie.\n\nLes missions que vous décrivez me sont familières : produire le reporting mensuel et le saisir dans l'ERP, expliquer les écarts entre budget, réalisé et forecast, participer aux travaux de clôture et à l'analyse de rentabilité, contribuer au budget annuel et aux prévisions trimestrielles. Je suis également prêt à prendre en charge le suivi de la facturation et des commissions ainsi que la formalisation des procédures. Excel avancé et Power BI me permettront de fiabiliser ces analyses.\n\nÉvoluer au sein d'un groupe international tout en m'installant sur la Côte d'Azur, région que je cible en priorité, est une perspective très motivante.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "emerson-audit-conseil-consultant-tresorerie-paris",
+      "intitule": "Consultant Trésorerie H/F",
+      "entreprise": "Emerson Audit & Conseil",
+      "ville": "Paris 8e",
+      "region": "Île-de-France",
+      "categorie": "Transformation / Systèmes / Conseil",
+      "date_publication": "2026-11-28",
+      "date_verifiee": true,
+      "salaire": "44 000 – 58 000 € brut/an",
+      "experience": "1 an (en-tête) ; première expérience réussie en conseil ou en trésorerie d'entreprise",
+      "missions": "Conseil auprès de sociétés cotées et d'ETI : systèmes de gestion de trésorerie, organisation et contrôle interne de la trésorerie, reportings (dont IFRS), gestion des risques de change, de taux et de matières premières, cash management.",
+      "pertinence": "Conseil en trésorerie accessible avec une première expérience ; valorise l'alternance en cash management chez Bouygues Construction (SAP trésorerie, KTP, SWIFT, EBICS, cash pooling).",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/77282736.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant Trésorerie H/F (CDI) – Paris\n\nMadame, Monsieur,\n\nAccompagner des sociétés cotées et des ETI sur leurs systèmes de trésorerie, leur cash management et leur contrôle interne : votre poste de Consultant Trésorerie me permet de mettre une expérience opérationnelle de la trésorerie au service de plusieurs directions financières.\n\nDiplômé du Programme Grande École de Grenoble École de Management (majeure Finance d'entreprise), j'ai passé un an en alternance en Cash Management / Trésorerie Front Office chez Bouygues Construction : suivi des positions bancaires, préparation des paiements, prévisions de trésorerie et mécanismes de cash pooling. J'y ai utilisé le module trésorerie de SAP, KTP et les protocoles de communication bancaire SWIFT et EBICS. J'ai ensuite effectué six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise.\n\nCette expérience côté entreprise me sera utile sur vos missions : analyser l'organisation et le contrôle interne d'une trésorerie, participer au choix et au déploiement de systèmes de gestion de trésorerie, structurer des reportings, y compris IFRS, et optimiser le cash management. Je souhaite aussi approfondir la gestion des risques de change, de taux et de matières premières, que je connais surtout sous l'angle des flux. Excel avancé et Power BI me permettront de produire des diagnostics et des livrables clairs pour vos clients.\n\nRejoindre un cabinet spécialisé, au contact de directions financières variées, est pour moi le meilleur moyen de progresser vite tout en restant au cœur de la trésorerie.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }
