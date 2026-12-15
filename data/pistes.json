@@ -1,13 +1,26 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T23:36:28+01:00",
-  "maj": "2026-12-15T23:36:28+01:00",
+  "maj": "2026-12-15T23:39:40+01:00",
   "fin": null,
   "declencheur": "workflow_dispatch",
-  "etape": "Démarrage du robot",
-  "etapes_faites": 0,
+  "etape": "Interrogation de Welcome to the Jungle",
+  "etapes_faites": 2,
   "etapes_total": 13,
-  "sources": {},
+  "sources": {
+    "LinkedIn": {
+      "requetes": 21,
+      "annonces": 256,
+      "erreurs": 5,
+      "note": "limité (429)"
+    },
+    "Welcome to the Jungle": {
+      "requetes": 21,
+      "annonces": 918,
+      "erreurs": 0,
+      "note": ""
+    }
+  },
   "nouvelles": [],
   "pistes": [
     {
