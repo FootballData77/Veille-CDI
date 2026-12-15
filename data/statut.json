@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T15:58:38+01:00",
-  "maj": "2026-12-15T16:18:37+01:00",
+  "maj": "2026-12-15T16:19:48+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 5/8 : grands groupes et banques",
-  "etapes_faites": 4,
+  "etape": "Étape 6/8 : éditeurs et cabinets de conseil",
+  "etapes_faites": 5,
   "etapes_total": 8,
   "sources_faites": [
     "Apec",
@@ -23,7 +23,8 @@
     "Hays",
     "Meteojob",
     "Robert Walters / Walters People",
-    "Page Personnel"
+    "Page Personnel",
+    "Sites carrières : Thales, SANEF, Indosuez, BPCE, Crédit Agricole CIB, Swan (Teamtailor)"
   ],
   "offres_trouvees": 0,
   "journal": [
@@ -66,6 +67,10 @@
     {
       "heure": "16:18",
       "texte": "Cabinets (Michael Page, Fed Finance, Hays, Sinclair, Ec-Rh, Meteojob) : 9 pistes, 0 retenue (Thales 2 ans sans alternance, SANEF 6 ans, Ec-Rh 4 ans, Michael Page crédit en intérim)"
+    },
+    {
+      "heure": "16:19",
+      "texte": "Grands groupes et banques (Thales, SANEF, Indosuez, BPCE / Banque Populaire, Caisse d'Epargne, Crédit Agricole CIB, Swan) : 0 retenue (2 à 6 ans exigés ou publication > 30 j)"
     }
   ]
 }
