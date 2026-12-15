@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T15:58:38+01:00",
-  "maj": "2026-12-15T16:11:06+01:00",
+  "maj": "2026-12-15T16:12:51+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 3/8 : sites finance spécialisés et AFTE",
-  "etapes_faites": 2,
+  "etape": "Étape 4/8 : cabinets de recrutement",
+  "etapes_faites": 3,
   "etapes_total": 8,
   "sources_faites": [
     "Apec",
@@ -13,7 +13,11 @@
     "Indeed",
     "Glassdoor",
     "Welcome to the Jungle",
-    "LinkedIn Jobs (page non accessible)"
+    "LinkedIn Jobs (page non accessible)",
+    "AFTE",
+    "eFinancialCareers",
+    "Jooble",
+    "Freehire"
   ],
   "offres_trouvees": 0,
   "journal": [
@@ -48,6 +52,10 @@
     {
       "heure": "16:11",
       "texte": "Indeed / Glassdoor / Welcome to the Jungle / LinkedIn (bloqué) : 12 pistes ouvertes (Michael Page Cagnes et Biot, Fed Finance Mougins, Eau d'Azur, Actual Vélizy…), 0 retenue (5 ans ou 3 ans exigés dans le texte)"
+    },
+    {
+      "heure": "16:12",
+      "texte": "AFTE / eFinancialCareers / Jooble / Freehire : 14 pistes (Exail gestionnaire trésorerie, Vinci Energies, Pennylane, BPRP, Caisse d'Epargne, CASDEN, Swan…), 0 retenue (expérience confirmée, intérim ou publication > 30 j)"
     }
   ]
 }
