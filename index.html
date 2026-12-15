@@ -2,245 +2,422 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille CDI – Trésorerie & Finance d'entreprise</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F6FA">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Veille CDI">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<title>Veille CDI</title>
 <style>
   :root{
-    --bg:#f6f7f9; --card:#fff; --ink:#16202c; --muted:#5d6b7a; --line:#e3e7ec;
-    --accent:#0b5cad; --new:#0f8a4b; --warn:#b26a00; --chip:#eef3f9;
+    --bg:#F5F6FA; --card:#FFFFFF; --ink:#111827; --ink2:#4B5563; --muted:#9CA3AF; --line:#ECEEF3;
+    --primary:#3D5AFE; --primary-soft:#EEF1FF; --green:#16A34A; --green-soft:#E8F7EE;
+    --amber:#D97706; --amber-soft:#FEF3E2; --shadow:0 1px 2px rgba(17,24,39,.04),0 4px 16px rgba(17,24,39,.06);
+    --r:18px; --safe-b:env(safe-area-inset-bottom,0px); --safe-t:env(safe-area-inset-top,0px);
   }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#0f141a; --card:#171e26; --ink:#e6ebf0; --muted:#94a3b3; --line:#26303b;
-      --accent:#5aa2ef; --new:#3fc07f; --warn:#e3a33b; --chip:#1f2a36; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
-  header{padding:28px 20px 18px;max-width:1100px;margin:0 auto}
-  h1{margin:0 0 4px;font-size:1.6rem}
-  .sub{color:var(--muted);margin:0}
-  .status{max-width:1100px;margin:0 auto 14px;padding:0 20px}
-  .banner{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px}
-  .banner.none{border-left-color:var(--muted)}
-  .banner strong{display:block}
-  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-  .stat{background:var(--chip);border-radius:8px;padding:6px 10px;font-size:.9rem}
-  .controls{max-width:1100px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
-  .controls input,.controls select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:.95rem}
-  .controls input[type=search]{flex:1;min-width:200px}
-  .controls input[type=checkbox]{width:18px;height:18px;margin:0}
-  .controls label{display:flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted)}
-  main{max-width:1100px;margin:0 auto;padding:0 20px 40px}
-  h2{font-size:1.15rem;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-  h2 .count{color:var(--muted);font-weight:400;font-size:.95rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
-  .card.is-new{border-color:var(--new);box-shadow:0 0 0 1px var(--new) inset}
-  .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
-  .title{font-weight:650;font-size:1.02rem;margin:0}
-  .company{color:var(--muted);font-size:.92rem}
-  .badges{display:flex;gap:6px;flex-wrap:wrap}
-  .b{font-size:.75rem;padding:2px 8px;border-radius:999px;background:var(--chip);white-space:nowrap}
-  .b.new{background:var(--new);color:#fff}
-  .b.warn{background:var(--warn);color:#fff}
-  .meta{font-size:.88rem;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
-  .meta dt{color:var(--muted)} .meta dd{margin:0}
-  details{font-size:.9rem} summary{cursor:pointer;color:var(--accent)}
-  .fit{font-size:.9rem;background:var(--chip);border-radius:8px;padding:8px 10px}
-  .letter pre{white-space:pre-wrap;font-family:inherit;font-size:.88rem;background:var(--chip);border-radius:8px;padding:10px 12px;margin:8px 0}
-  .copy{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 10px;font-size:.85rem}
-  .apply{margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;font-size:.9rem;font-weight:600}
-  .empty{color:var(--muted);font-style:italic}
-  .history li{margin:4px 0}
-  .live{background:var(--card);border:1px solid var(--accent);border-radius:10px;padding:12px 16px;margin-bottom:10px}
-  .live.done{border-color:var(--new)}
-  .live-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .live-time{color:var(--muted);font-size:.85rem;margin-left:auto}
-  .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);animation:pulse 1.2s infinite}
-  .live.done .dot{background:var(--new);animation:none}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-  .live-step{margin:6px 0;font-size:.95rem}
-  .bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden}
-  .bar-fill{height:100%;width:0;background:var(--accent);transition:width .6s}
-  .live.done .bar-fill{background:var(--new)}
-  .live-meta{color:var(--muted);font-size:.85rem;margin-top:6px}
-  .live-log{font-size:.85rem;padding-left:18px;max-height:220px;overflow:auto}
-  footer{max-width:1100px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:.85rem}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  body{padding-bottom:calc(84px + var(--safe-b))}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px}
+
+  /* App bar */
+  .appbar{position:sticky;top:0;z-index:20;background:rgba(245,246,250,.85);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);padding-top:var(--safe-t)}
+  .appbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .appbar h1{font-size:22px;font-weight:750;letter-spacing:-.02em;margin:0}
+  .appbar small{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:1px}
+  .iconbtn{width:40px;height:40px;border-radius:12px;background:var(--card);box-shadow:var(--shadow);display:grid;place-items:center}
+  .iconbtn svg{width:20px;height:20px;stroke:var(--ink2)}
+  .spin svg{animation:rot .8s linear infinite} @keyframes rot{to{transform:rotate(360deg)}}
+
+  /* Live */
+  .live{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px;margin:6px 0 14px;display:none}
+  .live.show{display:block}
+  .live-row{display:flex;align-items:center;gap:10px}
+  .pulse{width:10px;height:10px;border-radius:50%;background:var(--primary);box-shadow:0 0 0 0 rgba(61,90,254,.5);animation:pl 1.6s infinite;flex:none}
+  .live.done .pulse{background:var(--green);animation:none}
+  @keyframes pl{0%{box-shadow:0 0 0 0 rgba(61,90,254,.45)}70%{box-shadow:0 0 0 10px rgba(61,90,254,0)}100%{box-shadow:0 0 0 0 rgba(61,90,254,0)}}
+  .live-title{font-weight:650;font-size:15px;flex:1}
+  .live-pct{font-weight:700;color:var(--primary);font-size:15px}
+  .live.done .live-pct{color:var(--green)}
+  .live-step{color:var(--ink2);font-size:13.5px;margin:6px 0 10px 20px}
+  .bar{height:6px;border-radius:99px;background:var(--primary-soft);overflow:hidden}
+  .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#3D5AFE,#7C8CFF);transition:width .8s ease}
+  .live.done .bar{background:var(--green-soft)} .live.done .bar i{background:var(--green)}
+  .live-meta{color:var(--muted);font-size:12.5px;margin-top:8px}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+  .stat{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:12px 12px 10px;text-align:left}
+  .stat b{display:block;font-size:24px;font-weight:750;letter-spacing:-.02em}
+  .stat span{font-size:12px;color:var(--ink2)}
+  .stat.accent b{color:var(--primary)}
+
+  /* Search & chips */
+  .search{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:0 14px;height:46px;margin-bottom:10px}
+  .search svg{width:18px;height:18px;stroke:var(--muted);flex:none}
+  .search input{border:0;outline:0;flex:1;font-size:16px;background:none;color:var(--ink)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;padding:8px 14px;border-radius:99px;background:var(--card);box-shadow:var(--shadow);font-size:14px;font-weight:550;color:var(--ink2);white-space:nowrap}
+  .chip.on{background:var(--ink);color:#fff}
+  .chip .n{opacity:.6;margin-left:4px;font-weight:500}
+
+  /* List */
+  .section-h{display:flex;align-items:baseline;justify-content:space-between;margin:18px 2px 10px}
+  .section-h h2{font-size:17px;font-weight:700;margin:0;letter-spacing:-.01em}
+  .section-h span{font-size:13px;color:var(--muted)}
+  .card{display:flex;gap:12px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:14px;margin-bottom:10px;width:100%;text-align:left;transition:transform .12s}
+  .card:active{transform:scale(.985)}
+  .logo{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-weight:750;font-size:18px;color:#fff;flex:none}
+  .card-body{flex:1;min-width:0}
+  .card-title{font-weight:650;font-size:15.5px;line-height:1.3;margin:0 0 2px}
+  .card-sub{color:var(--ink2);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .tag{font-size:12px;font-weight:550;padding:4px 8px;border-radius:8px;background:#F3F4F6;color:var(--ink2)}
+  .tag.new{background:var(--primary-soft);color:var(--primary)}
+  .tag.ok{background:var(--green-soft);color:var(--green)}
+  .tag.warn{background:var(--amber-soft);color:var(--amber)}
+  .chev{align-self:center;color:#D1D5DB;flex:none}
+  .empty{text-align:center;color:var(--muted);padding:40px 20px;font-size:14px}
+  .empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+
+  /* Bottom nav */
+  .nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
+  .nav .wrap{display:grid;grid-template-columns:repeat(3,1fr);height:64px}
+  .nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;color:var(--muted);position:relative}
+  .nav button svg{width:24px;height:24px;stroke:currentColor}
+  .nav button.on{color:var(--primary)}
+  .badge{position:absolute;top:8px;left:calc(50% + 6px);background:var(--primary);color:#fff;font-size:10px;font-weight:700;border-radius:99px;padding:1px 6px;min-width:18px}
+
+  /* Sheet */
+  .scrim{position:fixed;inset:0;background:rgba(17,24,39,.35);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+  .scrim.on{opacity:1;pointer-events:auto}
+  .sheet{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-radius:24px 24px 0 0;max-height:92vh;overflow-y:auto;transform:translateY(100%);transition:transform .32s cubic-bezier(.2,.8,.2,1);padding:8px 0 calc(24px + var(--safe-b));box-shadow:0 -8px 40px rgba(17,24,39,.15)}
+  .sheet.on{transform:none}
+  .sheet .wrap{max-width:720px}
+  .grab{width:40px;height:5px;border-radius:9px;background:#E5E7EB;margin:4px auto 14px}
+  .sh-head{display:flex;gap:12px;align-items:center}
+  .sh-head h3{margin:0;font-size:19px;line-height:1.25;letter-spacing:-.01em}
+  .sh-head p{margin:2px 0 0;color:var(--ink2);font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+  .cell{background:#F7F8FB;border-radius:12px;padding:10px 12px}
+  .cell small{display:block;color:var(--muted);font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+  .cell div{font-size:14px;font-weight:550}
+  .cell.full{grid-column:1/-1}
+  .blk h4{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:18px 0 6px}
+  .blk p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
+  .fit{background:var(--primary-soft);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.5;color:#1E2A78}
+  .letter{background:#F7F8FB;border-radius:14px;padding:14px;font-size:14px;line-height:1.55;white-space:pre-wrap;max-height:260px;overflow:auto;position:relative}
+  .letter.open{max-height:none}
+  .row{display:flex;gap:8px;margin-top:8px}
+  .btn{flex:1;height:48px;border-radius:14px;font-weight:650;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+  .btn.primary{background:var(--primary);color:#fff}
+  .btn.soft{background:#F3F4F6;color:var(--ink)}
+  .btn.done{background:var(--green-soft);color:var(--green)}
+  .sticky-actions{position:sticky;bottom:calc(-24px - var(--safe-b));background:linear-gradient(transparent,#fff 30%);padding:18px 0 4px;margin-top:10px}
+
+  /* Suivi */
+  .panel{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:6px 16px;margin-bottom:12px}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .tl li:last-child{border-bottom:0}
+  .tl time{color:var(--muted);font-weight:600;font-size:13px;min-width:52px}
+  .src{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0}
+  .toast{position:fixed;left:50%;bottom:calc(96px + var(--safe-b));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;font-weight:550;opacity:0;transition:all .25s;z-index:60;pointer-events:none}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  .hint{font-size:13px;color:var(--ink2);background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:12px 14px;margin:0 0 14px;display:flex;gap:10px;align-items:flex-start}
+  .hint button{color:var(--muted);font-size:18px;line-height:1;margin-left:auto}
+  [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header>
-  <h1>Veille CDI : trésorerie et finance d'entreprise</h1>
-  <p class="sub">Profil GEM PGE Finance d'entreprise · Cash management, contrôle de gestion, trésorerie front office · Île-de-France, Côte d'Azur et mobilité</p>
+
+<header class="appbar">
+  <div class="wrap">
+    <div><h1 id="title">Offres</h1><small id="updated">Chargement…</small></div>
+    <button class="iconbtn" id="refresh" aria-label="Actualiser">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+    </button>
+  </div>
 </header>
 
-<section class="status">
-  <div id="live" class="live" hidden>
-    <div class="live-top"><span class="dot"></span><strong id="live-title">Recherche en cours</strong><span id="live-time" class="live-time"></span></div>
-    <div id="live-step" class="live-step"></div>
-    <div class="bar"><div id="live-bar" class="bar-fill"></div></div>
-    <div id="live-meta" class="live-meta"></div>
-    <details><summary>Journal de la recherche</summary><ul id="live-log" class="live-log"></ul></details>
+<main class="wrap">
+  <!-- Live status (visible on all tabs) -->
+  <section class="live" id="live">
+    <div class="live-row"><span class="pulse"></span><span class="live-title" id="live-title">Recherche en cours</span><span class="live-pct" id="live-pct"></span></div>
+    <div class="live-step" id="live-step"></div>
+    <div class="bar"><i id="live-bar"></i></div>
+    <div class="live-meta" id="live-meta"></div>
+  </section>
+
+  <!-- TAB: Offres -->
+  <section id="tab-offres">
+    <div class="hint" id="hint" hidden>
+      <span>📲</span><span>Ajoute l'app à ton écran d'accueil : bouton <b>Partager</b> de Safari, puis <b>« Sur l'écran d'accueil »</b>.</span>
+      <button id="hint-x" aria-label="Fermer">×</button>
+    </div>
+    <div class="stats">
+      <button class="stat accent" data-quick="new"><b id="s-new">–</b><span>Nouvelles</span></button>
+      <button class="stat" data-quick="idf"><b id="s-idf">–</b><span>Île-de-France</span></button>
+      <button class="stat" data-quick="all"><b id="s-all">–</b><span>Au total</span></button>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Poste, entreprise, ville…" autocomplete="off">
+    </label>
+    <div class="chips" id="chips-reg"></div>
+    <div class="chips" id="chips-cat"></div>
+    <div id="list"></div>
+  </section>
+
+  <!-- TAB: Postulées -->
+  <section id="tab-postulees" hidden>
+    <div id="list-applied"></div>
+  </section>
+
+  <!-- TAB: Suivi -->
+  <section id="tab-suivi" hidden>
+    <div class="section-h"><h2>Journal de la recherche</h2><span id="log-when"></span></div>
+    <div class="panel"><ul class="tl" id="log"></ul></div>
+    <div class="section-h"><h2>Sources consultées</h2><span id="src-n"></span></div>
+    <div class="panel"><div class="src" id="src"></div></div>
+    <div class="section-h"><h2>Historique des passages</h2></div>
+    <div class="panel"><ul class="tl" id="hist"></ul></div>
+    <p class="empty" style="padding:10px 0 0">Recherche automatique chaque jour à 6h47.<br>Offres CDI de moins de 30 jours, vérifiées sur leur page d'origine. Postes comptables, seniors et managers exclus.</p>
+  </section>
+</main>
+
+<nav class="nav">
+  <div class="wrap">
+    <button data-tab="offres" class="on">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+      Offres<span class="badge" id="b-new" hidden></span>
+    </button>
+    <button data-tab="postulees">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      Postulées<span class="badge" id="b-applied" hidden></span>
+    </button>
+    <button data-tab="suivi">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+      Suivi
+    </button>
   </div>
-  <div id="banner" class="banner">Chargement…</div>
-</section>
+</nav>
 
-<div class="controls">
-  <input id="q" type="search" placeholder="Rechercher (intitulé, entreprise, ville, mission…)">
-  <select id="cat"><option value="">Toutes les familles</option></select>
-  <select id="reg"><option value="">Toutes les régions</option></select>
-  <label><input id="onlyNew" type="checkbox"> Nouvelles du jour</label>
-  <label><input id="showExpired" type="checkbox"> Afficher les offres de plus de 30 jours</label>
-</div>
-
-<main id="main"></main>
-
-<footer>
-  Mise à jour quotidienne automatique. Chaque offre est vérifiée sur sa page d'origine (CDI, lieu, date de publication, expérience, missions).
-  Les postes comptables, seniors/managers, stages, alternances, CDD, intérim et freelance sont exclus.
-  <span id="updated"></span>
-</footer>
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" aria-modal="true" role="dialog"><div class="wrap" id="sheet-body"></div></aside>
+<div class="toast" id="toast"></div>
 
 <script>
+const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
 const REGIONS = ["Île-de-France","Côte d'Azur","Autres régions"];
-const DAY = 86400000;
-let DATA = null;
-
+const REG_SHORT = {"Île-de-France":"Île-de-France","Côte d'Azur":"Côte d'Azur","Autres régions":"Autres régions"};
+const CAT_SHORT = {"Trésorerie / Cash management":"Trésorerie","Finance d'entreprise / Analyse":"Contrôle de gestion & FP&A","Transformation / Systèmes / Conseil":"Conseil & transformation"};
+const COLORS = ["#3D5AFE","#0EA5E9","#10B981","#F59E0B","#EF4444","#8B5CF6","#EC4899","#14B8A6","#6366F1","#F97316"];
+const DAY = 864e5, MAXAGE = 30;
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt = d => d ? new Date(d + "T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"}) : "—";
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const store = { get(k, d){ try{ return JSON.parse(localStorage.getItem(k)) ?? d; }catch(e){ return d; } }, set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} } };
 
-function ageDays(o){
-  if(!o.date_publication) return null;
-  return Math.floor((Date.now() - new Date(o.date_publication + "T12:00:00")) / DAY);
+let DATA = null, STATUT = null, tab = "offres", fReg = "", fCat = "", fNew = false, q = "";
+let applied = store.get("applied", {});
+
+const age = o => o.date_publication ? Math.floor((Date.now() - new Date(o.date_publication + "T12:00:00")) / DAY) : null;
+const ageTxt = o => { const a = age(o); return a === null ? null : a <= 0 ? "Aujourd'hui" : a === 1 ? "Hier" : `Il y a ${a} j`; };
+const fmtDate = d => d ? new Date(d + "T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}) : "—";
+const hm = iso => iso ? new Date(iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}) : "";
+const company = o => (o.entreprise || "").replace(/\s*\(.*$/, "");
+const initials = o => company(o).split(/[\s\-–]+/).filter(Boolean).slice(0,2).map(w => w[0]).join("").toUpperCase() || "?";
+const color = o => COLORS[[...company(o)].reduce((a,c) => a + c.charCodeAt(0), 0) % COLORS.length];
+const isNew = o => (DATA?.dernier_passage?.nouvelles_offres || []).includes(o.id);
+const active = o => { const a = age(o); return !o.retiree && (a === null || a <= MAXAGE); };
+const expShort = s => { s = s || ""; const m = s.match(/(\d+\s*(à|-)\s*\d+\s*ans?|\d+\s*an[s]?\s*minimum|\d+\s*an[s]?)/i); if(/aucune|débutant|jeune dipl|première exp/i.test(s) && !m) return "Débutant accepté"; return m ? m[0].replace(/\s+/g," ") : (s.length > 22 ? "Voir détail" : s); };
+
+function toast(t){ const el = $("toast"); el.textContent = t; el.classList.add("on"); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("on"), 1800); }
+
+function cardHTML(o){
+  const tags = [];
+  if(isNew(o)) tags.push('<span class="tag new">Nouvelle</span>');
+  if(applied[o.id]) tags.push('<span class="tag ok">✓ Postulé</span>');
+  const a = ageTxt(o); tags.push(a ? `<span class="tag">${a}</span>` : '<span class="tag warn">Date à confirmer</span>');
+  if(o.salaire && !/négocier|non indiqu/i.test(o.salaire)) tags.push(`<span class="tag">${esc(o.salaire)}</span>`);
+  tags.push(`<span class="tag">${esc(expShort(o.experience))}</span>`);
+  return `<button class="card" data-id="${esc(o.id)}">
+    <div class="logo" style="background:${color(o)}">${esc(initials(o))}</div>
+    <div class="card-body">
+      <p class="card-title">${esc(o.intitule)}</p>
+      <div class="card-sub">${esc(company(o))} · ${esc(o.ville)}</div>
+      <div class="tags">${tags.join("")}</div>
+    </div>
+    <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+  </button>`;
 }
 
-function card(o, isNew){
-  const age = ageDays(o);
-  const badges = [];
-  if(isNew) badges.push('<span class="b new">Nouvelle</span>');
-  if(!o.date_verifiee) badges.push('<span class="b warn">Date à confirmer</span>');
-  if(o.categorie) badges.push(`<span class="b">${esc(o.categorie)}</span>`);
-  return `<article class="card${isNew ? " is-new" : ""}">
-    <div class="top"><div>
-      <p class="title">${esc(o.intitule)}</p>
-      <div class="company">${esc(o.entreprise)} · ${esc(o.ville)}</div>
-    </div></div>
-    <div class="badges">${badges.join("")}</div>
-    <dl class="meta">
-      <dt>Publiée</dt><dd>${fmt(o.date_publication)}${age !== null ? ` (il y a ${age} j)` : ""}</dd>
-      <dt>Contrat</dt><dd>CDI</dd>
-      <dt>Salaire</dt><dd>${esc(o.salaire || "Non indiqué")}</dd>
-      <dt>Expérience</dt><dd>${esc(o.experience || "—")}</dd>
-      <dt>Source</dt><dd>${esc(o.source || "—")}</dd>
-    </dl>
-    <details><summary>Missions</summary><p>${esc(o.missions)}</p></details>
-    <div class="fit"><strong>Pertinence :</strong> ${esc(o.pertinence)}</div>
-    ${o.lettre ? `<details class="letter"><summary>Lettre de motivation</summary>
-      <pre>${esc(o.lettre)}</pre>
-      <button class="copy" data-id="${esc(o.id)}">Copier la lettre</button></details>` : ""}
-    <a class="apply" href="${esc(safeUrl(o.lien))}" target="_blank" rel="noopener">Candidater ↗</a>
-  </article>`;
+function filtered(){
+  return DATA.offres.filter(o => active(o)
+    && (!fReg || (o.region || "Autres régions") === fReg)
+    && (!fCat || o.categorie === fCat)
+    && (!fNew || isNew(o))
+    && (!q || [o.intitule,o.entreprise,o.ville,o.missions,o.experience].join(" ").toLowerCase().includes(q)))
+   .sort((a,b) => (isNew(b) - isNew(a)) || String(b.date_publication||"").localeCompare(String(a.date_publication||"")));
+}
+
+function renderChips(){
+  const act = DATA.offres.filter(active);
+  const cnt = f => act.filter(f).length;
+  $("chips-reg").innerHTML = [["", "Toutes", act.length], ...REGIONS.map(r => [r, REG_SHORT[r], cnt(o => (o.region||"Autres régions") === r)])]
+    .map(([v,l,n]) => `<button class="chip ${fReg===v && !fNew ? "on":""}" data-reg="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("")
+    + `<button class="chip ${fNew ? "on":""}" data-new="1">✨ Nouvelles<span class="n">${cnt(isNew)}</span></button>`;
+  const cats = [...new Set(act.map(o => o.categorie).filter(Boolean))];
+  $("chips-cat").innerHTML = [["", "Tous les métiers"], ...cats.map(c => [c, CAT_SHORT[c] || c])]
+    .map(([v,l]) => `<button class="chip ${fCat===v ? "on":""}" data-cat="${esc(v)}">${esc(l)}</button>`).join("");
 }
 
 function render(){
-  const q = document.getElementById("q").value.trim().toLowerCase();
-  const cat = document.getElementById("cat").value;
-  const reg = document.getElementById("reg").value;
-  const onlyNew = document.getElementById("onlyNew").checked;
-  const showExpired = document.getElementById("showExpired").checked;
-  const newIds = new Set(DATA.dernier_passage?.nouvelles_offres || []);
+  if(!DATA) return;
+  const act = DATA.offres.filter(active);
+  $("s-new").textContent = act.filter(isNew).length;
+  $("s-idf").textContent = act.filter(o => o.region === "Île-de-France").length;
+  $("s-all").textContent = act.length;
+  const nNew = act.filter(isNew).length;
+  $("b-new").hidden = !nNew; $("b-new").textContent = nNew;
+  const nApp = Object.keys(applied).length;
+  $("b-applied").hidden = !nApp; $("b-applied").textContent = nApp;
+  $("updated").textContent = DATA.derniere_mise_a_jour ? `Mis à jour le ${fmtDate(DATA.derniere_mise_a_jour)}` : "En attente de la première recherche";
+  renderChips();
 
-  let list = DATA.offres.filter(o => {
-    const age = ageDays(o);
-    if(!showExpired && ((age !== null && age > 30) || o.retiree)) return false;
-    if(onlyNew && !newIds.has(o.id)) return false;
-    if(cat && o.categorie !== cat) return false;
-    if(reg && o.region !== reg) return false;
-    if(q){
-      const hay = [o.intitule,o.entreprise,o.ville,o.missions,o.pertinence,o.experience].join(" ").toLowerCase();
-      if(!hay.includes(q)) return false;
-    }
-    return true;
-  });
-  list.sort((a,b) => (newIds.has(b.id) - newIds.has(a.id)) || String(b.date_publication||"").localeCompare(String(a.date_publication||"")));
-
-  const verified = list.filter(o => o.date_verifiee);
-  const toConfirm = list.filter(o => !o.date_verifiee);
+  const list = filtered();
   let html = "";
-  for(const r of REGIONS){
-    if(reg && r !== reg) continue;
-    const items = verified.filter(o => (o.region || "Autres régions") === r);
-    html += `<h2>${esc(r)} <span class="count">· ${items.length} offre${items.length>1?"s":""}</span></h2>`;
-    html += items.length ? `<div class="grid">${items.map(o => card(o, newIds.has(o.id))).join("")}</div>`
-                         : `<p class="empty">Aucune offre vérifiée pour cette zone.</p>`;
+  if(!list.length){
+    html = `<div class="empty"><b>Aucune offre ici</b>${fNew ? "Pas de nouvelle offre lors du dernier passage." : "Essaie un autre filtre ou une autre recherche."}</div>`;
+  } else if(fReg || fNew || q){
+    html = list.map(cardHTML).join("");
+  } else {
+    for(const r of REGIONS){
+      const it = list.filter(o => (o.region || "Autres régions") === r);
+      if(!it.length) continue;
+      html += `<div class="section-h"><h2>${esc(r)}</h2><span>${it.length} offre${it.length>1?"s":""}</span></div>` + it.map(cardHTML).join("");
+    }
   }
-  if(toConfirm.length){
-    html += `<h2>Date à confirmer <span class="count">· ${toConfirm.length}</span></h2>
-      <p class="empty">Annonces pertinentes dont la date de publication n'a pas pu être vérifiée sur la page d'origine.</p>
-      <div class="grid">${toConfirm.map(o => card(o, newIds.has(o.id))).join("")}</div>`;
-  }
-  const hist = (DATA.historique || []).slice(-15).reverse();
-  if(hist.length){
-    html += `<h2>Historique des passages</h2><ul class="history">${hist.map(h =>
-      `<li><strong>${fmt(h.date)}</strong> : ${h.nouvelles} nouvelle${h.nouvelles>1?"s":""} offre${h.nouvelles>1?"s":""}${h.note ? " · " + esc(h.note) : ""}</li>`).join("")}</ul>`;
-  }
-  document.getElementById("main").innerHTML = html;
-  document.querySelectorAll(".copy").forEach(b => b.onclick = () => {
-    const o = DATA.offres.find(x => x.id === b.dataset.id);
-    navigator.clipboard.writeText(o.lettre).then(() => { b.textContent = "Copiée ✓"; setTimeout(() => b.textContent = "Copier la lettre", 1500); });
-  });
+  $("list").innerHTML = html;
+
+  const ap = DATA.offres.filter(o => applied[o.id]).sort((a,b) => applied[b.id].localeCompare(applied[a.id]));
+  $("list-applied").innerHTML = ap.length
+    ? `<div class="section-h"><h2>Mes candidatures</h2><span>${ap.length}</span></div>` + ap.map(cardHTML).join("")
+    : `<div class="empty"><b>Aucune candidature pour l'instant</b>Ouvre une offre et touche « Marquer comme postulé » pour la retrouver ici.</div>`;
+
+  const hist = (DATA.historique || []).slice(-20).reverse();
+  $("hist").innerHTML = hist.length ? hist.map(h => `<li><time>${esc(new Date(h.date+"T12:00:00").toLocaleDateString("fr-FR",{day:"2-digit",month:"2-digit"}))}</time><span><b>${h.nouvelles}</b> nouvelle${h.nouvelles>1?"s":""}${h.note ? " · " + esc(h.note) : ""}</span></li>`).join("") : '<li>Aucun passage.</li>';
 }
 
-function banner(){
-  const p = DATA.dernier_passage || {};
-  const n = (p.nouvelles_offres || []).length;
-  const active = DATA.offres.filter(o => { const a = ageDays(o); return a === null || a <= 30; }).length;
-  const el = document.getElementById("banner");
-  if(!p.date){ el.className = "banner none"; el.innerHTML = "<strong>Aucune recherche n'a encore été lancée.</strong>Le premier passage remplira cette page."; return; }
-  el.className = "banner" + (n ? "" : " none");
-  el.innerHTML = `<strong>${n ? `${n} nouvelle${n>1?"s":""} offre${n>1?"s":""} vérifiée${n>1?"s":""} le ${fmt(p.date)}`
-                               : `Aucune nouvelle offre vérifiée le ${fmt(p.date)}`}</strong>
-    ${esc(p.resume || "")}
-    <div class="stats"><span class="stat">${active} offre${active>1?"s":""} de moins de 30 jours</span>
-    <span class="stat">${DATA.offres.length} au total depuis le début</span></div>`;
+function openSheet(id){
+  const o = DATA.offres.find(x => x.id === id); if(!o) return;
+  const a = ageTxt(o);
+  $("sheet-body").innerHTML = `
+    <div class="grab"></div>
+    <div class="sh-head"><div class="logo" style="background:${color(o)}">${esc(initials(o))}</div>
+      <div><h3>${esc(o.intitule)}</h3><p>${esc(o.entreprise)}</p></div></div>
+    <div class="grid">
+      <div class="cell"><small>Lieu</small><div>${esc(o.ville)}</div></div>
+      <div class="cell"><small>Publiée</small><div>${o.date_publication ? esc(fmtDate(o.date_publication)) + (a ? ` · ${esc(a.toLowerCase())}` : "") : "À confirmer"}</div></div>
+      <div class="cell"><small>Contrat</small><div>CDI</div></div>
+      <div class="cell"><small>Salaire</small><div>${esc(o.salaire || "Non indiqué")}</div></div>
+      <div class="cell full"><small>Expérience demandée</small><div>${esc(o.experience || "—")}</div></div>
+    </div>
+    <div class="blk"><h4>Pourquoi ça te correspond</h4><div class="fit">${esc(o.pertinence)}</div></div>
+    <div class="blk"><h4>Missions</h4><p>${esc(o.missions)}</p></div>
+    ${o.lettre ? `<div class="blk"><h4>Lettre de motivation</h4><div class="letter" id="letter">${esc(o.lettre)}</div>
+      <div class="row"><button class="btn soft" id="l-more">Tout afficher</button><button class="btn soft" id="l-copy">Copier</button></div></div>` : ""}
+    <div class="blk"><h4>Source</h4><p style="color:var(--ink2);font-size:14px">${esc(o.source || "—")}</p></div>
+    <div class="sticky-actions"><div class="row">
+      <button class="btn ${applied[o.id] ? "done" : "soft"}" id="mark">${applied[o.id] ? "✓ Postulé" : "Marquer comme postulé"}</button>
+      <a class="btn primary" href="${esc(safeUrl(o.lien))}" target="_blank" rel="noopener">Candidater ↗</a>
+    </div></div>`;
+  $("sheet").scrollTop = 0;
+  $("sheet").classList.add("on"); $("scrim").classList.add("on");
+  document.body.style.overflow = "hidden";
+  const lm = $("l-more"); if(lm) lm.onclick = () => { $("letter").classList.toggle("open"); lm.textContent = $("letter").classList.contains("open") ? "Réduire" : "Tout afficher"; };
+  const lc = $("l-copy"); if(lc) lc.onclick = () => navigator.clipboard.writeText(o.lettre).then(() => toast("Lettre copiée"), () => toast("Copie impossible"));
+  $("mark").onclick = () => {
+    if(applied[o.id]) delete applied[o.id]; else applied[o.id] = new Date().toISOString();
+    store.set("applied", applied);
+    $("mark").className = "btn " + (applied[o.id] ? "done" : "soft");
+    $("mark").textContent = applied[o.id] ? "✓ Postulé" : "Marquer comme postulé";
+    toast(applied[o.id] ? "Ajoutée à tes candidatures" : "Retirée de tes candidatures");
+    render();
+  };
+}
+function closeSheet(){ $("sheet").classList.remove("on"); $("scrim").classList.remove("on"); document.body.style.overflow = ""; }
+
+function renderLive(){
+  const st = STATUT; if(!st) return;
+  const el = $("live"); el.classList.add("show"); el.classList.toggle("done", !st.en_cours);
+  const pct = st.en_cours ? Math.max(5, Math.round(100 * (st.etapes_faites||0) / (st.etapes_total||1))) : 100;
+  $("live-title").textContent = st.en_cours ? "Recherche en cours" : "Dernière recherche terminée";
+  $("live-pct").textContent = pct + " %";
+  $("live-step").textContent = st.etape || "";
+  $("live-bar").style.width = pct + "%";
+  const nS = (st.sources_faites || []).length, nO = st.offres_trouvees || 0;
+  $("live-meta").textContent = (st.en_cours ? `Démarrée à ${hm(st.debut)} · ` : `Terminée à ${hm(st.maj)} · `) + `${nS} source${nS>1?"s":""} · ${nO} offre${nO>1?"s":""} retenue${nO>1?"s":""}`;
+  $("log").innerHTML = (st.journal || []).slice().reverse().map(j => `<li><time>${esc(j.heure)}</time><span>${esc(j.texte)}</span></li>`).join("") || "<li>Rien pour l'instant.</li>";
+  $("log-when").textContent = st.en_cours ? "en direct" : "";
+  const src = (st.sources_faites && st.sources_faites.length ? st.sources_faites : (DATA?.dernier_passage?.sources || []));
+  $("src").innerHTML = src.length ? src.map(s => `<span class="tag">${esc(s)}</span>`).join("") : '<span style="color:var(--muted);font-size:14px">Les sources apparaîtront au fil de la recherche.</span>';
+  $("src-n").textContent = src.length ? src.length : "";
 }
 
-const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
-const hm = iso => iso ? new Date(iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}) : "";
 let lastMaj = null, wasRunning = null;
 function pollStatut(){
-  fetch(RAW + "statut.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(st => {
-    const box = document.getElementById("live");
-    box.hidden = false;
-    box.className = "live" + (st.en_cours ? "" : " done");
-    document.getElementById("live-title").textContent = st.en_cours ? (st.titre || "Recherche en cours") : "Dernière recherche terminée";
-    document.getElementById("live-time").textContent = st.en_cours ? `démarrée à ${hm(st.debut)} · mise à jour ${hm(st.maj)}` : `terminée à ${hm(st.maj)}`;
-    document.getElementById("live-step").textContent = st.etape || "";
-    const pct = st.etapes_total ? Math.round(100 * (st.etapes_faites || 0) / st.etapes_total) : 0;
-    document.getElementById("live-bar").style.width = (st.en_cours ? Math.max(pct, 5) : 100) + "%";
-    const nS = (st.sources_faites || []).length;
-    document.getElementById("live-meta").textContent = `${st.en_cours ? pct + " % · " : ""}${nS} source${nS>1?"s":""} consultée${nS>1?"s":""}${nS ? " (" + st.sources_faites.join(", ") + ")" : ""} · ${st.offres_trouvees || 0} nouvelle${(st.offres_trouvees||0)>1?"s":""} offre${(st.offres_trouvees||0)>1?"s":""} retenue${(st.offres_trouvees||0)>1?"s":""}`;
-    document.getElementById("live-log").innerHTML = (st.journal || []).slice().reverse().map(j => `<li><strong>${esc(j.heure)}</strong> ${esc(j.texte)}</li>`).join("");
+  return fetch(RAW + "statut.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(st => {
+    STATUT = st; renderLive();
     if((lastMaj && st.maj !== lastMaj) || (wasRunning && !st.en_cours)) loadOffres(true);
     lastMaj = st.maj; wasRunning = st.en_cours;
   }).catch(() => {});
 }
-setInterval(pollStatut, 20000); pollStatut();
-
 function loadOffres(fromRaw){
- return fetch((fromRaw ? RAW + "offres.json" : "data/offres.json") + "?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(d => {
-  const first = DATA === null;
-  DATA = d; DATA.offres = DATA.offres || [];
-  if(!first){ banner(); render(); return; }
-  const cats = [...new Set(DATA.offres.map(o => o.categorie).filter(Boolean))].sort();
-  document.getElementById("cat").innerHTML += cats.map(c => `<option>${esc(c)}</option>`).join("");
-  document.getElementById("reg").innerHTML += REGIONS.map(r => `<option>${esc(r)}</option>`).join("");
-  document.getElementById("updated").textContent = DATA.derniere_mise_a_jour ? ` Dernière mise à jour : ${fmt(DATA.derniere_mise_a_jour)}.` : "";
-  ["q","cat","reg","onlyNew","showExpired"].forEach(id => document.getElementById(id).addEventListener("input", render));
-  banner(); render();
- }).catch(() => { if(DATA === null) document.getElementById("banner").textContent = "Impossible de charger data/offres.json."; });
+  return fetch((fromRaw ? RAW + "offres.json" : "data/offres.json") + "?t=" + Date.now(), {cache:"no-store"})
+    .then(r => r.json()).then(d => { d.offres = d.offres || []; DATA = d; render(); renderLive(); })
+    .catch(() => { if(!DATA) $("list").innerHTML = '<div class="empty"><b>Impossible de charger les offres</b>Vérifie ta connexion puis actualise.</div>'; });
 }
-loadOffres(false);
+
+function setTab(t){
+  tab = t;
+  document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+  ["offres","postulees","suivi"].forEach(k => $("tab-" + k).hidden = k !== t);
+  $("title").textContent = {offres:"Offres", postulees:"Candidatures", suivi:"Suivi"}[t];
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+// Events
+document.addEventListener("click", e => {
+  const c = e.target.closest(".card"); if(c){ openSheet(c.dataset.id); return; }
+  const r = e.target.closest("[data-reg]"); if(r){ fReg = r.dataset.reg; fNew = false; render(); return; }
+  const n = e.target.closest("[data-new]"); if(n){ fNew = !fNew; fReg = ""; render(); return; }
+  const k = e.target.closest("[data-cat]"); if(k){ fCat = k.dataset.cat; render(); return; }
+  const qk = e.target.closest("[data-quick]");
+  if(qk){ const v = qk.dataset.quick; fNew = v === "new"; fReg = v === "idf" ? "Île-de-France" : ""; fCat = ""; render(); $("list").scrollIntoView({behavior:"smooth", block:"start"}); return; }
+  const t = e.target.closest("[data-tab]"); if(t){ setTab(t.dataset.tab); return; }
+});
+$("scrim").onclick = closeSheet;
+document.addEventListener("keydown", e => { if(e.key === "Escape") closeSheet(); });
+let ty = null;
+$("sheet").addEventListener("touchstart", e => { ty = $("sheet").scrollTop <= 0 ? e.touches[0].clientY : null; }, {passive:true});
+$("sheet").addEventListener("touchmove", e => { if(ty !== null && e.touches[0].clientY - ty > 90){ ty = null; closeSheet(); } }, {passive:true});
+$("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+$("refresh").onclick = () => { const b = $("refresh"); b.classList.add("spin"); Promise.all([loadOffres(true), pollStatut()]).finally(() => setTimeout(() => { b.classList.remove("spin"); toast("À jour"); }, 400)); };
+
+const standalone = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+if(/iPhone|iPad/.test(navigator.userAgent) && !standalone && !store.get("hintClosed", false)) $("hint").hidden = false;
+$("hint-x").onclick = () => { $("hint").hidden = true; store.set("hintClosed", true); };
+
+loadOffres(false).then(() => loadOffres(true));
+pollStatut(); setInterval(pollStatut, 20000);
 </script>
 </body>
 </html>
