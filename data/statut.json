@@ -1,39 +1,13 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-15T13:50:00+01:00",
-  "maj": "2026-12-15T14:35:00+01:00",
-  "titre": "Recherche élargie – priorité Île-de-France (30 jours)",
-  "etape": "Terminé : 5 nouvelles offres vérifiées (Île-de-France 3, autres régions 2), lettres incluses.",
-  "etapes_faites": 8,
+  "en_cours": true,
+  "debut": "2026-12-15T15:58:38+01:00",
+  "maj": "2026-12-15T15:58:38+01:00",
+  "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
+  "etape": "Étape 1/8 : plateformes généralistes (Apec, France Travail)",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Apec",
-    "France Travail",
-    "LinkedIn Jobs",
-    "Welcome to the Jungle",
-    "Indeed",
-    "Hellowork",
-    "Cadremploi",
-    "JobTeaser",
-    "Meteojob",
-    "Glassdoor",
-    "Wizbii",
-    "Jobs.makesense",
-    "JuniorJobFinance",
-    "AFTE",
-    "eFinancialCareers",
-    "Fed Finance",
-    "Michael Page",
-    "Page Personnel",
-    "Hays",
-    "Robert Walters",
-    "Robert Half",
-    "Expectra / Walters People / Spring",
-    "Grands groupes et banques",
-    "Conseil et éditeurs",
-    "Côte d'Azur / Monaco"
-  ],
-  "offres_trouvees": 5,
+  "sources_faites": [],
+  "offres_trouvees": 0,
   "journal": [
     {
       "heure": "13:50",
@@ -54,6 +28,10 @@
     {
       "heure": "14:35",
       "texte": "Pistes IDF nommées vérifiées en partie (Kyriba : offre close ; Reply : Bruxelles ; Pluxee, ArcelorMittal : rien de récent) ; passage interrompu par la limite d'usage, à relancer après 15h30"
+    },
+    {
+      "heure": "15:58",
+      "texte": "Passage quotidien lancé : IDF et Côte d'Azur, 30 jours, 4 familles"
     }
   ]
 }
