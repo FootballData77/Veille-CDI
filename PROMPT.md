@@ -30,6 +30,19 @@ Aucun quota ou plafond de résultats.
 
 ---
 
+# Précisions ajoutées par le candidat
+
+**Expérience** : le candidat a moins de 2 ans d'expérience. EXCLURE toute offre dont l'expérience minimale exigée est de 2 ans ou plus (« 2 à 5 ans », « 2 ans minimum », « 3 ans »…), même si l'annonce précise « alternance comprise ». Conserver uniquement : débutant accepté, jeune diplômé, première expérience, stage/alternance acceptés, 0-1 an, 1 an, 1-2 ans, 0-2 ans. Si l'en-tête et le texte se contredisent, retenir l'exigence la plus élevée.
+
+**Sources : ratisser large, pas seulement Hellowork.** À chaque passage, interroger chacune de ces sources (recherche web ciblée avec `site:` et/ou navigateur), et noter dans `dernier_passage.sources` celles consultées :
+- Plateformes : Apec (apec.fr), France Travail (candidat.francetravail.fr), LinkedIn Jobs, Welcome to the Jungle, Indeed, Hellowork, Cadremploi, JobTeaser, Meteojob, Jobijoba, Glassdoor, Monster, Talent.com, Keljob, Figaro Emploi, Jobs.makesense, Choose Your Boss
+- Finance spécialisées : AFTE (afte.com, offres d'emploi), DAF Mag / Fed Finance, eFinancialCareers, Finance-jobs, CFO Jobs
+- Cabinets : Michael Page, Page Personnel, Hays, Robert Walters, Robert Half, Fed Finance / Fed Group, Expectra, Walters People, Spring, Morgan Philips, Approach People, Kicklox, Hudson
+- Sites carrières d'employeurs : grands groupes du CAC 40 / SBF 120 (Bouygues, Vinci, Eiffage, TotalEnergies, Engie, EDF, Orange, L'Oréal, LVMH, Kering, Danone, Pernod Ricard, Saint-Gobain, Schneider, Thales, Safran, Airbus, Air France-KLM, Veolia, Capgemini, Sanofi, Accor, Carrefour, Renault, Stellantis…), banques et corporate banking (BNP Paribas, Société Générale, Crédit Agricole CIB, Natixis, BPCE, LCL, HSBC France), éditeurs et cabinets de conseil trésorerie (Kyriba, Sage XRT, Diapason, Allmybanks, Agicap, Ivalua, Finance Active ; conseil : Deloitte, KPMG, EY, PwC, Mazars/Forvis, Grant Thornton, Accenture, Capgemini Invent, Wavestone, Sia Partners, Ayming, Exton, Alvarez & Marsal, Treasury consultancies) et employeurs de la Côte d'Azur (Amadeus, Thales Alenia Space, SAP Labs, Monaco : SBM, banques monégasques, Virbac, Schneider Sophia…)
+Viser au moins 15 sources différentes par passage ; une même annonce trouvée sur plusieurs sites ne compte qu'une fois (privilégier le lien employeur ou Apec).
+
+**Lettre de motivation** : pour chaque offre retenue, rédiger une lettre de motivation personnalisée en français dans le champ `lettre`, sur le modèle des lettres déjà présentes dans `data/offres.json` (même ton et même structure : en-tête `[Prénom Nom]` / `[Téléphone] · [E-mail] · [Ville]`, objet précisant l'intitulé exact, la mention CDI et la ville ; paragraphe d'accroche lié au poste ou à l'entreprise ; parcours : PGE GEM Finance d'entreprise, alternance d'un an en Cash Management / Trésorerie Front Office chez Bouygues Construction, stage de six mois en Cash Management, stage de six mois en contrôle de gestion chez Bouygues Immobilier ; outils pertinents parmi Excel avancé, Power BI, KTP, SAP trésorerie, SWIFT, EBICS, cash pooling, prévisions de trésorerie ; reprise précise des missions de l'annonce ; motivation pour l'entreprise et mobilité si le poste est hors IDF ; formule de politesse). 250 à 330 mots, aucun cliché générique, aucune compétence ou expérience inventée.
+
 # Règles de mise à jour du site
 
 Les résultats sont stockés dans `data/offres.json`, que le site lit.
@@ -53,7 +66,8 @@ Les résultats sont stockés dans `data/offres.json`, que le site lit.
   "pertinence": "1-2 phrases reliant l'offre au profil",
   "lien": "lien direct de candidature (page d'origine)",
   "source": "site où l'annonce a été vérifiée",
-  "premiere_detection": "AAAA-MM-JJ"
+  "premiere_detection": "AAAA-MM-JJ",
+  "lettre": "lettre de motivation complète (voir plus haut)"
 }
 ```
 

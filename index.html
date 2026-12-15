@@ -46,6 +46,8 @@
   .meta dt{color:var(--muted)} .meta dd{margin:0}
   details{font-size:.9rem} summary{cursor:pointer;color:var(--accent)}
   .fit{font-size:.9rem;background:var(--chip);border-radius:8px;padding:8px 10px}
+  .letter pre{white-space:pre-wrap;font-family:inherit;font-size:.88rem;background:var(--chip);border-radius:8px;padding:10px 12px;margin:8px 0}
+  .copy{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 10px;font-size:.85rem}
   .apply{margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;font-size:.9rem;font-weight:600}
   .empty{color:var(--muted);font-style:italic}
   .history li{margin:4px 0}
@@ -111,6 +113,9 @@ function card(o, isNew){
     </dl>
     <details><summary>Missions</summary><p>${esc(o.missions)}</p></details>
     <div class="fit"><strong>Pertinence :</strong> ${esc(o.pertinence)}</div>
+    ${o.lettre ? `<details class="letter"><summary>Lettre de motivation</summary>
+      <pre>${esc(o.lettre)}</pre>
+      <button class="copy" data-id="${esc(o.id)}">Copier la lettre</button></details>` : ""}
     <a class="apply" href="${esc(safeUrl(o.lien))}" target="_blank" rel="noopener">Candidater ↗</a>
   </article>`;
 }
@@ -158,6 +163,10 @@ function render(){
       `<li><strong>${fmt(h.date)}</strong> : ${h.nouvelles} nouvelle${h.nouvelles>1?"s":""} offre${h.nouvelles>1?"s":""}${h.note ? " · " + esc(h.note) : ""}</li>`).join("")}</ul>`;
   }
   document.getElementById("main").innerHTML = html;
+  document.querySelectorAll(".copy").forEach(b => b.onclick = () => {
+    const o = DATA.offres.find(x => x.id === b.dataset.id);
+    navigator.clipboard.writeText(o.lettre).then(() => { b.textContent = "Copiée ✓"; setTimeout(() => b.textContent = "Copier la lettre", 1500); });
+  });
 }
 
 function banner(){
