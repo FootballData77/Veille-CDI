@@ -261,7 +261,7 @@
 
 <script>
 const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
-const APP_VERSION = "2026-12-15-5";
+const APP_VERSION = "2026-12-15-6";
 function checkVersion(){
   fetch(RAW + "version.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(v => {
     if(v.version && v.version !== APP_VERSION){
@@ -616,7 +616,7 @@ function openSearchSheet(){
       <li><span>Touche <b>Run workflow</b>, puis le bouton vert <b>Run workflow</b>.</span></li>
       <li><span>Reviens ici : la progression s'affiche en direct. Les résultats arrivent dans <b>Pistes</b> en 5 à 20 minutes maximum.</span></li>
     </ol>`}
-    <p style="font-size:13px;color:var(--ink2);line-height:1.5;margin:6px 2px 0">Sites interrogés : LinkedIn, Welcome to the Jungle, Indeed, JobTeaser, Apec, France Travail et Hellowork, en Île-de-France et sur la Côte d'Azur.</p>
+    <p style="font-size:13px;color:var(--ink2);line-height:1.5;margin:6px 2px 0">Sites interrogés : LinkedIn, Welcome to the Jungle, France Travail, Meteojob, Jobijoba, Michael Page et Hellowork, en Île-de-France et sur la Côte d'Azur. Apec, Indeed, JobTeaser et Cadremploi bloquent les robots : la veille de Claude les couvre.</p>
     <div class="sticky-actions">
       ${run ? "" : `<div class="row"><a class="btn primary" href="${WF_URL}" target="_blank" rel="noopener">Ouvrir GitHub ↗</a></div>`}
       <div class="row"><button class="btn soft" id="reload">Recharger les offres</button></div>

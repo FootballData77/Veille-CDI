@@ -54,13 +54,13 @@
       "requetes": 22,
       "annonces": 266,
       "erreurs": 0,
-      "note": "page lue mais aucune annonce reconnue"
+      "note": ""
     },
     "Jobijoba": {
       "requetes": 22,
       "annonces": 145,
       "erreurs": 0,
-      "note": "page lue mais aucune annonce reconnue"
+      "note": ""
     },
     "Michael Page": {
       "requetes": 9,
@@ -77,7 +77,6 @@
   },
   "nouvelles": [
     "sinclair-ressources-controleur-de-gestion-levallois-perret",
-    "75-business-analyste-informatique-bancaire-projet-informatiques-informatique-b2b-it-paris",
     "groupe-atoll-controleur-controleuse-de-gestion-d-usine-vincennes",
     "fed-group-controleur-de-gestion-poissy",
     "collective-group-financial-controller-scale-up-serie-b-cdi-paris-e-arrondissement",
@@ -88,7 +87,6 @@
     "finaia-analyste-credit-valorisation-de-portefeuille-npl-paris-e-arrondissement",
     "france-travail-business-analyste-informatique-big-data-finance-risques-it-ile-de-france",
     "talents-croises-analyste-credit-assurance-credit-cdi-paris",
-    "michael-page-analyste-private-equity-cdi-paris",
     "interis-controleur-de-gestion-champs-sur-marne",
     "spie-operations-controleur-de-gestion-it-it-cost-controller-cergy",
     "cpa-partner-controleur-de-gestion-technique-assurance-paris-er-arrondissement",
@@ -102,7 +100,6 @@
     "adecco-fr-gestionnaire-tresorerie-velizy-villacoublay",
     "groupama-asset-management-cdi-gestionnaire-middle-office-paris",
     "bpce-sa-gestionnaire-middle-office-charge-e-d-etudes-finances-paris-er-arrondissement",
-    "la-banque-postale-analyste-resolution-paris",
     "virbac-analyste-financier-industriel-x-carros",
     "michael-page-auditeur-interne-paris-e-arrondissement",
     "pwc-france-ingenieur-auditeur-financier-junior-septembre-2027-monaco-monaco-monaco",
@@ -142,52 +139,28 @@
     "groupe-plesio-charge-d-operations-corporate-finance-courbevoie",
     "forvis-mazars-analyste-junior-corporate-finance-m-a-paris-2027-levallois-perret",
     "credit-agricole-controleur-de-gestion-technique-paris-ile-de-france",
-    "jobijoba-controleur-de-gestion-du-suivi-des-esms-de-la-protection-de-l-enfance-alpes-marit",
     "lynx-rh-controleur-de-gestion-h-f-provins",
-    "ass-departementale-actions-educatives-controleur-se-de-gestion-h-f-nice",
     "groupe-talents-handicap-it-business-analyst-credit-risk-hauts-de-seine",
     "credit-agricole-controleur-depositaire-middle-office-titrisation-h-f-ile-de-france",
     "credit-agricole-analyste-credit-financements-structures-lbo-tmt-h-f-montrouge",
-    "michael-page-analyste-de-laboratoire-ile-de-france",
     "groupe-talents-handicap-business-analyst-cash-management-services-financiers-paris-paris",
     "swan-io-payment-operations-analyst-h-f-paris",
-    "michael-page-controleur-de-gestion-tresorerie-groupe-toulouse-ile-de-france",
-    "michael-page-analyste-private-equity-f-h-paris",
-    "indosuez-wealth-management-analyste-des-risques-de-credit-h-f-monaco",
     "gie-sedna-sante-auditeur-interne-en-clinique-h-f-antibes",
-    "michael-page-analyste-middle-office-tresorerie-ile-de-france",
-    "michael-page-controleur-de-gestion-industriel-caen-ile-de-france",
-    "michael-page-analyste-remuneration-et-avantages-sociaux-compensation-benefits-c-b-secteur",
-    "michael-page-analyste-sav-entreprise-leader-de-l-outillage-et-du-stockage-ile-de-france",
     "credit-agricole-architecte-technique-et-applicatif-cash-management-h-f-montrouge",
-    "michael-page-analyste-pricing-groupe-industriel-blagnac-ile-de-france",
     "geodis-controleur-de-gestion-h-f-h-f-evry-courcouronnes",
     "ionis-education-group-controleur-de-gestion-junior-h-f-paris",
-    "michael-page-gestionnaire-financements-tresorerie-et-administration-groupe-industriel-enga",
-    "michael-page-controleur-de-gestion-ile-de-france",
     "le-mercato-de-l-emploi-controleur-de-gestion-marketing-h-f-corbeil-essonnes",
-    "michael-page-controleur-de-gestion-industriel-ile-de-france",
     "rh-mania-charge-d-affaires-en-corporate-finance-f-h-paris",
-    "michael-page-analyste-fraude-lcb-ft-ile-de-france",
     "groupe-talents-handicap-it-business-analyst-corporate-banking-hauts-de-seine",
     "lcl-charge-d-affaires-adjoint-middle-office-affaires-speciales-h-f-ile-de-france",
-    "michael-page-controleur-de-gestion-industriel-unique-nord-vendee-creation-de-poste-ile-de",
     "idex-analyste-financier-f-h-courbevoie",
     "fonction-publique-territoriale-charge-du-controle-financier-h-f-departement-des-alpes-mari",
     "michael-page-gestionnaire-financements-tresorerie-et-administration-h-f-puteaux",
-    "michael-page-tresorier-groupe-international-ile-de-france",
-    "michael-page-analyste-fournisseurs-ile-de-france",
-    "jobijoba-analyste-financier-rao-saint-denis-keolis-analyste-financier-il-y-a-12-h-analyste",
-    "michael-page-tresorier-groupe-multi-services-ile-de-france",
     "action-logement-auditeur-interne-h-f-paris",
     "fed-finance-un-charge-de-middle-office-multi-assets-h-f-paris",
-    "michael-page-controleur-de-gestion-lorient-creation-de-poste-ile-de-france",
     "michael-page-controleur-de-gestion-f-h-puteaux",
-    "jobijoba-gestionnaire-middle-office-ile-de-france",
     "club-med-business-analyst-it-treasury-payments-h-f-paris",
-    "fonction-publique-territoriale-assistant-en-charge-de-la-gestion-de-la-dette-et-de-la-tres",
-    "michael-page-controleur-de-gestion-et-financier-ile-de-france",
-    "michael-page-analyste-credits-entreprises-ile-de-france"
+    "fonction-publique-territoriale-assistant-en-charge-de-la-gestion-de-la-dette-et-de-la-tres"
   ],
   "pistes": [
     {
@@ -210,32 +183,6 @@
       "a_confirmer": [
         "experience",
         "date",
-        "annonce"
-      ]
-    },
-    {
-      "id": "75-business-analyste-informatique-bancaire-projet-informatiques-informatique-b2b-it-paris",
-      "intitule": "Business analyste informatique Bancaire projet informatiques informatique B2B (IT)",
-      "entreprise": "75",
-      "ville": "Paris",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-15",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9806552",
-      "extrait": "Nous recherchons un Architecte Solution disposant d'une expérience confirmée en architecture web et en conception de solutions complexes. Vos compétences techniques : * Très bonne maîtrise des...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "niveau",
-        "date",
-        "lieu",
-        "poste",
         "annonce"
       ]
     },
@@ -472,31 +419,6 @@
         "experience",
         "date",
         "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-private-equity-cdi-paris",
-      "intitule": "Analyste Private Equity (CDI)",
-      "entreprise": "Michael Page",
-      "ville": "Paris",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-15",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9808990",
-      "extrait": "Développer, améliorer et surveiller les algorithmes de trading internes. Développer et améliorer les outils de suivi des risques, du P&L et les systèmes d'alerte. Définir, suivre et optimiser les...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "lieu",
-        "poste",
         "annonce"
       ]
     },
@@ -800,31 +722,6 @@
       "a_confirmer": [
         "experience",
         "date",
-        "annonce"
-      ]
-    },
-    {
-      "id": "la-banque-postale-analyste-resolution-paris",
-      "intitule": "Analyste Résolution",
-      "entreprise": "La Banque Postale",
-      "ville": "Paris",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-13",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9743769",
-      "extrait": "L'AVP Enterprise Risk Manager contribue au développement et au renforcement du dispositif global de gestion des risques de la banque. Il assure la supervision des exigences réglementaires liées au...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "lieu",
-        "poste",
         "annonce"
       ]
     },
@@ -1732,29 +1629,6 @@
       ]
     },
     {
-      "id": "jobijoba-controleur-de-gestion-du-suivi-des-esms-de-la-protection-de-l-enfance-alpes-marit",
-      "intitule": "Contrôleur de gestion du suivi des esms de la protection de l'enfance",
-      "entreprise": "Non précisée",
-      "ville": "Alpes-Maritimes",
-      "region": "Côte d'Azur",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Débutant accepté",
-      "source": "Jobijoba",
-      "lien": "https://www.jobijoba.com/fr/annonce/54/cb8bee3404df307fe51ce921a832ca3b",
-      "extrait": "Contrôleur de gestion du suivi des esms de la protection de l'enfance (h/f) - Nice - Offre d'emploi Décembre 2026 - Jobijoba Assistant de carrière BÊTA J'estime mon salaire Mon CV Mes offres Mes alertes Se connecter Trouver un emploi TYPE DE CONTRAT Emploi CDI/CDD Missions d'intérim Offres d'alternance Astuces emploi Fiches entreprises Fiches métiers 0 km 10 km 15 km 20 km 50 km Rechercher Contrôleur de gestion du suivi des esms de la protection de l'enfance (h/f) Nice Fonction publique Territoriale Contrôleur de gestion Publiée le 21 juin Mission du poste Vos missions en quelques mots Au sein de la direction de l'enfance, le service du parcours et du pilotage de la protection de l'enfance a la responsabilité du pilotage technique, administratif, juridique et financier des dispositifs de protection de l'enfance. Le service est organisé en trois sections. Il élabore la politique publique de protection de l'enfance, accompagne et suit sa déclinaison opérationnelle au siège et en territoire et en contrôle la mise en œuvre en interne et par les opérateurs extérieurs. Au sein de la section gestion administrative et financière des établissements et services, le contrôleur de gestion du suivi des ESMS de la protection de l'enfance, contribue à la structuration, à la fiabilisation et à l'optimisation du pilotage économique des dispositifs, en développant des modèles de coûts robustes, des outils d'analyse performants et une stratégie tarifaire cohérente, afin d'améliorer la qualité des données, de comprendre les écarts observés et de fournir une aide à la décision éclairée à la direction. - Vous construirez un modèle de calcul de coût et des référentiels par dispositif ; - Vous construirez et mettrez en place des outils d'analyse, de pilotage, de régulation (indicateurs, tableaux de bord…) ; - Vous contribuerez à l'amélioration de la qualité des données ; - Vous identifierez et analyserez les causes et les effets des écarts ; - Vous élaborerez et déclinerez une stratégie de convergence tarifaire des dispositifs ; - Vous analyserez, interpréterez et présenterez les résultats d'un traitement statistique. Temps de travail : conforme au protocole sur le temps de travail 35 heures hebdomadaire. Par voie statutaire (Liste d'aptitude, mutation, détachement) ou exceptionnellement par voie contractuelle. Dans le cas d'un recrutement par voie « Contractuelle », les modalités du contrat seront en CDD de 3 ans renouvelable; Sur site : stationnement gratuit ; restaurant admini",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "contrat",
-        "date",
-        "lieu"
-      ]
-    },
-    {
       "id": "lynx-rh-controleur-de-gestion-h-f-provins",
       "intitule": "Contrôleur de gestion H/F",
       "entreprise": "Lynx RH",
@@ -1774,28 +1648,6 @@
       "a_confirmer": [
         "contrat",
         "niveau"
-      ]
-    },
-    {
-      "id": "ass-departementale-actions-educatives-controleur-se-de-gestion-h-f-nice",
-      "intitule": "Contrôleur(se) de Gestion (H/F)",
-      "entreprise": "Ass Departementale Actions Educatives",
-      "ville": "Nice 06000",
-      "region": "Côte d'Azur",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-09",
-      "contrat": "CDI",
-      "salaire": "45000 – 52000 € (YEAR)",
-      "experience": "Non précisée",
-      "source": "Jobijoba",
-      "lien": "https://www.jobijoba.com/fr/annonce/54/e29c8d45cc3d918b717475268bfb8bfa",
-      "extrait": "L'entreprise Groupe européen multi-sites en forte croissance, présent dans plusieurs pays et adossé à un groupe international, nous combinons un réseau de points de vente et une plateforme e-commerce. Nous menons aujourd'hui une transformation ambitieuse et renforçons notre équipe contrôle de gestion. Le poste Rattaché(e) à la Directrice du contrôle de gestion et en binôme avec un(e) contrôleur(se) de gestion, vous suivez et analysez la performance financière du groupe, au contact direct des équipes opérationnelles. C'est un poste formateur : vous serez exposé(e) très tôt aux sujets de direction (budget, reporting à l'actionnaire, plans d'économies) et vous prendrez des responsabilités à mesure que vous trouverez vos marques. Vos missions principales - Budget et prévisions : participer à l'élaboration du budget et des reprévisions, mensualiser le budget par pays, canal et site. - Reporting : produire les reportings hebdomadaires et mensuels à destination de l'actionnaire, analyser les écarts budget / prévisions / réalisé et en expliquer les causes. - Clôtures : contrôler les stocks et leur valorisation, vérifier les refacturations intragroupe, rapprocher le chiffre d'affaires et la marge avec la comptabilité. Participer aux inventaires et à la clôture annuelle. - Analyse des coûts : suivre les OPEX, les CAPEX et les plans d'économies, préparer les revues de performance avec les responsables budgétaires et proposer des pistes d'optimisation. - Outils et data : faire évoluer les KPI et contribuer au développement des rapports Power BI. ADAE Cabinet de recrutement Créateurs des plus belles carrières Recrutez les meilleurs talents et optimisez la performance et l’engagement de vos équipes. https://adae-rh.fr",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
       ]
     },
     {
@@ -1865,32 +1717,6 @@
       ]
     },
     {
-      "id": "michael-page-analyste-de-laboratoire-ile-de-france",
-      "intitule": "Analyste de laboratoire",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-de-laboratoire-hf/ref/jn-112026-7147194",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
-      ]
-    },
-    {
       "id": "groupe-talents-handicap-business-analyst-cash-management-services-financiers-paris-paris",
       "intitule": "Business Analyst Cash Management - Services financiers - Paris",
       "entreprise": "Groupe Talents Handicap",
@@ -1935,76 +1761,6 @@
       ]
     },
     {
-      "id": "michael-page-controleur-de-gestion-tresorerie-groupe-toulouse-ile-de-france",
-      "intitule": "Contrôleur de Gestion & Trésorerie Groupe Toulouse",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Trésorerie / Cash management",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/contr%C3%B4leur-de-gestion-tr%C3%A9sorerie-groupe-hf-hf/ref/jn-102026-7126922",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-private-equity-f-h-paris",
-      "intitule": "Analyste Private Equity (F/H)",
-      "entreprise": "Michael Page",
-      "ville": "Paris 75000",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-15",
-      "contrat": "CDI",
-      "salaire": "60000 – 80000 € (YEAR)",
-      "experience": "Non précisée",
-      "source": "Meteojob",
-      "lien": "https://www.meteojob.com/jobs/58691394",
-      "extrait": "Description du poste En tant qu'analyste Private Equity, vos missions s'articuleront autour des activités suivantes : Analyser les opportunités d'investissement afin d'évaluer leur pertinence financière et stratégique ; Préparer des modèles financiers pour soutenir l'étude des dossiers et les décisions d'investissement ; Réaliser des analyses de marché, de concurrence et de performance pour structurer les recommandations ; Participer à la préparation des notes d'investissement et des documents de présentation ; Contribuer aux travaux de due diligence en consolidant les informations financières disponibles ; Suivre les participations du portefeuille et mettre à jour les indicateurs de performance ; Préparer des reportings réguliers à destination de l'équipe du client ; Collaborer avec les interlocuteurs internes et externes sur les dossiers en cours. Les conditions prévues pour ce poste sont les suivantes : Contrat à durée indéterminée ; Rémunération comprise entre 60 000 € et 80 000 € selon profil. Si vous souhaitez mettre vos compétences d'analyse au service d'un poste d'analyste Private Equity à Paris, adressez votre candidature. Poste ouvert aux candidats en situation de handicap Description du profil Pour réussir en tant qu'analyste Private Equity, vous mobilisez les compétences suivantes : Vous maîtrisez l'analyse financière et la modélisation financière ; Vous savez analyser des états financiers et en tirer des conclusions structurées ; Vous utilisez Excel avec aisance pour construire et fiabiliser des modèles ; Vous êtes en mesure de synthétiser des données financières et de marché dans des supports clairs ; Vous connaissez les principales étapes d'analyse d'une opération d'investissement ; Vous êtes diplomé d'une grande école de commerce, d'ingénieurs ou d'une université reconnue L'entreprise : Michael Page Notre client est une société de gestion spécialisé en private equity.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "lieu",
-        "poste"
-      ]
-    },
-    {
-      "id": "indosuez-wealth-management-analyste-des-risques-de-credit-h-f-monaco",
-      "intitule": "Analyste des Risques de Crédit H/F",
-      "entreprise": "Indosuez Wealth Management",
-      "ville": "Monaco",
-      "region": "Côte d'Azur",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-15",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Jobijoba",
-      "lien": "https://www.jobijoba.com/fr/annonce/54/64c6ade9378cc5b2c5f3bce484710002",
-      "extrait": "Le titulaire du poste, rattaché au Service Analyse & Rédaction des Risques de Crédit, prendra en charge les missions ci-dessous : Analyse des demandes de crédit soumises par les unités commerciales, évaluer les risques associés et formaliser un avis argumenté. Analyses des bilans, retraitements nécessaires et attribution d’une notation appropriée. Présentation de la demande au titre des risques de contrepartie à la hiérarchie, et/ou au Comité des Crédits de la Banque en mettant l’accent sur l’évaluation des risques de contrepartie. Rédaction des actes liés aux engagements sur la base des matrices existantes. Assurer la mise en place et le suivi des opérations de crédit et des sûretés.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "lieu"
-      ]
-    },
-    {
       "id": "gie-sedna-sante-auditeur-interne-en-clinique-h-f-antibes",
       "intitule": "Auditeur interne en clinique (H/F)",
       "entreprise": "GIE SEDNA SANTE",
@@ -2022,108 +1778,6 @@
       "statut": "a_verifier",
       "date_approx": false,
       "a_confirmer": []
-    },
-    {
-      "id": "michael-page-analyste-middle-office-tresorerie-ile-de-france",
-      "intitule": "Analyste Middle office tresorerie",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Trésorerie / Cash management",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-middle-office-tresorerie-fh/ref/jn-072026-7070215",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-controleur-de-gestion-industriel-caen-ile-de-france",
-      "intitule": "Contrôleur de gestion industriel - Caen",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/contr%C3%B4leur-de-gestion-hf/ref/jn-072026-7071906",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-remuneration-et-avantages-sociaux-compensation-benefits-c-b-secteur",
-      "intitule": "Analyste Rémunération et Avantages Sociaux - Compensation & Benefits - C&B - secteur RETAIL",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/charg%C3%A9e-r%C3%A9mun%C3%A9ration-avantages-sociaux-fh/ref/jn-072026-7063922",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-sav-entreprise-leader-de-l-outillage-et-du-stockage-ile-de-france",
-      "intitule": "Analyste SAV Entreprise leader de l'outillage et du stockage",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-sav-fh/ref/jn-102025-6870716",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
-      ]
     },
     {
       "id": "credit-agricole-architecte-technique-et-applicatif-cash-management-h-f-montrouge",
@@ -2144,32 +1798,6 @@
       "date_approx": false,
       "a_confirmer": [
         "experience"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-pricing-groupe-industriel-blagnac-ile-de-france",
-      "intitule": "Analyste Pricing - Groupe Industriel - Blagnac",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-pricing-hf/ref/jn-122026-7163098",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
       ]
     },
     {
@@ -2215,56 +1843,6 @@
       ]
     },
     {
-      "id": "michael-page-gestionnaire-financements-tresorerie-et-administration-groupe-industriel-enga",
-      "intitule": "Gestionnaire Financements, Trésorerie et Administration - Groupe industriel engagé",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Trésorerie / Cash management",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/gestionnaire-financements-tresorerie-et-administration-hf/ref/jn-112026-7154379",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-controleur-de-gestion-ile-de-france",
-      "intitule": "Contrôleur de Gestion",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/responsable-contr%C3%B4le-de-gestion-fh/ref/jn-062026-7029568",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
       "id": "le-mercato-de-l-emploi-controleur-de-gestion-marketing-h-f-corbeil-essonnes",
       "intitule": "Contrôleur de gestion Marketing H/F",
       "entreprise": "Le Mercato de l'Emploi",
@@ -2286,31 +1864,6 @@
       ]
     },
     {
-      "id": "michael-page-controleur-de-gestion-industriel-ile-de-france",
-      "intitule": "Contrôleur de gestion industriel",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/controleur-de-gestion-fh/ref/jn-122026-7156876",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
       "id": "rh-mania-charge-d-affaires-en-corporate-finance-f-h-paris",
       "intitule": "Chargé d'Affaires en Corporate Finance F/H",
       "entreprise": "Rh Mania",
@@ -2329,32 +1882,6 @@
       "date_approx": false,
       "a_confirmer": [
         "lieu"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-fraude-lcb-ft-ile-de-france",
-      "intitule": "Analyste Fraude LCB-FT",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-fraude-lcb-ft-hf/ref/jn-102026-7124086",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
       ]
     },
     {
@@ -2399,31 +1926,6 @@
       "a_confirmer": [
         "experience",
         "lieu"
-      ]
-    },
-    {
-      "id": "michael-page-controleur-de-gestion-industriel-unique-nord-vendee-creation-de-poste-ile-de",
-      "intitule": "Contrôleur de Gestion Industriel Unique - Nord Vendée - Création de poste",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/contr%C3%B4leur-de-gestion-unique-site-industriel-hf/ref/jn-022026-6949133",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
       ]
     },
     {
@@ -2489,107 +1991,6 @@
       ]
     },
     {
-      "id": "michael-page-tresorier-groupe-international-ile-de-france",
-      "intitule": "Trésorier - Groupe international",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Trésorerie / Cash management",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/tr%C3%A9sorier-fh/ref/jn-082026-7089044",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-fournisseurs-ile-de-france",
-      "intitule": "Analyste fournisseurs",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-fournisseurs-fh/ref/jn-112026-7141285",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
-      ]
-    },
-    {
-      "id": "jobijoba-analyste-financier-rao-saint-denis-keolis-analyste-financier-il-y-a-12-h-analyste",
-      "intitule": "Analyste Financier RAO Saint-Denis Keolis Analyste financier Il y a 12 h - Analyste Financier RAO Stratégie-Finance contrôle et audit Keolis, l’un des l",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Jobijoba",
-      "lien": "https://www.jobijoba.com/fr/annonce/54/dabf49f241a0aa61c0e4075c35a4a15b",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-tresorier-groupe-multi-services-ile-de-france",
-      "intitule": "Trésorier - Groupe multi-services",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Trésorerie / Cash management",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/tresorier-fh/ref/jn-112026-7138866",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
       "id": "action-logement-auditeur-interne-h-f-paris",
       "intitule": "Auditeur Interne H/F",
       "entreprise": "Action Logement",
@@ -2634,31 +2035,6 @@
       ]
     },
     {
-      "id": "michael-page-controleur-de-gestion-lorient-creation-de-poste-ile-de-france",
-      "intitule": "Contrôleur de Gestion - Lorient - Création de Poste",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/controleur-de-gestion-fh-lorient/ref/jn-122026-7162753",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
       "id": "michael-page-controleur-de-gestion-f-h-puteaux",
       "intitule": "Controleur de gestion (F/H)",
       "entreprise": "Michael Page",
@@ -2676,29 +2052,6 @@
       "statut": "a_verifier",
       "date_approx": false,
       "a_confirmer": []
-    },
-    {
-      "id": "jobijoba-gestionnaire-middle-office-ile-de-france",
-      "intitule": "Gestionnaire middle office",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": null,
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Débutant accepté",
-      "source": "Jobijoba",
-      "lien": "https://www.jobijoba.com/fr/annonce/54/e793efeb5ff0f021eb7ce07832530942",
-      "extrait": "Gestionnaire middle office f/h - Offre d'emploi Décembre 2026 - Jobijoba Assistant de carrière BÊTA J'estime mon salaire Mon CV Mes offres Mes alertes Se connecter Trouver un emploi TYPE DE CONTRAT Emploi CDI/CDD Missions d'intérim Offres d'alternance Astuces emploi Fiches entreprises Fiches métiers 0 km 10 km 15 km 20 km 50 km Rechercher Gestionnaire middle office f/h CDI Gestionnaire middle office Publiée le Il y a 3 h Mission du poste BEHIVE est un cabinet de conseil en recrutement, par approche directe, positionné sur les métiers de la Banque, de l’Assurance, de la Finance, de l'AEC et de l'IT. Dans le cadre de son développement, notre client recherche un(e) Middle Officer. Au cœur de l’activité opérationnelle de la société de gestion, vous travaillerez en étroite collaboration avec les différentes équipes internes. Vos principales missions seront les suivantes : Assurer le suivi et le contrôle des opérations de marché tout au long de leur cycle de vie ; Effectuer les rapprochements avec les dépositaires et les contreparties, identifier les écarts et assurer leur résolution ; Contrôler la valorisation des portefeuilles, les positions, les flux financiers ainsi que la fiabilité des données ; Assurer le suivi des opérations sur titres (OST) et des événements de crédit impactant les portefeuilles ; Collaborer quotidiennement avec les équipes Front Office, Back Office, Compliance et IT afin de garantir le bon déroulement de la chaîne opérationnelle. Ce poste de Gestionnaire Middle Office F/H est fait pour vous si vous justifiez des compétences suivantes : Titulaire d’un Bac +4/5 en finance, économie ou équivalent, vous disposez idéalement d’une première expérience en Middle Office au sein d’une société de gestion d’actifs ; Bonne maîtrise d’Excel, la connaissance de Bloomberg et de VBA serait un atout ; Bonne compréhension des instruments obligataires et des produits de taux, avec un intérêt pour les marchés du crédit ; Anglais courant, à l’écrit comme à l’oral ; Rigueur, curiosité, esprit d’analyse et sens de l’organisation ; Excellent relationnel, autonomie et capacité à travailler en transversalité avec les différentes équipes. Postuler Créer une alerte Alerte activée Sauvegardée Sauvegarder Offre similaire Gestionnaire middle-office h/f Paris CDI Covea Finance Gestionnaire middle office Offre similaire Responsable middle office (h/f) (cdi) Paris 8ème CDI MacAnders Gestionnaire middle office Offre similaire Cdi - responsable middle office h/f - paris Pa",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "contrat",
-        "date",
-        "lieu"
-      ]
     },
     {
       "id": "club-med-business-analyst-it-treasury-payments-h-f-paris",
@@ -2742,56 +2095,6 @@
       "a_confirmer": [
         "experience",
         "comptable"
-      ]
-    },
-    {
-      "id": "michael-page-controleur-de-gestion-et-financier-ile-de-france",
-      "intitule": "Contrôleur de gestion et financier",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/controleur-de-gestion-et-financier-h-f-fh/ref/jn-122026-7166012",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
-      "id": "michael-page-analyste-credits-entreprises-ile-de-france",
-      "intitule": "Analyste crédits entreprises",
-      "entreprise": "Non précisée",
-      "ville": "Île-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": null,
-      "contrat": "CDI à confirmer",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Michael Page",
-      "lien": "https://www.michaelpage.fr/job-detail/analyste-credits-entreprises-hf/ref/jn-112026-7155434",
-      "extrait": "",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "contrat",
-        "date",
-        "lieu",
-        "annonce"
       ]
     },
     {
@@ -3469,31 +2772,6 @@
       ]
     },
     {
-      "id": "la-banque-postale-75-analyste-resolution-paris",
-      "intitule": "Analyste Résolution",
-      "entreprise": "La Banque Postale",
-      "ville": "Paris",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-13",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9743769",
-      "extrait": "Descriptif du poste:\\n\\n Responsable Assurance Qualité Affaires (H/F)\\n Localisation : 78\\n Démarrage : janvier 2027\\n Mission de longue durée\\nALTINOV est un cabinet de Conseil indépendant en...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "lieu",
-        "poste",
-        "annonce"
-      ]
-    },
-    {
       "id": "ministere-de-la-culture-charge-du-suivi-des-credits-d-investissement-dgca-paris-ile-de-fra",
       "intitule": "Chargé du suivi des crédits d'investissement - DGCA",
       "entreprise": "Ministère de la Culture",
@@ -3627,27 +2905,6 @@
       "date_approx": false,
       "a_confirmer": [
         "niveau",
-        "poste"
-      ]
-    },
-    {
-      "id": "b-workshop-analyste-tma-netsuite-finance-grenoble-auvergne-rhone-alpes",
-      "intitule": "Analyste TMA NetSuite Finance",
-      "entreprise": "b.workshop",
-      "ville": "Grenoble  Auvergne-Rhone-Alpes",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-11",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "0 an minimum détecté",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/b-workshop/jobs/developpeur-analyste_clichy",
-      "extrait": "b.workshop recrute un(e) Analyste TMA NetSuite Finance en CDI pour rejoindre son équipe support de huit personnes. Vous analyserez et résoudrez les demandes de support des clients, accompagnerez les petites évolutions et contribuerez aux transitions de projet vers le support ; vous pourrez aussi aider sur des projets d’implémentation. Le poste s’adresse à un profil Bac+3 ayant des notions en systèmes d’information et une première expérience en finance. Il est basé à Clichy, Lyon, Nantes ou Grenoble. ['Analyser et résoudre les demandes de support de nos clients NetSuite dans le domaine Finance.', 'Accompagner les clients et les développeurs dans la réalisation de petites demandes d’évolution.', 'Participer aux transitions de projet vers le support pour les nouvelles TMA et, éventuellement, aider les consultants lors de projets d’implémentation.'] Vous avez des notions sur les Systèmes d’Information, et une première expérience dans le domaine de la Finance qui vous permettront d'appréhender les problématiques de nos clients. Vous devez avoir un bon esprit d’analyse, savoir vous mettre au service du client, travailler en autonomie et gérer les priorités. Analyser et résoudre les demandes de support de nos clients NetSuite dans le domaine Finance. Accompagner les clients et les développeurs dans la réalisation de petites demandes d’évolution. Participer aux transitions de projet vers le support pour les nouvelles TMA et, éventuellement, aider les consultants lors de projets d’implémentation. Expérience minimum 3.0 ans d'expérience",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
         "poste"
       ]
     },
@@ -3880,30 +3137,6 @@
       ]
     },
     {
-      "id": "geodis-92-analyste-restructuring-et-modelisation-financiere-levallois-perret",
-      "intitule": "Analyste Restructuring et Modélisation Financière",
-      "entreprise": "GEODIS",
-      "ville": "Levallois-Perret",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-10",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9662011",
-      "extrait": "Développer, améliorer et surveiller les algorithmes de trading internes. Développer et améliorer les outils de suivi des risques, du P&L et les systèmes d'alerte. Définir, suivre et optimiser les...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "poste",
-        "annonce"
-      ]
-    },
-    {
       "id": "aphp-direction-de-la-recherche-clinique-et-de-l-innovation-drci-controleur-de-gestion-pari",
       "intitule": "Contrôleur de gestion",
       "entreprise": "APHP - Direction de la Recherche Clinique et de l'Innovation (DRCI)",
@@ -4012,30 +3245,6 @@
       "a_confirmer": [
         "experience",
         "date",
-        "annonce"
-      ]
-    },
-    {
-      "id": "ingeniance-75-analyste-support-it-n2-n3-applications-financieres-salle-des-marches-paris-e",
-      "intitule": "Analyste Support IT N2 - N3 Applications Financières - Salle des Marchés",
-      "entreprise": "Ingeniance",
-      "ville": "Paris 1er Arrondissement",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-10",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9660074",
-      "extrait": "Izzytech est un cabinet de recrutement situé à Chennevières-sur-Marne (94). Entreprise à taille humaine, on n'en reste pas moins professionnel en alliant proximité et réactivité. Spécialisé dans le...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "poste",
         "annonce"
       ]
     },
@@ -4291,30 +3500,6 @@
       ]
     },
     {
-      "id": "bnp-paribas-75-analyste-normes-prudentielles-risque-de-credit-paris",
-      "intitule": "ANALYSTE NORMES PRUDENTIELLES RISQUE DE CREDIT",
-      "entreprise": "BNP Paribas",
-      "ville": "Paris",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-09",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9605986",
-      "extrait": "AU QUOTIDIEN, ÇA DONNE QUOI ? Au sein de BNP Paribas CIB Global Banking, vous rejoindrez une équipe reconnue pour son expertise en assurance-crédit. Au cœur des enjeux de financement, de gestion du...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "lieu",
-        "annonce"
-      ]
-    },
-    {
       "id": "julius-baer-lombard-mortgage-credit-risk-management-officer-100-d-monaco-monaco-monaco",
       "intitule": "Lombard/mortgage Credit Risk Management Officer 100%/d)",
       "entreprise": "Julius Baer",
@@ -4334,31 +3519,6 @@
       "a_confirmer": [
         "experience",
         "contrat",
-        "annonce"
-      ]
-    },
-    {
-      "id": "bnp-paribas-75-analyste-reporting-finance-capital-market-products-paris",
-      "intitule": "Analyste Reporting Finance - Capital Market Products",
-      "entreprise": "BNP Paribas",
-      "ville": "Paris",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-09",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "France Travail",
-      "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9606002",
-      "extrait": "AUCUN CV envoyé sur cette offre ne sera transmis. Vous devez obligatoirement postuler sur le site de la mairie de La Courneuve. https://lacourneuve.nous-recrutons.fr/ A l'interface des trois...",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": true,
-      "a_confirmer": [
-        "experience",
-        "date",
-        "lieu",
-        "poste",
         "annonce"
       ]
     },
@@ -4451,28 +3611,6 @@
       "a_confirmer": [
         "experience",
         "niveau"
-      ]
-    },
-    {
-      "id": "credit-agricole-cib-analyste-quantitatif-global-repo-indexing-delta-one-montrouge-ile-de-f",
-      "intitule": "Analyste Quantitatif - Global Repo & Indexing / Delta One",
-      "entreprise": "Crédit Agricole CIB",
-      "ville": "Montrouge  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-09",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/analyste-quantitatif-global-repo-indexing-delta-one_montrouge",
-      "extrait": "Crédit Agricole CIB recrute un Analyste Quantitatif Front Office pour renforcer la recherche quantitative dérivés actions, au sein du pôle Global Repo & Indexing / Delta One. Vous développerez et maintiendrez des modèles de valorisation et de risque pour les produits Delta One et les opérations de securities lending, modéliserez les courbes de repo et de dividendes, et accompagnerez le trading, la validation et la mise en production. Le poste implique des échanges quotidiens avec les équipes de trading, risques et IT. ['Développer les pricers et les modèles de gestion du risque pour les produits Delta One, notamment les TRS, Futures, Basket Swaps et Cancellable Swaps.', 'Modéliser les courbes de repo et de dividendes ainsi que les opérations de securities lending et borrowing avec gestion de l’inventaire de titres.', 'Améliorer les méthodologies de valorisation et de calcul des sensibilités, puis accompagner la validation et la mise en production des développements.'] Développer les pricers et les modèles de gestion du risque pour les produits Delta One, notamment les TRS, Futures, Basket Swaps et Cancellable Swaps. Modéliser les courbes de repo et de dividendes ainsi que les opérations de securities lending et borrowing avec gestion de l’inventaire de titres. Améliorer les méthodologies de valorisation et de calcul des sensibilités, puis accompagner la validation et la mise en production des développements.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
       ]
     },
     {
@@ -4780,27 +3918,6 @@
       ]
     },
     {
-      "id": "deloitte-junior-analyste-cybersecurite-gestion-des-risques-paris-ile-de-france",
-      "intitule": "Junior – Analyste Cybersécurité & Gestion des Risques",
-      "entreprise": "Deloitte",
-      "ville": "Paris  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-04",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "1 an minimum détecté",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/deloitte/jobs/junior-analyste-cybersecurite-gestion-des-risques-f-h_paris",
-      "extrait": "Rejoignez Deloitte, un leader mondial du conseil, de l'audit et de l'expertise comptable. En tant qu'Analyste Cybersécurité & Gestion des Risques, vous serez intégré à une équipe dynamique et contribuerez à la protection des informations sensibles de l'entreprise. Vous participerez à l'analyse des risques cyber, à l'implémentation des mesures de sécurité, au pilotage du plan de surveillance SSI, à la gestion des incidents et au suivi des plans de conformité. ['Contribuer à la préparation et à la réalisation des analyses de risques SSI, puis suivre l’évolution des risques cyber et de leurs plans de traitement.', 'Intervenir en appui de la maîtrise d’ouvrage sur les projets de déploiement de mesures et solutions de sécurité, de la définition des besoins au suivi de leur mise en œuvre.', 'Contribuer au pilotage et à l’amélioration continue du plan annuel de surveillances SSI, en préparant, suivant et consolidant les activités de contrôle.'] Et si c’était vous ? Votre profil : Diplômé(e) d'une école d'ingénieurs?ou?équivalent, vous avez une spécialisation?dans le domaine de la sécurité informatique. Vous êtes curieux(se) et passionné(e) par la cybersécurité. Vous faites preuve d’excellentes capacités d’analyse et d’un fort esprit critique. Vous êtes rigoureux(se) et disposez d’une réelle capacité d’organisation. Vous avez un bon relationnel et appréciez le travail en équipe. Vous possédez de bonnes qualités rédactionnelles en français et en anglais. Vous avez au moins 1 an d’expérience sur un poste similaire. Contribuer à la préparation et à la réalisation des analyses de risques SSI, puis suivre l’évolution des risques cyber et de leurs plans de traitement. Intervenir en appui de la maîtrise d’ouvrage sur les projets de déploiement de mesures et solutions de sécurité, de la définition des besoins au suivi de leur mise en œuvre. Contribuer au pilotage et à l’amélioration continue du plan annuel de surveillances SSI, en préparant, suivant et consolidant les activités de contrôle. Expérience minimum 5.0 ans d'expérience",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "poste"
-      ]
-    },
-    {
       "id": "approach-people-recruitment-75-fp-a-analyst-paris-paris-er-arrondissement",
       "intitule": "Fp&A Analyst - Paris",
       "entreprise": "Approach People Recruitment",
@@ -4885,28 +4002,6 @@
       "date_approx": false,
       "a_confirmer": [
         "experience"
-      ]
-    },
-    {
-      "id": "credit-agricole-cib-analyste-validation-modeles-d-ia-montrouge-ile-de-france",
-      "intitule": "Analyste Validation Modèles d'IA",
-      "entreprise": "Crédit Agricole CIB",
-      "ville": "Montrouge  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-04",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/analyste-validation-modeles-d-apos-ia-h-f_montrouge",
-      "extrait": "Rejoignez la Direction des Risques et du Contrôle Permanent (RPC) de Crédit Agricole CIB, où vous serez responsable de l'analyse et de la validation des modèles d'IA et de Machine Learning. Vous travaillerez sur l'ensemble des modèles de la banque, tant en France qu'à l'international, et serez en charge de l'évaluation de la performance des modèles, de l'explicabilité des résultats et de la documentation. ['Analyser les algorithmes de Machine Learning et d’IA afin d’évaluer la solidité de leurs concepts et leur adéquation aux besoins et usages métiers.', 'Examiner les étapes de développement, les données, les algorithmes, la calibration, la stabilité, l’explicabilité et les performances des modèles.', 'Implémenter ou réimplémenter des modèles, réaliser des tests de sensibilité et des backtests, puis documenter les résultats et les actions correctrices dans un rapport de validation.'] Analyser les algorithmes de Machine Learning et d’IA afin d’évaluer la solidité de leurs concepts et leur adéquation aux besoins et usages métiers. Examiner les étapes de développement, les données, les algorithmes, la calibration, la stabilité, l’explicabilité et les performances des modèles. Implémenter ou réimplémenter des modèles, réaliser des tests de sensibilité et des backtests, puis documenter les résultats et les actions correctrices dans un rapport de validation.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
       ]
     },
     {
@@ -5102,49 +4197,6 @@
       ]
     },
     {
-      "id": "credit-mutuel-alliance-federale-analyste-cybersecurite-cert-puteaux-ile-de-france",
-      "intitule": "Analyste cybersécurité - CERT",
-      "entreprise": "Crédit Mutuel Alliance Fédérale",
-      "ville": "Puteaux  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-02",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-cybersecurite-f-h-cert_puteaux",
-      "extrait": "Rejoignez Euro-Information, la filiale technologique du Crédit Mutuel Alliance Fédérale. En tant qu'Analyste Cybersécurité, vous ferez partie de l'équipe CERT, en charge de l'anticipation et de la réponse aux incidents de sécurité. Vous analyserez les incidents de sécurité, participerez à la gestion des crises, et contribuerez à la veille sur les cybermenaces. Vous bénéficierez d'une rémunération fixe, de congés payés, d'une prime de participation, et d'autres avantages. ['Analyser les incidents de sécurité du système d’information et piloter leur résolution en lien avec les experts du Groupe.', 'Participer à la gestion des crises de sécurité et réaliser des investigations numériques sur des équipements potentiellement compromis ou des usages déviants.', 'Assurer une veille sur les cybermenaces et contribuer à la réduction des risques ainsi qu’à l’amélioration continue des activités du CERT.'] Analyser les incidents de sécurité du système d’information et piloter leur résolution en lien avec les experts du Groupe. Participer à la gestion des crises de sécurité et réaliser des investigations numériques sur des équipements potentiellement compromis ou des usages déviants. Assurer une veille sur les cybermenaces et contribuer à la réduction des risques ainsi qu’à l’amélioration continue des activités du CERT.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
-      ]
-    },
-    {
-      "id": "bnp-paribas-analyste-normes-prudentielles-risque-de-credit-paris-ile-de-france",
-      "intitule": "ANALYSTE NORMES PRUDENTIELLES RISQUE DE CREDIT",
-      "entreprise": "BNP Paribas",
-      "ville": "Paris  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-02",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/bnp-paribas/jobs/analyste-normes-prudentielles-risque-de-credit-h-f_paris_BP_1NMbDZP",
-      "extrait": "Rejoignez BNP Paribas, une banque leader en Europe. En tant qu'Analyste Normes Prudentielles Risque de Crédit, vous serez au cœur des interactions entre les métiers, les fonctions supports et les exigences réglementaires. Vous réaliserez des analyses normatives prudentielles, répondrez aux demandes d'interprétation des textes prudentiels, anticiperez l'impact des évolutions réglementaires et proposerez des solutions de traitement prudentiel adaptées. Ce poste offre des perspectives d'évolution vers des rôles d'expertise renforcée ou des fonctions transverses en interaction étroite avec les métiers et les fonctions. ['Réaliser des analyses prudentielles sur de nouvelles activités, de nouveaux produits ou des investissements.', 'Anticiper l’impact des évolutions réglementaires sur la mesure prudentielle des risques de crédit et de contrepartie.', 'Rédiger des spécifications réglementaires pour assurer la mise en œuvre opérationnelle des nouvelles réglementations au sein du Groupe.'] Réaliser des analyses prudentielles sur de nouvelles activités, de nouveaux produits ou des investissements. Anticiper l’impact des évolutions réglementaires sur la mesure prudentielle des risques de crédit et de contrepartie. Rédiger des spécifications réglementaires pour assurer la mise en œuvre opérationnelle des nouvelles réglementations au sein du Groupe.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience"
-      ]
-    },
-    {
       "id": "credit-mutuel-alliance-federale-specialiste-montage-ingenierie-financements-structures-acc",
       "intitule": "Spécialiste Montage - Ingénierie Financements Structurés Accompagnement Réseau - PARIS",
       "entreprise": "Crédit Mutuel Alliance Fédérale",
@@ -5163,29 +4215,6 @@
       "date_approx": false,
       "a_confirmer": [
         "experience"
-      ]
-    },
-    {
-      "id": "bnp-paribas-analyste-reporting-finance-capital-market-products-paris-ile-de-france",
-      "intitule": "Analyste Reporting Finance - Capital Market Products",
-      "entreprise": "BNP Paribas",
-      "ville": "Paris  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-12-02",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/bnp-paribas/jobs/analyste-reporting-finance-capital-market-products-h-f_paris",
-      "extrait": "Rejoignez BNP Paribas, un leader mondial des services bancaires et financiers. En tant qu'Analyste Reporting Finance - Capital Market Products, vous serez intégré à la Direction financière du Groupe, au sein du département Financial & Regulatory Reporting. Vous serez responsable de la production, du contrôle, de l'analyse et de la fiabilisation des informations comptables, financières et réglementaires relatives aux activités de marché du Groupe. Vous travaillerez en étroite collaboration avec diverses équipes et aurez l'opportunité de développer vos compétences en finance et réglementation. ['Synthétiser, analyser et fiabiliser le bilan et le compte de résultat du Groupe sur les activités de marché, notamment les portefeuilles de négociation, les dérivés, les opérations de pension et les titres.', 'Produire et analyser les états réglementaires financiers relatifs aux activités de marché, et contribuer aux notes annexes et documents de synthèse comptable.', 'Animer les processus de votre périmètre et participer aux projets d’automatisation des reportings et d’amélioration de l’efficacité des processus.'] Synthétiser, analyser et fiabiliser le bilan et le compte de résultat du Groupe sur les activités de marché, notamment les portefeuilles de négociation, les dérivés, les opérations de pension et les titres. Produire et analyser les états réglementaires financiers relatifs aux activités de marché, et contribuer aux notes annexes et documents de synthèse comptable. Animer les processus de votre périmètre et participer aux projets d’automatisation des reportings et d’amélioration de l’efficacité des processus.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste",
-        "comptable"
       ]
     },
     {
@@ -5415,28 +4444,6 @@
       "statut": "a_verifier",
       "date_approx": false,
       "a_confirmer": []
-    },
-    {
-      "id": "deloitte-auditeur-junior-analyste-nice-sophia-antipolis-sophia-antipolis",
-      "intitule": "Auditeur junior analyste - Nice Sophia Antipolis",
-      "entreprise": "Deloitte",
-      "ville": "Sophia Antipolis",
-      "region": "Côte d'Azur",
-      "categorie": "Transformation / Systèmes / Conseil",
-      "date_publication": "2026-11-28",
-      "contrat": "Temps plein (CDI à confirmer)",
-      "salaire": null,
-      "experience": "Débutant accepté",
-      "source": "LinkedIn",
-      "lien": "https://www.linkedin.com/jobs/view/4487303606",
-      "extrait": "Quel sera votre rôle dans la #TeamDeloitte ? Postes à pourvoir en septembre ou fin novembre 2027. Être auditeur aujourd’hui, c’est être au cœur de multiples expertises : financière, IT, Data Analytics, IA, ESG… Vous alliez analyse, curiosité et vision stratégique pour accompagner les transformations des organisations et garantir leur fiabilité. Acteur clé de la performance durable, vous collaborez avec des experts de tous horizons au sein du réseau Deloitte, en France comme à l’international. Vous intégrez nos équipes en tant qu’Auditeur junior pour accompagner nos équipes et participer à des missions ayant pour objectif d’apporter de la confiance aux utilisateurs des données financières et extra-financières (ESG). Vos missions sont : Analyser l’environnement des entreprises clientes, comprendre leur organisation, leur fonctionnement, leur actionnariat, leurs sources de revenus et de financement, mais aussi leurs enjeux, pour déterminer les risques auxquels elles sont exposées Mettre en place des procédures d’audit spécifiques pour analyser les activités de contrôles déployées par nos clients pour prévenir ou détecter les risques d’anomalies qui pourraient impacter la qualité et la pertinence de l’information financière En collaboration avec d’autres experts, effectuer des analyses pour déterminer si les transactions à l’origine de l’information financière sont valides et justes Vous réaliserez vos missions au sein de pratiques diversifiées : Grands Comptes, Middle Market et FSI ( Financial Services Industries). Tout au long de votre expérience, vous participez aux programmes de formations proposés pour développer vos compétences. Vous évoluez grâce à un management de proximité, de responsabilisation et d’accompagnement personnalisé. Les compétences clés que vous développerez sous deux ans : Excellence opérationnelle : technique comptable, financière, extra-financière (ESG) Esprit d’équipe collaboratif et encadrement Communication impactante et posture client Connaissance approfondie d’un ou plusieurs secteurs d’activités Et si c’était vous ? Vous êtes diplômés d’un Bac +5 (ou en cours de titularisation) en finance, comptabilité ou contrôle de gestion ; Ou vous avez un profil d’ingénieur et souhaitez conjuguer vos compétence techniques et d’analyse avec une expérience différentiente en finance Vous êtes rigoureux et doté d'un esprit d'initiative efficace, vous savez travailler en autonomie Vous faites preuve d'un bon sens relationnel et d'un excellent nive",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "contrat",
-        "comptable"
-      ]
     },
     {
       "id": "vif-vauban-infra-fibre-75-financial-controller-cdi-paris",
@@ -6041,28 +5048,6 @@
       ]
     },
     {
-      "id": "volkswagen-financial-services-analyste-risk-operationnel-des-tiers-roissy-en-france-ile-de",
-      "intitule": "Analyste Risk Opérationnel des Tiers",
-      "entreprise": "Volkswagen Financial Services",
-      "ville": "Roissy-en-France  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-11-17",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/volkswagen-financial-services/jobs/analyste-risk-operationnel-des-tiers-h-f_roissy-en-france",
-      "extrait": "Rejoignez Volkswagen Financial Services, une entreprise engagée dans le développement durable et la mobilité. En tant qu'Analyste Risk Opérationnel des Tiers, vous jouerez un rôle clé dans la maîtrise des risques liés à nos prestataires et la sécurisation de nos activités. Vous serez responsable de la gestion du registre des prestataires, de la contractualisation, du pilotage du dispositif TPRM, du développement de la culture des risques et de l'amélioration continue. ['Être garant du registre des prestataires et veiller à l’évaluation des risques.', 'Assurer la bonne application du processus de contractualisation avec les prestataires.', 'Piloter le dispositif TPRM (Third Party Risk Management).'] Être garant du registre des prestataires et veiller à l’évaluation des risques. Assurer la bonne application du processus de contractualisation avec les prestataires. Piloter le dispositif TPRM (Third Party Risk Management).",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
-      ]
-    },
-    {
       "id": "capgemini-it-business-analyst-corporate-banking-issy-les-moulineaux-ile-de-france",
       "intitule": "IT Business Analyst Corporate Banking",
       "entreprise": "Capgemini",
@@ -6146,28 +5131,6 @@
       "date_approx": false,
       "a_confirmer": [
         "experience"
-      ]
-    },
-    {
-      "id": "credit-agricole-cib-analyste-data-controle-de-la-qualite-des-donnees-reglementaires-saint",
-      "intitule": "Analyste Data - Contrôle de la Qualité des Données Réglementaires",
-      "entreprise": "Crédit Agricole CIB",
-      "ville": "Saint-Quentin-en-Yvelines  Ile-de-France",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-11-16",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Welcome to the Jungle",
-      "lien": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/analyste-data-reportings-reglementaires-h-f_saint-quentin",
-      "extrait": "Rejoignez la Direction OPC de CACIB, un acteur clé de la Banque. En tant qu'Analyste Data, vous serez responsable de la qualité et de la fiabilité des reportings réglementaires transactionnels. Vous travaillerez en étroite collaboration avec diverses équipes et aurez un impact direct sur la conformité réglementaire de la Banque. [\"Prendre en charge l'investigation des contrôles en échec détectés sur les flux de données réglementaires, analyser les causes racines des anomalies identifiées.\", \"Concevoir et implémenter de nouveaux contrôles de qualité de la donnée au sein de l'outil interne de contrôle, développer des scripts et automatisations en Python.\", \"Engager et coordonner l'ensemble des parties prenantes concernées pour assurer la résolution des anomalies dans les délais impartis.\"] Prendre en charge l'investigation des contrôles en échec détectés sur les flux de données réglementaires, analyser les causes racines des anomalies identifiées. Concevoir et implémenter de nouveaux contrôles de qualité de la donnée au sein de l'outil interne de contrôle, développer des scripts et automatisations en Python. Engager et coordonner l'ensemble des parties prenantes concernées pour assurer la résolution des anomalies dans les délais impartis.",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
       ]
     },
     {
@@ -6514,50 +5477,6 @@
       ]
     },
     {
-      "id": "exalt-company-analyste-quantitatif-finance-de-marche-h-f-paris",
-      "intitule": "Analyste Quantitatif - Finance de Marché H/F",
-      "entreprise": "eXalt Company",
-      "ville": "Paris 75000",
-      "region": "Île-de-France",
-      "categorie": "Finance d'entreprise / Analyse",
-      "date_publication": "2026-11-23",
-      "contrat": "CDI",
-      "salaire": "40000 – 60000 € (YEAR)",
-      "experience": "1 an minimum détecté",
-      "source": "Hellowork",
-      "lien": "https://www.hellowork.com/fr-fr/emplois/85788841.html",
-      "extrait": "Exp. 1 an . Les missions du poste eXalt est un cabinet de conseil structuré autour de trois univers : Tech & Digital, Finance de marché et Ingénierie. Nous accompagnons nos clients grâce à des expertises en Product / Project Management, Data & IA, Cybersécurité, Finance de Marché, Développement et Infrastructure. Créé en 2018 par 7 cofondateurs, eXalt est avant tout une aventure entrepreneuriale et collective qui rassemble aujourd'hui 1500 eXalté·e·s en France et à l'international : États-Unis, Canada, Portugal, Espagne, Royaume-Uni et Belgique. Notre philosophie est simple : une culture d'entreprise distinctive au service du développement et de l'épanouissement professionnel de chaque eXalté·e. En tant qu'Analyste Quantitatif en CDI, vos missions sont : Développer et améliorer les modèles de pricing des produits financiers (Dérivés, Taux, Actions, etc.), Analyser et modéliser les Risques de Marché et de Contrepartie, Participer à la validation et à l'optimisation des modèles existants, Implémenter des outils quantitatifs et des librairies en collaboration avec les équipes IT et le Front Office, Effectuer des backtests et des analyses statistiques pour améliorer les stratégies de trading, Rédiger des documents techniques et assurer une veille sur les innovations en Finance Quantitative. Le profil recherché 🎓 Vous êtes titulaire d'un diplôme d'ingénieur, spécialisé en finance de marché.💻 Vous maitrisez les langages de programmation : C++, C# et Python.🤝 Vous avez une réelle capacité à collaborer et à communiquer.🌐 La maîtrise de l'anglais est obligatoire.👔 Vous justifiez d'une première expérience en Finance de Marché. Bienvenue chez eXalt Company eXalt est un cabinet de conseil structuré autour de trois univers :Tech & Digital, Finance de marché et Ingénierie. Nous accompagnons nos clients grâce à des expertises en Product / Project Management, Data & IA, Cybersécurité, Finance de Marché, Développement et Infrastructure. Créé en 2018 par 7 cofondateurs, eXalt est avant tout une aventure entrepreneuriale et collective qui rassemble aujourd'hui 1500 eXalté·e·s en France et à l'international : États-Unis, Canada, Portugal, Espagne, Royaume-Uni et Belgique.Notre philosophie est simple : une culture d'entreprise distinctive au service du développement et de l'épanouissement professionnel de chaque eXalté·e. Mais aussi... Les étapes de recrutement : ☎️ Un premier échange téléphonique d'une dizaine de minutes pour prendre connaissance de vos attentes 5-10 min👤 Un ",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "lieu",
-        "poste"
-      ]
-    },
-    {
-      "id": "credit-agricole-cib-analyste-validation-modeles-d-ia-h-f-montrouge",
-      "intitule": "Analyste Validation Modèles d'IA H/F",
-      "entreprise": "Crédit Agricole CIB",
-      "ville": "Montrouge 92120",
-      "region": "Île-de-France",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": "2026-12-04",
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Hellowork",
-      "lien": "https://www.hellowork.com/fr-fr/emplois/86186284.html",
-      "extrait": "Les missions du poste Rejoignez les équipes de Crédit Agricole CIB, la banque de financement et d'investissement du groupe Crédit Agricole, 10e groupe bancaire mondial en taille de bilan*. Nous accompagnons les grandes entreprises et institutions financières dans leur développement et le financement de leurs projets. Pionniers dans la finance responsable, l'engagement social et environnemental sont au coeur de nos activités. Intégrer nos équipes c'est contribuer au développement d'une économie durable. Vous évoluerez dans un environnement multiculturel, à la fois dynamique et stimulant, dans lequel vous serez encouragé à innover et partager vos idées. Nous sommes une entreprise qui accompagne ses collaborateurs tout au long de leur parcours. Vous pourrez y développer vos compétences et accéder aux larges opportunités de carrière qu'offrent la diversité de nos métiers et nos 30 implantations internationales. Notre culture repose sur la force du collectif et l'esprit d'ouverture, où chacun est responsabilisé et valorisé. En agissant chaque jour dans l'intérêt de la société, Crédit Agricole CIB s'inscrit dans les valeurs du groupe qui est engagé en faveur des diversités et de l'inclusion et qui place l'humain au coeur de toutes ses transformations. Tous nos postes sont ouverts aux personnes en situation de handicap. Vous souhaitez prendre part à notre mission ? Rejoignez nos équipes ! *The Banker, Juillet 2025 La Direction des Risques et du Contrôle Permanent (RPC) maîtrise et contrôle l'ensemble des risques de Crédit Agricole CIB: risques individuels (ou risques de contrepartie), risques de marché, risques pays ou de portefeuille, risques opérationnels. Elle exerce ses missions dans le cadre de la ligne métier Risques du Groupe Crédit Agricole. L'équipe Validation des Risques de Modèle (VRM) est le département de RPC responsable de la validation des modèles et de la surveillance des risques de modèles. Il est constitué d'analystes quantitatifs en charge de s'assurer de la pertinence des méthodologies et de leur implémentation, et de mettre en place des processus et des outils de surveillance des modèles. Il intervient sur un périmètre transverse couvrant l'ensemble des modèles de la Banque en France comme à l'international. Missions : Vous êtes en charge d'analyser les algorithmes de Machine Learning et d'IA afin de vous assurer qu'ils reposent sur des concepts solides et qu'ils répondent aux besoins et à l'usage du métier. Vous étudiez les différentes étape",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "poste"
-      ]
-    },
-    {
       "id": "casden-banque-populaire-analyste-credit-h-f-champs-sur-marne",
       "intitule": "Analyste Crédit H/F",
       "entreprise": "CASDEN Banque Populaire",
@@ -6850,29 +5769,6 @@
       "date_approx": false,
       "a_confirmer": [
         "niveau",
-        "lieu"
-      ]
-    },
-    {
-      "id": "hellowork-analyste-des-risques-de-credit-indosuez-wealth-management-alpes-maritimes",
-      "intitule": "Analyste des Risques de Crédit - Indosuez Wealth Management",
-      "entreprise": "Non précisée",
-      "ville": "Alpes-Maritimes",
-      "region": "Côte d'Azur",
-      "categorie": "Autres métiers de la finance",
-      "date_publication": null,
-      "contrat": "CDI",
-      "salaire": null,
-      "experience": "Non précisée",
-      "source": "Hellowork",
-      "lien": "https://www.hellowork.com/fr-fr/emplois/86521306.html",
-      "extrait": "Offre Emploi CDI Analyste des Risques de Crédit Monaco - MC - Recrutement par Indosuez Wealth Management | Hellowork Aller au contenu principal Analyser mon CV Résumer l'offre Coach Emploi Bêta Fermer le coach emploi Chargement du coach emploi... Connectez-vous pour profiter de Coach Emploi Analyse de CV Résumé d'offre Entretien avec un coach virtuel … et bien plus ! Continuer avec un compte En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre politique de confidentialité . Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la notice d'information . Complétez votre profil pour recevoir des offres adaptées. Mon espace Mes CV vus Mes candidatures Mes alertes Mon profil Paramètres Déconnexion Téléchargez l'app et postulez dans les premiers ! Trouver mon j ob s Trouver mon e ntreprise s Menu Fermer le menu Accès recruteur Retour au menu Diffuser ma première offre Déjà client Emploi Retour au menu Missions d'intérim Offres de stage Offres en alternance Créer mon alerte Déposer mon CV Salaire brut net Formation Se connecter Se connecter S'inscrire Téléchargez l'app et postulez dans les premiers ! Mon espace Mes CV vus Mes candidatures Mes alertes Mon profil Paramètres Déconnexion https://www.hellowork.com/fr-fr/emplois/86521306.html Ajouter l'offre aux favoris Pas de salaire renseigné Le recruteur n'a pas communiqué le salaire pour cette offre, ou n'a pas souhaité l'afficher. C'est noté Le job Postuler sur le site du recruteur Analyste des Risques de Crédit H/F Indosuez Wealth Management Monaco - MC CDI Pas de salaire renseigné Banque • Assurance • Finance Lire dans l'app À noter sur ce job Vous avez ces compétences ? Cliquez dessus pour les ajouter rapidement à votre profil ! Risques financiers Détail du poste Le titulaire du poste, rattaché au Service Analyse & Rédaction des Risques de Crédit, prendra en charge les missions ci-dessous: Analyse des demandes de crédit soumises par les unités commerciales, évaluer les risques associés et formaliser un avis argumenté. Analyses des bilans, retraitements nécessaires et attribution d'une notation appropriée. Présentation de la demande au titre des risques de contrepartie à la hiérarchie, et/ou au Comité des Crédits de la Banque en mettant l'accent sur l'évaluation des risques de contrepartie. Rédaction des actes liés aux engagements sur la base des matrices existantes. Assurer la mise en place et le suivi des opérat",
-      "premiere_detection": "2026-12-15",
-      "statut": "a_verifier",
-      "date_approx": false,
-      "a_confirmer": [
-        "experience",
-        "date",
         "lieu"
       ]
     }

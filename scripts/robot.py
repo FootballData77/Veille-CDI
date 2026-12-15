@@ -80,7 +80,7 @@ TITLE_OK = re.compile(
     r"consultant.*(finance|tr[ée]sor|cfo|epm|kyriba|sap)|business analyst.*(finance|paiement|cash|tr[ée]sor)|"
     r"asset manag|investissement|liquidit|alm|moyens de paiement|paiements?|payment|"
     r"contr[ôo]le financier|performance financi|reporting financier|business partner finance|"
-    r"charg[ée]e? d'affaires (entreprises|corporate)|corporate banking|analyste", re.I)
+    r"charg[ée]e? d'affaires (entreprises|corporate|middle|financ)|corporate banking", re.I)
 TITLE_BAD = re.compile(
     r"comptab|accountant|accounting|account payable|accounts receivable|credit control|recouvrement|"
     r"senior|s[ée]nior|\bsr\b|manager|responsable|directeur|directrice|director|head|chef|lead\b|principal|"
@@ -912,8 +912,10 @@ def make_generic(name):
                                     "entreprise": "", "lieu": loc, "date": None, "lien": base + m.group(1),
                                     "id_src": m.group(1), "famille": fam, "texte": "", "contrat": None, "_lieu_requete": True})
                         stat(name, annonces=1)
-                    if not seen:
+                    if not seen and not STATS[name]["annonces"]:
                         stat(name, note="page lue mais aucune annonce reconnue")
+                    elif seen:
+                        stat(name, note="")
                 except Exception as e:  # noqa
                     stat(name, erreurs=1, note=str(e)[:80])
                 pause(0.8, 1.5)
@@ -1067,6 +1069,8 @@ def main():
             pass
         pause(0.3, 0.8)
         reg = region_of(j.get("lieu"))
+        if j.get("_lieu_requete") and j["source"] in GENERIC:
+            reg = None  # lieu non confirmé par l'annonce elle-même : piste écartée
         if not reg:
             rejected["lieu"] += 1
             continue
