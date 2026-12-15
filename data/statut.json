@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T15:58:38+01:00",
-  "maj": "2026-12-15T16:19:48+01:00",
+  "maj": "2026-12-15T16:20:36+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 6/8 : éditeurs et cabinets de conseil",
-  "etapes_faites": 5,
+  "etape": "Étape 7/8 : Côte d'Azur / Monaco et « Autres métiers de la finance »",
+  "etapes_faites": 6,
   "etapes_total": 8,
   "sources_faites": [
     "Apec",
@@ -24,7 +24,9 @@
     "Meteojob",
     "Robert Walters / Walters People",
     "Page Personnel",
-    "Sites carrières : Thales, SANEF, Indosuez, BPCE, Crédit Agricole CIB, Swan (Teamtailor)"
+    "Sites carrières : Thales, SANEF, Indosuez, BPCE, Crédit Agricole CIB, Swan (Teamtailor)",
+    "Conseil : Deloitte, EY, Forvis Mazars, Sia Partners, Accenture, BDO, UTSIT",
+    "ZipRecruiter"
   ],
   "offres_trouvees": 0,
   "journal": [
@@ -71,6 +73,10 @@
     {
       "heure": "16:19",
       "texte": "Grands groupes et banques (Thales, SANEF, Indosuez, BPCE / Banque Populaire, Caisse d'Epargne, Crédit Agricole CIB, Swan) : 0 retenue (2 à 6 ans exigés ou publication > 30 j)"
+    },
+    {
+      "heure": "16:20",
+      "texte": "Conseil et éditeurs (Deloitte, EY, Forvis Mazars, Sia, Accenture, UTSIT, BDO) : 0 retenue (dates de publication anciennes ou non vérifiables)"
     }
   ]
 }
