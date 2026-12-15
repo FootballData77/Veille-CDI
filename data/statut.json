@@ -1,13 +1,39 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-15T13:50:00+01:00",
-  "maj": "2026-12-15T14:10:00+01:00",
+  "maj": "2026-12-15T14:27:00+01:00",
   "titre": "Recherche élargie – priorité Île-de-France (30 jours)",
-  "etape": "Recherche toujours en cours (priorité Île-de-France) – les nouvelles offres s'afficheront à la fin",
-  "etapes_faites": 0,
+  "etape": "Terminé : 5 nouvelles offres vérifiées (Île-de-France 3, autres régions 2), lettres incluses.",
+  "etapes_faites": 8,
   "etapes_total": 8,
-  "sources_faites": [],
-  "offres_trouvees": 0,
+  "sources_faites": [
+    "Apec",
+    "France Travail",
+    "LinkedIn Jobs",
+    "Welcome to the Jungle",
+    "Indeed",
+    "Hellowork",
+    "Cadremploi",
+    "JobTeaser",
+    "Meteojob",
+    "Glassdoor",
+    "Wizbii",
+    "Jobs.makesense",
+    "JuniorJobFinance",
+    "AFTE",
+    "eFinancialCareers",
+    "Fed Finance",
+    "Michael Page",
+    "Page Personnel",
+    "Hays",
+    "Robert Walters",
+    "Robert Half",
+    "Expectra / Walters People / Spring",
+    "Grands groupes et banques",
+    "Conseil et éditeurs",
+    "Côte d'Azur / Monaco"
+  ],
+  "offres_trouvees": 5,
   "journal": [
     {
       "heure": "13:50",
@@ -16,6 +42,14 @@
     {
       "heure": "14:10",
       "texte": "Recherche toujours en cours"
+    },
+    {
+      "heure": "14:12",
+      "texte": "Plateformes, cabinets, grands groupes, conseil et Côte d'Azur interrogés (28 sources)"
+    },
+    {
+      "heure": "14:27",
+      "texte": "Terminé : 5 nouvelles offres (AP-HP DRCI, NW, Michael Page moyens de paiement, VINCI Construction, L'Oréal Caudry) ; Côte d'Azur : rien de nouveau"
     }
   ]
 }
