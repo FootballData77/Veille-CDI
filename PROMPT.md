@@ -32,7 +32,7 @@ Aucun quota ou plafond de résultats.
 
 # Précisions ajoutées par le candidat
 
-**Fenêtre** : offres publiées dans les **30 derniers jours** (critère élargi par le candidat ; remplace les 14 jours ci-dessus).
+**Fenêtre** : offres publiées dans les **30 derniers jours** (critère élargi par le candidat).
 
 **Expérience** : le candidat a environ 2 ans d'expérience EN COMPTANT stages et alternance (6 mois + 6 mois chez Bouygues Immobilier, 1 an d'alternance chez Bouygues Construction), moins hors alternance. CONSERVER : débutant accepté, jeune diplômé, première expérience, 0-1 an, 1 an, 1-2 ans, 0-2 ans, ET les offres demandant 2 ans (ou « 2 à X ans ») uniquement si l'annonce précise explicitement que l'alternance et/ou les stages comptent, ou que les jeunes diplômés issus d'alternance sont acceptés. EXCLURE : 2 ans sans cette précision, et toute exigence de 3 ans ou plus. Si l'en-tête et le texte se contredisent, retenir l'exigence la plus élevée.
 
@@ -74,6 +74,6 @@ Les résultats sont stockés dans `data/offres.json`, que le site lit.
 ```
 
    `date_verifiee: false` = section « Date à confirmer ».
-3. **Ne jamais supprimer** les anciennes offres : le site masque automatiquement celles de plus de 14 jours. Si une offre connue a été retirée par l'employeur, ajouter `"retiree": true`.
+3. **Ne jamais supprimer** les anciennes offres : le site masque automatiquement celles de plus de 30 jours. Si une offre connue a été retirée par l'employeur, ajouter `"retiree": true`.
 4. **Passage du jour** : remplacer `dernier_passage` par `{ "date": "AAAA-MM-JJ", "nouvelles_offres": [ids nouveaux], "resume": "1-2 phrases, dont « Aucune nouvelle offre vérifiée. » le cas échéant" }`, ajouter `{ "date", "nouvelles", "note" }` à `historique`, mettre `derniere_mise_a_jour` à la date du jour.
 5. Le JSON doit rester valide (le vérifier avant de publier).
