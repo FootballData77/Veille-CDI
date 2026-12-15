@@ -3,37 +3,20 @@
   "dernier_passage": {
     "date": "2026-12-15",
     "nouvelles_offres": [
-      "astek-tresorier-paris",
-      "hays-tresorier-boulogne-billancourt",
-      "invivo-group-tresorier-front-office-paris",
-      "som-ortec-group-controleur-de-gestion-projet-ferroviaire-junior-fontenay-sous-bois",
-      "unibail-rodamco-westfield-finance-operations-analyst-westfield-rise-europe-paris",
-      "galeries-lafayette-controleur-de-gestion-paris",
-      "exail-tresorier-saint-germain-en-laye",
-      "belvedia-gestionnaire-de-tresorerie-cagnes-sur-mer",
-      "adae-controleur-de-gestion-nice",
-      "michael-page-controleur-de-gestion-commercial-biot",
-      "tressol-chabrier-tresorier-junior-perpignan",
-      "neptune-rh-tresorier-grenoble",
-      "delabie-controleur-de-gestion-financier-junior-friville-escarbotin",
-      "coop-time-controleur-de-gestion-junior-annecy",
-      "saleve-automobiles-controleur-de-gestion-junior-epagny-metz-tessy",
-      "joubert-france-lacour-controleur-de-gestion-industriel-junior-ambert",
-      "lynx-rh-controleur-de-gestion-junior-nancy",
-      "lactalis-controleur-de-gestion-industriel-junior-massegros",
-      "geolith-controleur-de-gestion-junior-schiltigheim",
-      "pierre-fabre-controleur-de-gestion-junior-cahors",
-      "gerard-bertrand-controleur-de-gestion-junior-narbonne",
-      "nocibe-tresorier-operationnel-lille",
-      "defi-rh-tresorier-front-office-ronchin"
+      "teract-controleur-de-gestion-montrouge"
     ],
-    "resume": "23 nouvelles offres vérifiées (Île-de-France : 7, Côte d'Azur : 3, autres régions : 13), dont 3 avec date à confirmer."
+    "resume": "1 nouvelle offre vérifiée lors du passage complémentaire (Île-de-France : 1 – Teract, Montrouge). Les autres pistes étaient déjà publiées ou non qualifiantes."
   },
   "historique": [
     {
       "date": "2026-12-15",
       "nouvelles": 23,
       "note": "Premier passage. 23 nouvelles offres vérifiées (Île-de-France : 7, Côte d'Azur : 3, autres régions : 13), dont 3 avec date à confirmer."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 1,
+      "note": "Passage complémentaire lancé manuellement. 1 nouvelle offre vérifiée lors du passage complémentaire (Île-de-France : 1 – Teract, Montrouge). Les autres pistes étaient déjà publiées ou non qualifiantes."
     }
   ],
   "offres": [
@@ -425,6 +408,23 @@
       "missions": "Pilotage de la trésorerie et de ses indicateurs, financements, placements et risques financiers, stratégies de couverture.",
       "pertinence": "Front office trésorerie ouvert à une première expérience. Date à confirmer : la fiche indiquait « publiée le 12/09/2026 », republiée vers le 14/12/2026.",
       "lien": "https://www.hellowork.com/fr-fr/emplois/80055989.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15"
+    },
+    {
+      "id": "teract-controleur-de-gestion-montrouge",
+      "intitule": "Contrôleur de Gestion H/F",
+      "entreprise": "Teract",
+      "ville": "Montrouge",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-14",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "2 à 5 ans (minimum 2 ans sur un poste similaire)",
+      "missions": "Accompagnement des responsables de gammes dans l'élaboration des business plans de lancement et les analyses post-lancement, appui aux négociations annuelles et à la politique tarifaire ; suivi des demandes d'achat, participation au budget, au forecast, aux clôtures et aux reportings, études ad hoc.",
+      "pertinence": "Poste de contrôle de gestion orienté business plans, budget et forecast ; minimum de 2 ans atteignable en comptant stages et alternance.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86474025.html",
       "source": "Hellowork",
       "premiere_detection": "2026-12-15"
     }
