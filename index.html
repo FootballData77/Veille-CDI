@@ -12,6 +12,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
 <title>Veille CDI</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 <style>
   :root{
     --bg:#F5F6FA; --card:#FFFFFF; --ink:#111827; --ink2:#4B5563; --muted:#9CA3AF; --line:#ECEEF3;
@@ -132,6 +133,10 @@
   .toast.on{opacity:1;transform:translate(-50%,0)}
   .hint{font-size:13px;color:var(--ink2);background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:12px 14px;margin:0 0 14px;display:flex;gap:10px;align-items:flex-start}
   .hint button{color:var(--muted);font-size:18px;line-height:1;margin-left:auto}
+  .form{display:grid;gap:10px}
+  .form label{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+  .form input{display:block;width:100%;margin-top:4px;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:16px;color:var(--ink);background:#FAFBFC;outline:none;text-transform:none;letter-spacing:0;font-weight:500}
+  .form input:focus{border-color:var(--primary);background:#fff}
   [hidden]{display:none!important}
 </style>
 </head>
@@ -182,6 +187,17 @@
 
   <!-- TAB: Suivi -->
   <section id="tab-suivi" hidden>
+    <div class="section-h"><h2>Mes coordonnées</h2><span>sur ce téléphone uniquement</span></div>
+    <div class="panel" style="padding:14px 16px">
+      <div class="form">
+        <label>Nom<input id="p-nom" autocomplete="name"></label>
+        <label>Ville<input id="p-ville" autocomplete="address-level2"></label>
+        <label>E-mail<input id="p-email" type="email" autocomplete="email"></label>
+        <label>Téléphone<input id="p-tel" type="tel" autocomplete="tel"></label>
+      </div>
+      <button class="btn primary" id="p-save" style="width:100%;margin-top:10px">Enregistrer</button>
+      <p style="font-size:12.5px;color:var(--muted);margin:10px 2px 0">Insérées automatiquement dans tes lettres et tes PDF. Elles ne sont jamais publiées sur le site.</p>
+    </div>
     <div class="section-h"><h2>Journal de la recherche</h2><span id="log-when"></span></div>
     <div class="panel"><ul class="tl" id="log"></ul></div>
     <div class="section-h"><h2>Sources consultées</h2><span id="src-n"></span></div>
@@ -238,6 +254,75 @@ const color = o => COLORS[[...company(o)].reduce((a,c) => a + c.charCodeAt(0), 0
 const isNew = o => (DATA?.dernier_passage?.nouvelles_offres || []).includes(o.id);
 const active = o => { const a = age(o); return !o.retiree && (a === null || a <= MAXAGE); };
 const expShort = s => { s = s || ""; const m = s.match(/(\d+\s*(à|-)\s*\d+\s*ans?|\d+\s*an[s]?\s*minimum|\d+\s*an[s]?)/i); if(/aucune|débutant|jeune dipl|première exp/i.test(s) && !m) return "Débutant accepté"; return m ? m[0].replace(/\s+/g," ") : (s.length > 22 ? "Voir détail" : s); };
+
+// ---- Profil (stocké sur l'appareil uniquement) ----
+let profile = store.get("profile", {});
+(function readHash(){
+  const m = location.hash.match(/profil=([^&]+)/);
+  if(!m) return;
+  try{
+    const p = JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));
+    profile = {nom:p.nom||"", ville:p.ville||"", email:p.email||"", tel:p.tel||""};
+    store.set("profile", profile);
+    setTimeout(() => toast("Coordonnées enregistrées sur ce téléphone"), 600);
+  }catch(e){}
+  history.replaceState(null, "", location.pathname + location.search);
+})();
+const profileOk = () => !!(profile.nom && (profile.email || profile.tel));
+const fmtTel = t => (t||"").replace(/\s+/g,"").replace(/^(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})$/, "$1 $2 $3 $4 $5");
+function fillLetter(t){
+  return (t||"")
+    .replace(/\[Prénom Nom\]/g, profile.nom || "[Prénom Nom]")
+    .replace(/\[Téléphone\]/g, profile.tel ? fmtTel(profile.tel) : "[Téléphone]")
+    .replace(/\[E-mail\]/g, profile.email || "[E-mail]")
+    .replace(/\[Ville\]/g, profile.ville || "[Ville]");
+}
+function fillProfileForm(){ $("p-nom").value = profile.nom||""; $("p-ville").value = profile.ville||""; $("p-email").value = profile.email||""; $("p-tel").value = profile.tel||""; }
+
+function makePDF(o){
+  if(!window.jspdf){ toast("Chargement du PDF… réessaie"); return; }
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({unit:"mm", format:"a4"});
+  const L = 22, R = 188, W = R - L; let y = 24;
+  const lines = (o.lettre||"").split("\n");
+  let i = 0;
+  while(i < lines.length && !/^Objet\s*:/i.test(lines[i])) i++;
+  const objet = (lines[i]||"").replace(/^Objet\s*:\s*/i,"");
+  let body = lines.slice(i+1).join("\n").trim().replace(/\n*\[Prénom Nom\]\s*$/,"").trim();
+  body = fillLetter(body);
+  // Expéditeur
+  doc.setFont("helvetica","bold"); doc.setFontSize(12); doc.text(profile.nom || "[Prénom Nom]", L, y); y += 5.5;
+  doc.setFont("helvetica","normal"); doc.setFontSize(10.5);
+  [profile.ville, profile.tel ? fmtTel(profile.tel) : "", profile.email].filter(Boolean).forEach(t => { doc.text(t, L, y); y += 4.8; });
+  // Destinataire
+  y += 6;
+  doc.setFont("helvetica","bold"); doc.text(company(o), R, y, {align:"right"}); y += 4.8;
+  doc.setFont("helvetica","normal"); doc.text(o.ville || "", R, y, {align:"right"}); y += 10;
+  const today = new Date().toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+  doc.text(`${profile.ville || "[Ville]"}, le ${today}`, R, y, {align:"right"}); y += 12;
+  // Objet
+  doc.setFont("helvetica","bold"); doc.setFontSize(11);
+  const ob = doc.splitTextToSize("Objet : " + objet, W); doc.text(ob, L, y); y += ob.length * 5.2 + 5;
+  // Corps
+  doc.setFont("helvetica","normal"); doc.setFontSize(11);
+  const LH = 5.1;
+  body.split(/\n\s*\n/).forEach(par => {
+    const t = par.replace(/\s*\n\s*/g," ").trim(); if(!t) return;
+    const wrapped = doc.splitTextToSize(t, W);
+    if(y + wrapped.length * LH > 280){ doc.addPage(); y = 24; }
+    wrapped.forEach((ln, k) => {
+      const last = k === wrapped.length - 1;
+      if(!last && wrapped.length > 1) doc.text(ln, L, y, {maxWidth:W, align:"justify"}); else doc.text(ln, L, y);
+      y += LH;
+    });
+    y += 3.2;
+  });
+  // Signature
+  y += 4; doc.text(profile.nom || "[Prénom Nom]", R, y, {align:"right"});
+  const clean = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Za-z0-9 \-]/g,"").replace(/\s+/g," ").trim();
+  doc.save(`Lettre de motivation - ${clean(profile.nom || "candidat")} - ${clean(company(o))}.pdf`);
+  toast("PDF téléchargé");
+}
 
 function toast(t){ const el = $("toast"); el.textContent = t; el.classList.add("on"); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("on"), 1800); }
 
@@ -332,8 +417,10 @@ function openSheet(id){
     </div>
     <div class="blk"><h4>Pourquoi ça te correspond</h4><div class="fit">${esc(o.pertinence)}</div></div>
     <div class="blk"><h4>Missions</h4><p>${esc(o.missions)}</p></div>
-    ${o.lettre ? `<div class="blk"><h4>Lettre de motivation</h4><div class="letter" id="letter">${esc(o.lettre)}</div>
-      <div class="row"><button class="btn soft" id="l-more">Tout afficher</button><button class="btn soft" id="l-copy">Copier</button></div></div>` : ""}
+    ${o.lettre ? `<div class="blk"><h4>Lettre de motivation</h4><div class="letter" id="letter">${esc(fillLetter(o.lettre))}</div>
+      <div class="row"><button class="btn soft" id="l-more">Tout afficher</button><button class="btn soft" id="l-copy">Copier</button></div>
+      <div class="row"><button class="btn soft" id="l-pdf" style="background:var(--primary-soft);color:var(--primary)">⬇︎ Télécharger en PDF</button></div>
+      ${profileOk() ? "" : '<p style="font-size:12.5px;color:var(--amber);margin:8px 2px 0">Renseigne tes coordonnées dans l\'onglet Suivi pour les ajouter à la lettre.</p>'}</div>` : ""}
     <div class="blk"><h4>Source</h4><p style="color:var(--ink2);font-size:14px">${esc(o.source || "—")}</p></div>
     <div class="sticky-actions"><div class="row">
       <button class="btn ${applied[o.id] ? "done" : "soft"}" id="mark">${applied[o.id] ? "✓ Postulé" : "Marquer comme postulé"}</button>
@@ -343,7 +430,8 @@ function openSheet(id){
   $("sheet").classList.add("on"); $("scrim").classList.add("on");
   document.body.style.overflow = "hidden";
   const lm = $("l-more"); if(lm) lm.onclick = () => { $("letter").classList.toggle("open"); lm.textContent = $("letter").classList.contains("open") ? "Réduire" : "Tout afficher"; };
-  const lc = $("l-copy"); if(lc) lc.onclick = () => navigator.clipboard.writeText(o.lettre).then(() => toast("Lettre copiée"), () => toast("Copie impossible"));
+  const lc = $("l-copy"); if(lc) lc.onclick = () => navigator.clipboard.writeText(fillLetter(o.lettre)).then(() => toast("Lettre copiée"), () => toast("Copie impossible"));
+  const lp = $("l-pdf"); if(lp) lp.onclick = () => makePDF(o);
   $("mark").onclick = () => {
     if(applied[o.id]) delete applied[o.id]; else applied[o.id] = new Date().toISOString();
     store.set("applied", applied);
@@ -405,6 +493,11 @@ document.addEventListener("click", e => {
   const t = e.target.closest("[data-tab]"); if(t){ setTab(t.dataset.tab); return; }
 });
 $("scrim").onclick = closeSheet;
+$("p-save").onclick = () => {
+  profile = {nom:$("p-nom").value.trim(), ville:$("p-ville").value.trim(), email:$("p-email").value.trim(), tel:$("p-tel").value.trim()};
+  store.set("profile", profile); toast("Coordonnées enregistrées");
+};
+fillProfileForm();
 document.addEventListener("keydown", e => { if(e.key === "Escape") closeSheet(); });
 let ty = null;
 $("sheet").addEventListener("touchstart", e => { ty = $("sheet").scrollTop <= 0 ? e.touches[0].clientY : null; }, {passive:true});
