@@ -1,0 +1,12 @@
+{
+  "en_cours": false,
+  "debut": null,
+  "maj": null,
+  "fin": null,
+  "etape": "Le robot n'a pas encore tourné.",
+  "etapes_faites": 0,
+  "etapes_total": 9,
+  "sources": {},
+  "nouvelles": [],
+  "pistes": []
+}
