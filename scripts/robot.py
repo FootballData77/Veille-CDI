@@ -113,6 +113,24 @@ def log(*a):
     print(time.strftime("%H:%M:%S"), *a, flush=True)
 
 
+SRC_END = [0.0]
+SRC_SECONDS = {"LinkedIn": 170, "Welcome to the Jungle": 90}
+
+
+def stop():
+    """Temps écoulé pour la source en cours (ou pour tout le passage)."""
+    return left() < 360 or time.time() > SRC_END[0]
+
+
+def diag(src, r):
+    """Note de diagnostic quand un site refuse le robot."""
+    body = re.sub(r"\s+", " ", r.text[:400])
+    who = "Cloudflare" if "cloudflare" in (r.headers.get("server", "") + body).lower() else \
+          "DataDome" if "datadome" in (str(r.headers) + body).lower() else r.headers.get("server", "?")
+    log(f"  [{src}] HTTP {r.status_code} ({who}) : {body[:200]}")
+    return f"HTTP {r.status_code} – protection {who}"
+
+
 def left():
     return BUDGET - (time.time() - START)
 
@@ -334,7 +352,7 @@ def src_linkedin():
         if kw not in KEYWORDS_SHORT:
             continue
         for loc, _ in LI_LOCS:
-            if left() < 600:
+            if stop():
                 return out
             if loc == "Monaco" and kw not in KEYWORDS_SHORT:
                 continue
@@ -430,7 +448,7 @@ def src_wttj():
            "Content-Type": "application/json"}
     since = int((dt.datetime.now(TZ) - dt.timedelta(days=MAXAGE)).timestamp())
     for kw, fam in KEYWORDS:
-        if left() < 600:
+        if stop():
             break
         reqs = []
         for idx in ("wttj_jobs_production_fr", "wttj_jobs_production_fr_published_at_desc"):
@@ -519,7 +537,7 @@ def src_apec():
         pass
     S.headers.update({"Accept": "application/json, text/plain, */*", "Origin": "https://www.apec.fr"})
     for kw, fam in KEYWORDS:
-        if left() < 600:
+        if stop():
             break
         for lieu, _ in APEC_LIEUX:
             if lieu != "711" and kw not in KEYWORDS_SHORT:
@@ -534,7 +552,7 @@ def src_apec():
                 r = S.post(url, json=body, timeout=20, headers={"Referer": "https://www.apec.fr/candidat/recherche-emploi.html/emploi"})
                 stat("Apec", requetes=1)
                 if r.status_code != 200:
-                    stat("Apec", erreurs=1, note=f"HTTP {r.status_code}")
+                    stat("Apec", erreurs=1, note=diag("Apec", r))
                     if r.status_code in (401, 403) and STATS["Apec"]["requetes"] >= 3:
                         S.headers.pop("Origin", None)
                         return out
@@ -588,7 +606,7 @@ def src_hellowork():
     for kw in KEYWORDS_SHORT:
         fam = dict(KEYWORDS).get(kw, "")
         for loc, _ in HW_LOCS:
-            if left() < 600:
+            if stop():
                 return out
             url = "https://www.hellowork.com/fr-fr/emploi/recherche.html?" + urlencode({"k": kw, "l": loc, "c": "CDI", "d": "m"})
             try:
@@ -673,14 +691,14 @@ def src_indeed():
     for kw in KEYWORDS_SHORT:
         fam = dict(KEYWORDS).get(kw, "")
         for loc in ("Île-de-France", "Alpes-Maritimes"):
-            if left() < 600:
+            if stop():
                 return out
             url = "https://fr.indeed.com/jobs?" + urlencode({"q": kw, "l": loc, "fromage": "30", "sc": "0kf:jt(permanent);", "sort": "date"})
             try:
                 r = get(url)
                 stat("Indeed", requetes=1)
                 if r.status_code != 200 or "mosaic-provider-jobcards" not in r.text:
-                    stat("Indeed", erreurs=1, note=f"HTTP {r.status_code} (protection anti-robot)")
+                    stat("Indeed", erreurs=1, note=diag("Indeed", r))
                     if r.status_code in (403, 429):
                         return out  # inutile d'insister
                     continue
@@ -732,14 +750,14 @@ def src_jobteaser():
     out = []
     for kw in KEYWORDS_SHORT:
         fam = dict(KEYWORDS).get(kw, "")
-        if left() < 600:
+        if stop():
             break
         url = "https://www.jobteaser.com/fr/job-offers?" + urlencode({"q": kw, "contract": "cdi", "position_category_uuid": "", "locale": "fr"})
         try:
             r = get(url)
             stat("JobTeaser", requetes=1)
             if r.status_code != 200:
-                stat("JobTeaser", erreurs=1, note=f"HTTP {r.status_code}")
+                stat("JobTeaser", erreurs=1, note=diag("JobTeaser", r))
                 if r.status_code in (403, 429):
                     return out
                 continue
@@ -788,7 +806,7 @@ def src_francetravail():
     for kw in KEYWORDS_SHORT:
         fam = dict(KEYWORDS).get(kw, "")
         for lieu, _ in FT_LIEUX:
-            if left() < 600:
+            if stop():
                 return out
             url = "https://candidat.francetravail.fr/offres/recherche?" + urlencode(
                 {"motsCles": kw, "lieux": lieu, "typeContrat": "CDI", "offresPartenaires": "true", "tri": "1", "emission": "31"})
@@ -821,13 +839,20 @@ def src_francetravail():
     return out
 
 
+FTDIAG = []
+
+
 def det_francetravail(j):
     try:
         r = get(j["lien"])
         if r.status_code != 200:
             return
         soup = BeautifulSoup(r.text, "html.parser")
-        desc = soup.select_one('[itemprop="description"]') or soup.select_one(".description")
+        desc = (soup.select_one('[itemprop="description"]') or soup.select_one(".description-offre")
+                or soup.select_one("div.description") or soup.select_one(".description"))
+        if not FTDIAG:
+            FTDIAG.append(1)
+            log("  [France Travail] classes trouvées :", sorted({c for t in soup.find_all(True) for c in (t.get("class") or []) if "desc" in c or "exp" in c})[:30])
         exp = soup.select_one('[itemprop="experienceRequirements"]')
         dp = soup.select_one('[itemprop="datePosted"]')
         j["texte"] = (desc.get_text(" ", strip=True) if desc else "") + (" Expérience : " + exp.get_text(" ", strip=True) if exp else "")
@@ -843,6 +868,71 @@ def det_francetravail(j):
         pass
 
 
+# ---------------- Sites « génériques » : page de résultats + annonce (JSON-LD) ----------------
+GEN_LOCS = [("Île-de-France", "Île-de-France"), ("Alpes-Maritimes", "Côte d'Azur")]
+GENERIC = {
+    "Cadremploi": ("https://www.cadremploi.fr/emploi/liste_offres?" + "motscles={kw}&localisation={loc}",
+                   r"(/emploi/detail_offre\?offreId=\d+)", "https://www.cadremploi.fr"),
+    "Meteojob": ("https://www.meteojob.com/jobsearch/offers?what={kw}&where={loc}&contract=CDI",
+                 r"(/jobs/\d+)", "https://www.meteojob.com"),
+    "Jobijoba": ("https://www.jobijoba.com/fr/query/?what={kw}&where={loc}&where_type=region",
+                 r"(/fr/annonce/\d+/[0-9a-f]{16,})", "https://www.jobijoba.com"),
+    "Michael Page": ("https://www.michaelpage.fr/jobs/{kwslug}?locations={loc}",
+                     r"(/job-detail/[^\"'?#]+/ref/jn-\d+-\d+)", "https://www.michaelpage.fr"),
+}
+
+
+def make_generic(name):
+    tpl, link_re, base = GENERIC[name]
+
+    def fn():
+        out = []
+        for kw in KEYWORDS_SHORT:
+            fam = dict(KEYWORDS).get(kw, "")
+            for loc, _ in GEN_LOCS:
+                if stop():
+                    return out
+                url = tpl.format(kw=quote(kw), loc=quote(loc), kwslug=quote(norm(kw).replace(" ", "-")))
+                try:
+                    r = get(url)
+                    stat(name, requetes=1)
+                    if r.status_code != 200:
+                        stat(name, erreurs=1, note=diag(name, r))
+                        if r.status_code in (403, 429) and STATS[name]["requetes"] >= 2:
+                            return out
+                        continue
+                    seen = set()
+                    soup = BeautifulSoup(r.text, "html.parser")
+                    for a in soup.find_all("a", href=True):
+                        m = re.search(link_re, a["href"])
+                        if not m or m.group(1) in seen:
+                            continue
+                        seen.add(m.group(1))
+                        out.append({"source": name, "titre": a.get("title") or a.get_text(" ", strip=True)[:160],
+                                    "entreprise": "", "lieu": loc, "date": None, "lien": base + m.group(1),
+                                    "id_src": m.group(1), "famille": fam, "texte": "", "contrat": None, "_lieu_requete": True})
+                        stat(name, annonces=1)
+                    if not seen:
+                        stat(name, note="page lue mais aucune annonce reconnue")
+                except Exception as e:  # noqa
+                    stat(name, erreurs=1, note=str(e)[:80])
+                pause(0.8, 1.5)
+        return out
+    return fn
+
+
+def det_generic_jsonld(j):
+    det_jsonld(j)
+    if not j.get("entreprise") or len(j.get("titre", "")) < 4:
+        try:
+            soup = BeautifulSoup(get(j["lien"]).text, "html.parser")
+            h1 = soup.find("h1")
+            if h1:
+                j["titre"] = clean_title(h1.get_text(" ", strip=True))
+        except Exception:
+            pass
+
+
 SOURCES = [
     ("LinkedIn", src_linkedin, det_linkedin),
     ("Welcome to the Jungle", src_wttj, det_wttj),
@@ -850,6 +940,10 @@ SOURCES = [
     ("Indeed", src_indeed, det_generic),
     ("JobTeaser", src_jobteaser, det_generic),
     ("France Travail", src_francetravail, det_francetravail),
+    ("Cadremploi", make_generic("Cadremploi"), det_generic_jsonld),
+    ("Meteojob", make_generic("Meteojob"), det_generic_jsonld),
+    ("Jobijoba", make_generic("Jobijoba"), det_generic_jsonld),
+    ("Michael Page", make_generic("Michael Page"), det_generic_jsonld),
     ("Hellowork", src_hellowork, det_jsonld),
 ]
 DETAIL = {name: d for name, _, d in SOURCES}
@@ -915,6 +1009,7 @@ def main():
             STATS.setdefault(name, {"requetes": 0, "annonces": 0, "erreurs": 0, "note": "non interrogée (temps écoulé)"})
             continue
         log("Source", name)
+        SRC_END[0] = time.time() + SRC_SECONDS.get(name, 55)
         etat["etape"] = f"Interrogation de {name}"
         try:
             got = fn()
@@ -959,7 +1054,7 @@ def main():
 
     kept, rejected = [], {"experience": 0, "contrat": 0, "date": 0, "lieu": 0, "comptable": 0, "doublon": 0}
     per_src = {}
-    cap = max(25, int(0.4 * len(cands)))
+    cap = max(25, int(0.3 * len(cands)))
     for n, j in enumerate(cands):
         if left() < 90:
             break

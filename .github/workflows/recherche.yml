@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "Robot Veille CDI"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - name: Lancer la recherche (18 min max)
+      - name: Lancer la recherche (20 min max)
         env:
-          ROBOT_MINUTES: "17"
+          ROBOT_MINUTES: "18.5"
         run: python scripts/robot.py
