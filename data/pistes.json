@@ -1,11 +1,11 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T23:36:28+01:00",
-  "maj": "2026-12-15T23:40:25+01:00",
+  "maj": "2026-12-15T23:41:24+01:00",
   "fin": null,
   "declencheur": "workflow_dispatch",
-  "etape": "Interrogation de France Travail",
-  "etapes_faites": 6,
+  "etape": "Interrogation de Meteojob",
+  "etapes_faites": 8,
   "etapes_total": 13,
   "sources": {
     "LinkedIn": {
@@ -43,6 +43,18 @@
       "annonces": 218,
       "erreurs": 0,
       "note": ""
+    },
+    "Cadremploi": {
+      "requetes": 2,
+      "annonces": 0,
+      "erreurs": 2,
+      "note": "HTTP 403 – protection Cloudflare"
+    },
+    "Meteojob": {
+      "requetes": 22,
+      "annonces": 266,
+      "erreurs": 0,
+      "note": "page lue mais aucune annonce reconnue"
     }
   },
   "nouvelles": [],
