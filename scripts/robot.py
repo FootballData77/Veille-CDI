@@ -219,6 +219,7 @@ def experience(text):
     pats = [
         r"exp\.?\s*(\d+)\s*(?:à|-|–)\s*\d+\s*ans",
         r"exp\.?\s*(\d+)\s*ans?\s*min",
+        r"exp\.\s*(\d+)\s*ans?\b",
         r"(\d+)\s*(?:à|-|–|to)\s*\d+\s*(?:ans|années|years)",
         r"(?:minimum|au moins|plus de|at least|minimum of|min\.)\s*(?:de\s*)?(\d+)\s*(?:ans|années|years|an\b)",
         r"(\d+)\s*\+?\s*(?:ans|années|years|an)\s*(?:minimum|min\b|d.exp[ée]rience|of experience|or more|et plus|ou plus|d'expérience)",
@@ -260,6 +261,42 @@ CAT_RULES = [
 ]
 
 
+STRONG = re.compile(
+    r"tr[ée]sor|treasur|cash|contr[ôo]l(eur|euse|e) de gestion|controller|controll?ing|fp&a|fp & a|"
+    r"analyste financ|financial analyst|cr[ée]dit|credit|middle[- ]office|financement|corporate finance|m&a|"
+    r"audit|contr[ôo]le interne|asset manag|liquidit|moyens de paiement|paiements?|payment|"
+    r"consultant.*(financ|tr[ée]sor|cfo)|contr[ôo]le financier|performance financi|fusions", re.I)
+NOT_CDI_TEXT = re.compile(r"\ben int[ée]rim\b|mission d.int[ée]rim|\bcdd\b|contrat [àa] dur[ée]e d[ée]termin|"
+                          r"pour une dur[ée]e de \d+ mois|mission de \d+ mois|\bfreelance\b|\bportage\b", re.I)
+SENIOR_TEXT = re.compile(r"confirm[ée]|s[ée]nior|exp[ée]riment[ée]|exp[ée]rience significative|solide exp[ée]rience|"
+                         r"exp[ée]rience r[ée]ussie|exp[ée]rience reconnue", re.I)
+VAGUE_LIEU = re.compile(r"^\s*(france|[îi]le[- ]de[- ]france|ile de france|alpes[- ]maritimes|provence.*|var|monaco|paris)?\s*$", re.I)
+
+
+def a_confirmer(p, exp_min=None):
+    """Critères que le robot n'a pas pu confirmer (servent à classer les pistes)."""
+    ex = p.get("extrait") or ""
+    out = []
+    if exp_min is None and not re.search(r"D[ée]butant|minimum", p.get("experience") or ""):
+        out.append("experience")
+    if p.get("contrat") != "CDI" or NOT_CDI_TEXT.search(ex):
+        out.append("contrat")
+    if SENIOR_TEXT.search(ex):
+        out.append("niveau")
+    if not p.get("date_publication") or p.get("date_approx"):
+        out.append("date")
+    ville = re.sub(r"\d+", "", p.get("ville") or "").strip(" ,-")
+    if VAGUE_LIEU.match(ville):
+        out.append("lieu")
+    if not STRONG.search(p.get("intitule") or ""):
+        out.append("poste")
+    if len(re.findall(r"comptab", ex, re.I)) >= 2:
+        out.append("comptable")
+    if len(ex) < 300 or ex.rstrip().endswith(("...", "…")):
+        out.append("annonce")
+    return out
+
+
 def categorie(title, default):
     for c, p in CAT_RULES:
         if re.search(p, title or "", re.I):
@@ -294,6 +331,8 @@ LI_LOCS = [("Île-de-France, France", "Île-de-France"),
 def src_linkedin():
     out = []
     for kw, fam in KEYWORDS:
+        if kw not in KEYWORDS_SHORT:
+            continue
         for loc, _ in LI_LOCS:
             if left() < 600:
                 return out
@@ -306,7 +345,7 @@ def src_linkedin():
                 stat("LinkedIn", requetes=1)
                 if r.status_code == 429:
                     stat("LinkedIn", erreurs=1, note="limité (429)")
-                    time.sleep(8)
+                    time.sleep(20)
                     continue
                 if r.status_code != 200:
                     stat("LinkedIn", erreurs=1, note=f"HTTP {r.status_code}")
@@ -333,7 +372,7 @@ def src_linkedin():
                     stat("LinkedIn", annonces=1)
             except Exception as e:  # noqa
                 stat("LinkedIn", erreurs=1, note=str(e)[:80])
-            pause(1.0, 2.0)
+            pause(3.0, 5.0)
     return out
 
 
@@ -474,6 +513,11 @@ APEC_LIEUX = [("711", "Île-de-France"), ("06", "Côte d'Azur"), ("83", "Côte d
 def src_apec():
     out = []
     url = "https://www.apec.fr/cms/webservices/rechercheOffre"
+    try:
+        get("https://www.apec.fr/candidat/recherche-emploi.html/emploi")
+    except Exception:
+        pass
+    S.headers.update({"Accept": "application/json, text/plain, */*", "Origin": "https://www.apec.fr"})
     for kw, fam in KEYWORDS:
         if left() < 600:
             break
@@ -491,6 +535,9 @@ def src_apec():
                 stat("Apec", requetes=1)
                 if r.status_code != 200:
                     stat("Apec", erreurs=1, note=f"HTTP {r.status_code}")
+                    if r.status_code in (401, 403) and STATS["Apec"]["requetes"] >= 3:
+                        S.headers.pop("Origin", None)
+                        return out
                     continue
                 for o in r.json().get("resultats", []):
                     num = o.get("numeroOffre")
@@ -761,8 +808,10 @@ def src_francetravail():
                     comp, _, loc = subt.partition(" - ")
                     if not loc:
                         loc, comp = comp, ""
+                    comp = re.sub(r"\s*-\s*\d{2,3}\s*$", "", comp.split("\n")[0]).strip()
+                    loc = re.sub(r"^\d{2,3}\s*-\s*", "", loc).strip()
                     out.append({"source": "France Travail", "titre": t.get_text(strip=True) if t else "",
-                                "entreprise": comp.strip(), "lieu": loc.strip(), "date": rel_date(dte.get_text(" ", strip=True) if dte else ""),
+                                "entreprise": comp.strip(), "lieu": loc.strip(), "date": rel_date(dte.get_text(" ", strip=True) if dte else ""), "date_approx": True,
                                 "lien": f"https://candidat.francetravail.fr/offres/recherche/detail/{oid}", "id_src": oid,
                                 "famille": fam, "texte": "", "contrat": "CDI"})
                     stat("France Travail", annonces=1)
@@ -782,8 +831,9 @@ def det_francetravail(j):
         exp = soup.select_one('[itemprop="experienceRequirements"]')
         dp = soup.select_one('[itemprop="datePosted"]')
         j["texte"] = (desc.get_text(" ", strip=True) if desc else "") + (" Expérience : " + exp.get_text(" ", strip=True) if exp else "")
-        if dp:
-            j["date"] = parse_date(dp.get("content") or dp.get_text(strip=True)) or j.get("date")
+        if dp and parse_date(dp.get("content") or dp.get_text(strip=True)):
+            j["date"] = parse_date(dp.get("content") or dp.get_text(strip=True))
+            j["date_approx"] = False
         org = soup.select_one('[itemprop="hiringOrganization"] [itemprop="name"]')
         if org and not j.get("entreprise"):
             j["entreprise"] = org.get_text(strip=True)
@@ -957,12 +1007,24 @@ def main():
             "contrat": j.get("contrat") or "CDI à confirmer", "salaire": j.get("salaire"),
             "experience": lib, "source": j["source"], "lien": j["lien"],
             "extrait": extrait[:2500], "premiere_detection": TODAY.isoformat(), "statut": "a_verifier",
+            "date_approx": bool(j.get("date_approx")),
         })
+        kept[-1]["a_confirmer"] = a_confirmer(kept[-1], m)
         if len(kept) % 10 == 0:
             etat.update(maj=now_iso(), etape=f"Lecture des annonces : {len(kept)} pistes retenues", sources=STATS)
             save(PISTES, etat)
 
     # ---- Fusion avec les pistes précédentes ----
+    prev2 = []
+    for p in prev:
+        m_, alt_, lib_ = experience(p.get("extrait", ""))
+        if not exp_ok(m_, alt_) or TITLE_BAD.search(p.get("intitule", "")):
+            continue
+        p["experience"] = lib_ if m_ is not None or "D" in lib_ else p.get("experience")
+        p["entreprise"] = re.sub(r"\s*-\s*\d{2,3}\s*$", "", (p.get("entreprise") or "").split("\n")[0]).strip() or "Non précisée"
+        p["a_confirmer"] = a_confirmer(p, m_)
+        prev2.append(p)
+    prev = prev2
     old_ids = {p["id"] for p in prev}
     nouvelles = [p for p in kept if p["id"] not in old_ids]
     merged = nouvelles + prev

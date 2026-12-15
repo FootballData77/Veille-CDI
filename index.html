@@ -193,11 +193,12 @@
 
   <!-- TAB: Pistes (robot) -->
   <section id="tab-pistes" hidden>
-    <div class="hint" style="display:block"><b>Pistes trouvées par le robot</b> sur LinkedIn, Welcome to the Jungle, Indeed, JobTeaser, Apec, France Travail et Hellowork. Elles sont déjà filtrées (CDI, Île-de-France / Côte d'Azur, moins de 30 jours, junior, pas de comptabilité) mais pas encore relues : Claude les vérifie et écrit leur lettre au passage suivant.</div>
+    <div class="hint" style="display:block"><b>Pistes trouvées par le robot</b>, classées selon ce qui reste à confirmer. Elles ont passé les filtres de base (Île-de-France / Côte d'Azur, moins de 30 jours, pas de poste senior, comptable ou de stage) ; Claude les vérifie et écrit leur lettre au passage suivant.</div>
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="qp" type="search" placeholder="Poste, entreprise, ville…" autocomplete="off">
     </label>
+    <div class="chips" id="chips-crit"></div>
     <div class="chips" id="chips-preg"></div>
     <div class="chips" id="chips-src"></div>
     <div id="list-pistes"></div>
@@ -260,7 +261,7 @@
 
 <script>
 const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
-const APP_VERSION = "2026-12-15-4";
+const APP_VERSION = "2026-12-15-5";
 function checkVersion(){
   fetch(RAW + "version.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(v => {
     if(v.version && v.version !== APP_VERSION){
@@ -289,7 +290,35 @@ const store = { get(k, d){ try{ return JSON.parse(localStorage.getItem(k)) ?? d;
 
 const WF_URL = "https://github.com/FootballData77/Veille-CDI/actions/workflows/recherche.yml";
 let DATA = null, STATUT = null, tab = "offres", fReg = "", fCat = "", fNew = false, q = "";
-let PISTES = null, fPReg = "", fSrc = "", qp = "";
+let PISTES = null, fPReg = "", fSrc = "", qp = "", fCrit = "";
+const CRITS = [
+  {k:"ok", t:"Conformes à première vue", c:"Conformes", d:"Tous les critères sont remplis d'après la lecture automatique : à relire puis postuler."},
+  {k:"experience", t:"Expérience non précisée", c:"Expérience", d:"L'annonce ne donne pas de durée d'expérience lisible : vérifie le profil recherché."},
+  {k:"niveau", t:"Niveau peut-être trop élevé", c:"Niveau", d:"Le texte parle d'expérience « confirmée », « significative » ou « senior »."},
+  {k:"contrat", t:"Contrat à confirmer", c:"Contrat", d:"CDI non écrit noir sur blanc, ou le texte évoque intérim, CDD ou mission."},
+  {k:"date", t:"Date de publication à confirmer", c:"Date", d:"Date absente ou approximative (« il y a X jours », annonce republiée)."},
+  {k:"lieu", t:"Lieu à préciser", c:"Lieu", d:"Seule la région ou « Paris » est indiquée, sans ville ni adresse."},
+  {k:"poste", t:"Poste peut-être hors cible", c:"Poste", d:"L'intitulé ne correspond pas clairement à une des quatre familles visées."},
+  {k:"comptable", t:"Part comptable possible", c:"Comptable", d:"Le texte mentionne plusieurs fois la comptabilité."},
+  {k:"annonce", t:"Annonce lue en partie seulement", c:"Annonce partielle", d:"Le site n'a livré qu'un résumé : ouvre l'annonce complète."}
+];
+const CRIT = Object.fromEntries(CRITS.map(c => [c.k, c]));
+const STRONG = /tr[ée]sor|treasur|cash|contr[ôo]l(eur|euse|e) de gestion|controller|controll?ing|fp&a|fp & a|analyste financ|financial analyst|cr[ée]dit|credit|middle[- ]office|financement|corporate finance|m&a|audit|contr[ôo]le interne|asset manag|liquidit|moyens de paiement|paiements?|payment|consultant.*(financ|tr[ée]sor|cfo)|contr[ôo]le financier|performance financi|fusions/i;
+function manques(p){
+  if(Array.isArray(p.a_confirmer)) return p.a_confirmer;
+  const ex = p.extrait || "", out = [];
+  if(!/D[ée]butant|minimum/.test(p.experience || "")) out.push("experience");
+  if(p.contrat !== "CDI" || /\ben int[ée]rim\b|\bcdd\b|pour une dur[ée]e de \d+ mois|\bfreelance\b/i.test(ex)) out.push("contrat");
+  if(/confirm[ée]|s[ée]nior|exp[ée]riment[ée]|exp[ée]rience significative|solide exp[ée]rience|exp[ée]rience reconnue/i.test(ex)) out.push("niveau");
+  if(!p.date_publication || p.date_approx) out.push("date");
+  if(/^\s*(france|[îi]le[- ]de[- ]france|alpes[- ]maritimes|var|monaco|paris)?\s*$/i.test((p.ville || "").replace(/\d+/g,"").replace(/[ ,-]+$/,""))) out.push("lieu");
+  if(!STRONG.test(p.intitule || "")) out.push("poste");
+  if(((ex.match(/comptab/gi)) || []).length >= 2) out.push("comptable");
+  if(ex.length < 300 || /(\.\.\.|…)\s*$/.test(ex)) out.push("annonce");
+  return out;
+}
+const ORDER = CRITS.map(c => c.k);
+const primary = p => { const m = manques(p); return m.length ? ORDER.find(k => m.includes(k)) : "ok"; };
 let applied = store.get("applied", {});
 
 const age = o => o.date_publication ? Math.floor((Date.now() - new Date(o.date_publication + "T12:00:00")) / DAY) : null;
@@ -495,8 +524,11 @@ function pisteCard(p){
   const tags = [];
   if(pNew(p)) tags.push('<span class="tag new">Nouvelle</span>');
   tags.push(`<span class="tag">${esc(p.source)}</span>`);
-  const a = ageTxt(p); tags.push(a ? `<span class="tag">${a}</span>` : '<span class="tag warn">Date à confirmer</span>');
-  tags.push(`<span class="tag ${/minimum/.test(p.experience||"") ? "" : "ok"}">${esc(p.experience || "Expérience ?")}</span>`);
+  const a = ageTxt(p); if(a) tags.push(`<span class="tag">${a}</span>`);
+  const m = manques(p);
+  if(!m.length) tags.push('<span class="tag ok">✓ Critères OK</span>');
+  m.forEach(k => tags.push(`<span class="tag warn">${esc(CRIT[k]?.c || k)} ?</span>`));
+  if(!m.includes("experience")) tags.push(`<span class="tag">${esc(p.experience || "")}</span>`);
   return `<button class="card" data-pid="${esc(p.id)}">
     <div class="logo" style="background:${color(p)}">${esc(initials(p))}</div>
     <div class="card-body">
@@ -517,18 +549,25 @@ function renderPistes(){
     .map(([v,l,n]) => `<button class="chip ${fPReg===v ? "on":""}" data-preg="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("");
   $("chips-src").innerHTML = [["", "Tous les sites", all.length], ...srcs.map(s => [s, s, cnt(p => p.source === s)])]
     .map(([v,l,n]) => `<button class="chip ${fSrc===v ? "on":""}" data-src="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("");
-  const list = all.filter(p => (!fPReg || p.region === fPReg) && (!fSrc || p.source === fSrc)
+  const has = (p, k) => k === "ok" ? !manques(p).length : manques(p).includes(k);
+  $("chips-crit").innerHTML = [["", "Par critère", all.length], ...CRITS.map(c => [c.k, c.c, all.filter(p => has(p, c.k)).length]).filter(x => x[2])]
+    .map(([v,l,n]) => `<button class="chip ${fCrit===v ? "on":""}" data-crit="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("");
+  const list = all.filter(p => (!fPReg || p.region === fPReg) && (!fSrc || p.source === fSrc) && (!fCrit || has(p, fCrit))
       && (!qp || [p.intitule,p.entreprise,p.ville,p.extrait].join(" ").toLowerCase().includes(qp)))
-    .sort((a,b) => (pNew(b) - pNew(a)) || String(b.date_publication||"").localeCompare(String(a.date_publication||"")));
+    .sort((a,b) => (manques(a).length - manques(b).length) || String(b.date_publication||"").localeCompare(String(a.date_publication||"")));
   let html = "";
+  const sec = (t, d, it) => `<div class="section-h"><h2>${esc(t)}</h2><span>${it.length} piste${it.length>1?"s":""}</span></div>`
+    + `<p style="font-size:13px;color:var(--ink2);margin:-4px 2px 10px">${esc(d)}</p>` + it.map(pisteCard).join("");
   if(!PISTES || !(PISTES.pistes || []).length){
     html = `<div class="empty"><b>Pas encore de pistes</b>Touche « Rechercher » en haut à droite pour lancer le robot.</div>`;
   } else if(!list.length){
     html = `<div class="empty"><b>Aucune piste ici</b>Essaie un autre filtre.</div>`;
+  } else if(fCrit){
+    html = sec(CRIT[fCrit].t, CRIT[fCrit].d, list);
   } else {
-    for(const b of BUCKETS){
-      const it = list.filter(p => b.f(age(p))); if(!it.length) continue;
-      html += `<div class="section-h"><h2>${esc(b.t)}</h2><span>${it.length} piste${it.length>1?"s":""}</span></div>` + it.map(pisteCard).join("");
+    for(const c of CRITS){
+      const it = list.filter(p => primary(p) === c.k); if(!it.length) continue;
+      html += sec(c.t, c.d + (c.k !== "ok" ? " Les autres points à confirmer sont indiqués sur chaque piste." : ""), it);
     }
   }
   $("list-pistes").innerHTML = html;
@@ -553,7 +592,10 @@ function openPiste(id){
       <div class="cell full"><small>Expérience (lecture automatique)</small><div>${esc(p.experience || "—")}</div></div>
       ${p.salaire ? `<div class="cell full"><small>Salaire</small><div>${esc(p.salaire)}</div></div>` : ""}
     </div>
-    <div class="fit">Piste non encore vérifiée : relis l'annonce avant de postuler. Claude la vérifiera et écrira la lettre de motivation au prochain passage.</div>
+    <div class="blk"><h4>À confirmer</h4>${manques(p).length
+      ? `<div class="fit" style="background:var(--amber-soft);color:#7A4A06">${manques(p).map(k => `<b>${esc(CRIT[k].t)}</b> : ${esc(CRIT[k].d)}`).join("<br>")}</div>`
+      : `<div class="fit" style="background:var(--green-soft);color:#14532D">Tous les critères sont remplis d'après la lecture automatique. Relis l'annonce avant de postuler.</div>`}</div>
+    <p style="font-size:12.5px;color:var(--muted);margin:10px 2px 0">Claude vérifiera cette piste et écrira sa lettre de motivation au prochain passage.</p>
     ${p.extrait ? `<div class="blk"><h4>Extrait de l'annonce</h4><div class="letter">${esc(p.extrait)}</div></div>` : ""}
     <div class="sticky-actions"><div class="row">
       <a class="btn primary" href="${esc(safeUrl(p.lien))}" target="_blank" rel="noopener">Voir l'annonce ↗</a>
@@ -659,6 +701,7 @@ document.addEventListener("click", e => {
   const c = e.target.closest(".card"); if(c){ if(c.dataset.pid) openPiste(c.dataset.pid); else if(c.dataset.id) openSheet(c.dataset.id); return; }
   const pr = e.target.closest("[data-preg]"); if(pr){ fPReg = pr.dataset.preg; renderPistes(); return; }
   const sr = e.target.closest("[data-src]"); if(sr){ fSrc = sr.dataset.src; renderPistes(); return; }
+  const cr = e.target.closest("[data-crit]"); if(cr){ fCrit = cr.dataset.crit; renderPistes(); return; }
   const r = e.target.closest("[data-reg]"); if(r){ fReg = r.dataset.reg; fNew = false; render(); return; }
   const n = e.target.closest("[data-new]"); if(n){ fNew = !fNew; fReg = ""; render(); return; }
   const k = e.target.closest("[data-cat]"); if(k){ fCat = k.dataset.cat; render(); return; }
