@@ -2,47 +2,29 @@
   "derniere_mise_a_jour": "2026-12-15",
   "dernier_passage": {
     "date": "2026-12-15",
-    "nouvelles_offres": [
-      "michael-page-controleur-de-gestion-nice",
-      "nexus-hr-controleur-de-gestion-junior-nice",
-      "emerson-audit-conseil-consultant-tresorerie-paris",
-      "ingeniance-analyste-flux-cash-management-paris",
-      "alten-tresorier-middle-office-boulogne-billancourt",
-      "credit-agricole-immobilier-controleur-de-gestion-facturation-asnieres-sur-seine",
-      "michael-page-gestionnaire-moyens-de-paiement-money-markets-paris",
-      "aphp-drci-controleur-de-gestion-paris",
-      "nw-charge-de-financement-paris"
-    ],
-    "resume": "Passage de 14 h (28 sources) : 5 nouvelles offres vérifiées en plus des 7 déjà ajoutées aujourd'hui – Île-de-France 3 (AP-HP DRCI, NW, Michael Page moyens de paiement), autres régions 2 (VINCI Construction, L'Oréal Caudry). Aucune nouvelle offre en Côte d'Azur lors de ce passage.",
+    "nouvelles_offres": [],
+    "resume": "Passage de 16 h (20 sources, navigateur indisponible : recherche web et pages d'origine). Aucune nouvelle offre vérifiée. Une trentaine de pistes IDF et Côte d'Azur examinées, toutes écartées (3 ans ou plus exigés dans le texte, 2 ans sans mention d'alternance, intérim/CDD, ou publication de plus de 30 jours).",
     "sources": [
-      "Apec",
+      "Apec (pages non accessibles hors navigateur, recherche ciblée)",
       "France Travail",
-      "LinkedIn Jobs (page non accessible, recherche ciblée)",
-      "Welcome to the Jungle",
-      "Indeed (page non accessible, recherche ciblée)",
       "Hellowork",
-      "Cadremploi",
-      "JobTeaser",
+      "Indeed",
+      "Glassdoor",
+      "LinkedIn Jobs (page non accessible)",
+      "Welcome to the Jungle",
       "Meteojob",
       "Jooble",
-      "Glassdoor",
-      "Wizbii",
-      "Jobs.makesense",
-      "JuniorJobFinance",
-      "Emplois-Informatique",
+      "Freehire",
+      "ZipRecruiter",
       "AFTE",
       "eFinancialCareers",
-      "Fed Finance",
       "Michael Page",
-      "Page Personnel",
+      "Fed Finance",
       "Hays",
-      "Robert Walters",
-      "Robert Half",
-      "Expectra / Walters People / Spring",
-      "Comptalents",
-      "Sites carrières : Safran, TotalEnergies, Lagardère, VINCI, Hermès, L'Oréal, Alstom, Thales, Amadeus, CEVA / CMA CGM, Caisse d'Epargne / BPCE",
-      "Conseil : Forvis Mazars, KPMG, EY, UTSIT (Taleez)",
-      "Côte d'Azur / Monaco : JobMonaco, banques monégasques, Michael Page PACA"
+      "Sinclair Ressources / Ec-Rh / Adsearch (via Hellowork)",
+      "Sites carrières : Thales, SANEF, Klépierre, InVivo, DIOT-SIACI, Pennylane (Ashby), Swan (Teamtailor), Indosuez Wealth Management, Banque Populaire Rives de Paris, Caisse d'Epargne IDF, CASDEN, Crédit Agricole CIB, Icade",
+      "Conseil : Deloitte, EY, Forvis Mazars, Sia Partners, Accenture, BDO, UTSIT",
+      "Côte d'Azur / Monaco : France Travail Nice, JobMonaco, Monaco-emplois, Michael Page Monaco, Eau d'Azur"
     ]
   },
   "historique": [
@@ -90,6 +72,11 @@
       "date": "2026-12-15",
       "nouvelles": 0,
       "note": "Zones recentrées sur Île-de-France et Côte d'Azur : 12 offres d'autres régions retirées ; nouvelle famille « Autres métiers de la finance »."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 0,
+      "note": "Passage de 16 h : aucune nouvelle offre vérifiée (Île-de-France 0, Côte d'Azur 0). 20 sources consultées ; pistes écartées notamment Thales (2 ans sans alternance), Michael Page Cagnes et Biot (5 et 2 ans dans le texte), Swan (publiée le 9/11), Indosuez Monaco (3-5 ans)."
     }
   ],
   "offres": [
