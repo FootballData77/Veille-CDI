@@ -1,6 +1,6 @@
 # Prompt de recherche quotidienne
 
-Chaque jour, recherche toutes les nouvelles offres distinctes de CDI publiées dans les 14 derniers jours (14 jours = fraîcheur des annonces, aucun quota de résultats) correspondant au profil : diplômé GEM PGE Finance d'entreprise ; 6 mois Trésorerie et financements (Cash Management) puis 6 mois contrôle de gestion, tous deux chez Bouygues Immobilier, 1 an alternance Cash Management/Trésorerie Front Office chez Bouygues Construction ; Excel avancé, Power BI, KTP, SAP trésorerie, SWIFT, EBICS, prévisions de trésorerie, cash pooling.
+Chaque jour, recherche toutes les nouvelles offres distinctes de CDI publiées dans les 30 derniers jours (30 jours = fraîcheur des annonces, aucun quota de résultats) correspondant au profil : diplômé GEM PGE Finance d'entreprise ; 6 mois Trésorerie et financements (Cash Management) puis 6 mois contrôle de gestion, tous deux chez Bouygues Immobilier, 1 an alternance Cash Management/Trésorerie Front Office chez Bouygues Construction ; Excel avancé, Power BI, KTP, SAP trésorerie, SWIFT, EBICS, prévisions de trésorerie, cash pooling.
 
 Zones : Paris/Île-de-France et Côte d'Azur, mobilité non restreinte.
 
@@ -16,7 +16,7 @@ STRICTEMENT EXCLURE les postes comptables (comptable clients/fournisseurs/géné
 
 Recherche employeurs, sites carrières, Apec, France Travail, LinkedIn Jobs, Welcome to the Jungle, Indeed, Hellowork, cabinets et AFTE.
 
-Vérifier chaque annonce sur page d'origine/employeur : CDI, localisation, date de publication dans les 14 jours, niveau d'expérience et missions. Ne pas se fier aux snippets.
+Vérifier chaque annonce sur page d'origine/employeur : CDI, localisation, date de publication dans les 30 jours, niveau d'expérience et missions. Ne pas se fier aux snippets.
 
 Annonces sans date vérifiable : section séparée « date à confirmer » ou omission.
 
@@ -32,7 +32,9 @@ Aucun quota ou plafond de résultats.
 
 # Précisions ajoutées par le candidat
 
-**Expérience** : le candidat a moins de 2 ans d'expérience. EXCLURE toute offre dont l'expérience minimale exigée est de 2 ans ou plus (« 2 à 5 ans », « 2 ans minimum », « 3 ans »…), même si l'annonce précise « alternance comprise ». Conserver uniquement : débutant accepté, jeune diplômé, première expérience, stage/alternance acceptés, 0-1 an, 1 an, 1-2 ans, 0-2 ans. Si l'en-tête et le texte se contredisent, retenir l'exigence la plus élevée.
+**Fenêtre** : offres publiées dans les **30 derniers jours** (critère élargi par le candidat ; remplace les 14 jours ci-dessus).
+
+**Expérience** : le candidat a environ 2 ans d'expérience EN COMPTANT stages et alternance (6 mois + 6 mois chez Bouygues Immobilier, 1 an d'alternance chez Bouygues Construction), moins hors alternance. CONSERVER : débutant accepté, jeune diplômé, première expérience, 0-1 an, 1 an, 1-2 ans, 0-2 ans, ET les offres demandant 2 ans (ou « 2 à X ans ») uniquement si l'annonce précise explicitement que l'alternance et/ou les stages comptent, ou que les jeunes diplômés issus d'alternance sont acceptés. EXCLURE : 2 ans sans cette précision, et toute exigence de 3 ans ou plus. Si l'en-tête et le texte se contredisent, retenir l'exigence la plus élevée.
 
 **Sources : ratisser large, pas seulement Hellowork.** À chaque passage, interroger chacune de ces sources (recherche web ciblée avec `site:` et/ou navigateur), et noter dans `dernier_passage.sources` celles consultées :
 - Plateformes : Apec (apec.fr), France Travail (candidat.francetravail.fr), LinkedIn Jobs, Welcome to the Jungle, Indeed, Hellowork, Cadremploi, JobTeaser, Meteojob, Jobijoba, Glassdoor, Monster, Talent.com, Keljob, Figaro Emploi, Jobs.makesense, Choose Your Boss

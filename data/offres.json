@@ -3,9 +3,13 @@
   "dernier_passage": {
     "date": "2026-12-15",
     "nouvelles_offres": [
-      "oderis-consultant-junior-cfo-advisory-paris"
+      "oderis-consultant-junior-cfo-advisory-paris",
+      "exail-tresorier-saint-germain-en-laye",
+      "adae-controleur-de-gestion-nice",
+      "joubert-france-lacour-controleur-de-gestion-industriel-junior-ambert",
+      "geolith-controleur-de-gestion-junior-schiltigheim"
     ],
-    "resume": "15 offres retirées car elles exigeaient au moins 2 ans d'expérience. 9 offres conservées, chacune avec sa lettre de motivation."
+    "resume": "Critères élargis : offres publiées dans les 30 derniers jours et offres « 2 ans, alternance comprise » acceptées. 4 offres réintégrées avec leur lettre ; nouvelle recherche sur 30 jours à venir."
   },
   "historique": [
     {
@@ -22,6 +26,11 @@
       "date": "2026-12-15",
       "nouvelles": 0,
       "note": "Nettoyage : 15 offres exigeant au moins 2 ans retirées ; lettres de motivation ajoutées."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 5,
+      "note": "Ajout Oderis (Welcome to the Jungle) ; réintégration de 4 offres « 2 ans alternance comprise » (Exail, ADAE, Joubert-Lacour, Geolith)."
     }
   ],
   "offres": [
@@ -204,6 +213,78 @@
       "source": "Welcome to the Jungle",
       "premiere_detection": "2026-12-15",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant(e) Junior CFO Advisory (CDI) – Paris\n\nMadame, Monsieur,\n\nAider des directions financières à mieux piloter leur activité grâce à des processus plus rapides et des outils de reporting fiables : c'est ce qui me motive dans le conseil en transformation finance. Votre poste de Consultant Junior CFO Advisory au sein du département Business Performance d'Oderis correspond exactement à ce projet.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai vu de l'intérieur comment fonctionne la direction financière d'un grand groupe. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion, à suivre les budgets, analyser les écarts et préparer des reportings. J'ai ensuite consacré un an d'alternance à la trésorerie front office de Bouygues Construction, avec SAP trésorerie, KTP, SWIFT et EBICS.\n\nCette expérience « côté client » est un atout pour vos missions : diagnostiquer une fonction finance, repenser les processus de clôture et de fast close, construire des outils de pilotage et de reporting, et analyser les KPI financiers et opérationnels. Mon aisance sur Excel avancé et Power BI me permettra de produire rapidement des analyses et des tableaux de bord utiles aux dirigeants.\n\nLa culture entrepreneuriale d'Oderis et la diversité de ses clients sont pour moi le cadre idéal pour développer rapidement une posture de conseil exigeante.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "exail-tresorier-saint-germain-en-laye",
+      "intitule": "Trésorier - Trésorière H/F",
+      "entreprise": "EXAIL",
+      "ville": "Saint-Germain-en-Laye",
+      "region": "Île-de-France",
+      "categorie": "Trésorerie / Cash management",
+      "date_publication": null,
+      "date_verifiee": false,
+      "salaire": "3 000 – 4 000 € / mois",
+      "experience": "2 ans minimum (alternance acceptée)",
+      "missions": "Pilotage quotidien des flux et de la position cash de plusieurs entités d'un groupe international, prévisions de liquidité, projets SWIFT et nouveaux TMS/ERP, gestion des risques de taux, change et liquidité.",
+      "pertinence": "Très bonne adéquation (SWIFT, TMS, prévisions, alternance acceptée). Date à confirmer : la fiche indiquait « publiée le 12/11/2026 », mais la liste Hellowork la présente comme republiée vers le 13/12/2026. Retenue car l'alternance est comptée dans les 2 ans demandés.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/85455238.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Trésorier - Trésorière H/F (CDI) – Saint-Germain-en-Laye\n\nMadame, Monsieur,\n\nPiloter au quotidien les flux et la position cash de plusieurs entités d'un groupe international, tout en participant à des projets SWIFT et TMS : votre offre réunit ce que j'aime dans la trésorerie. Les ambitions technologiques d'Exail en font un cadre particulièrement motivant.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai acquis deux ans d'expérience en trésorerie et en finance au sein du groupe Bouygues. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion. J'ai ensuite consacré un an d'alternance à la trésorerie front office de Bouygues Construction : positionnement quotidien multi-entités, cash pooling, prévisions de trésorerie et paiements, avec SAP trésorerie, KTP, SWIFT et EBICS.\n\nJe peux donc contribuer rapidement au suivi de la position cash et aux prévisions de liquidité de vos entités. Ma pratique de la communication bancaire (SWIFT, EBICS) et des outils de trésorerie est un atout pour vos projets SWIFT et de nouveaux TMS/ERP. Je souhaite aussi approfondir la gestion des risques de taux, de change et de liquidité à vos côtés.\n\nRigoureux, à l'aise avec les outils et attiré par les environnements industriels innovants, je souhaite m'investir durablement dans votre équipe trésorerie.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "adae-controleur-de-gestion-nice",
+      "intitule": "Contrôleur de Gestion H/F",
+      "entreprise": "ADAE (groupe multi-sites retail / e-commerce)",
+      "ville": "Nice",
+      "region": "Côte d'Azur",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-10",
+      "date_verifiee": true,
+      "salaire": "45 000 – 52 000 € brut / an",
+      "experience": "2 ans minimum, alternance comprise (profil : 2 à 4 ans)",
+      "missions": "Budget, prévisions et reportings pour l'actionnaire, analyse des écarts, suivi des coûts et plans d'économies, rapports Power BI ; une part de rapprochement avec la comptabilité et de suivi des stocks.",
+      "pertinence": "Contrôle de gestion avec Power BI, alternance comptée dans l'expérience ; seule offre FP&A junior vérifiée à Nice. Retenue car l'alternance est comptée dans les 2 ans demandés.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86380830.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion H/F (CDI) – Nice\n\nMadame, Monsieur,\n\nConstruire des budgets et des prévisions fiables, puis les traduire en reportings Power BI clairs pour l'actionnaire : votre poste de Contrôleur de Gestion correspond précisément à ce que je souhaite faire, dans un groupe multi-sites qui allie retail et e-commerce.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), je compte deux ans d'expérience en finance au sein du groupe Bouygues, alternance comprise. Chez Bouygues Immobilier, j'ai passé six mois en contrôle de gestion à suivre les budgets, analyser les écarts entre réel et budget et préparer des reportings, après six mois en trésorerie et financements (cash management). J'ai complété ce parcours par un an d'alternance en trésorerie chez Bouygues Construction, où j'ai bâti et suivi des prévisions de trésorerie.\n\nVotre offre met en avant Power BI : c'est, avec Excel avancé, mon outil du quotidien pour automatiser les reportings et rendre les écarts lisibles. Je peux contribuer rapidement au budget, aux prévisions, au suivi des coûts et des plans d'économies, ainsi qu'aux rapprochements avec la comptabilité et au suivi des stocks.\n\nLa diversité de vos sites et de vos canaux de vente est un terrain d'analyse stimulant. Je souhaite construire ma carrière sur la Côte d'Azur et m'investir durablement à vos côtés.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "joubert-france-lacour-controleur-de-gestion-industriel-junior-ambert",
+      "intitule": "Contrôleur de Gestion Industriel - Junior H/F",
+      "entreprise": "Groupe Joubert France - Lacour (via L'Industrie recrute)",
+      "ville": "Ambert",
+      "region": "Autres régions",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-07",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "2 à 5 ans ; jeunes diplômés après alternance acceptés",
+      "missions": "Suivi des KPI et des stocks, mise à jour des prix de revient, reportings mensuels des entités, participation aux budgets et prévisions.",
+      "pertinence": "Ouvert aux jeunes diplômés issus d'alternance ; reporting et prévisions. Retenue car l'alternance est comptée dans les 2 ans demandés.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/85250568.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion Industriel - Junior H/F (CDI) – Ambert\n\nMadame, Monsieur,\n\nVotre poste de Contrôleur de Gestion Industriel Junior est ouvert aux jeunes diplômés issus d'alternance : c'est exactement mon parcours, et l'univers industriel du Groupe Joubert France - Lacour est celui dans lequel je souhaite exercer le contrôle de gestion au plus près du terrain.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en contrôle de gestion chez Bouygues Immobilier : suivi budgétaire, analyse des écarts et reportings mensuels pour les équipes opérationnelles. Auparavant, j'y avais passé six mois en trésorerie et financements (cash management). J'ai ensuite consacré un an d'alternance à la trésorerie de Bouygues Construction, où j'ai appris la rigueur des prévisions et du respect des échéances.\n\nJe souhaite mettre ces acquis au service de vos sites : suivi des KPI et des stocks, mise à jour des prix de revient, reportings mensuels des entités et participation aux budgets et prévisions. Avec Excel avancé et Power BI, je peux fiabiliser et automatiser ces travaux pour libérer du temps d'analyse.\n\nCurieux des processus de production et à l'aise avec les équipes opérationnelles, je suis pleinement mobile et prêt à m'installer à Ambert.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "geolith-controleur-de-gestion-junior-schiltigheim",
+      "intitule": "Contrôleur·se de Gestion Junior H/F",
+      "entreprise": "Geolith",
+      "ville": "Schiltigheim",
+      "region": "Autres régions",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-02",
+      "date_verifiee": true,
+      "salaire": "30 000 – 32 000 € brut / an",
+      "experience": "2 ans minimum, alternance et stages inclus ; Bac+4/5 école de commerce acceptée",
+      "missions": "Budget annuel, reforecasts et reporting mensuel, analyse des marges, coûts et rentabilité par activité, reportings en anglais.",
+      "pertinence": "Compte explicitement stages et alternance ; profil école de commerce visé. Retenue car l'alternance est comptée dans les 2 ans demandés.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86079087.html",
+      "source": "Hellowork",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur·se de Gestion Junior H/F (CDI) – Schiltigheim\n\nMadame, Monsieur,\n\nContribuer au pilotage d'une entreprise engagée dans la géothermie et le lithium bas carbone est un projet qui fait sens pour moi. Votre poste de Contrôleur de Gestion Junior, ouvert aux profils d'école de commerce dont l'expérience inclut stages et alternance, correspond pleinement à mon parcours.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), je compte deux ans d'expérience en finance au sein du groupe Bouygues. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion : suivi budgétaire, analyse des écarts et des marges par opération, reportings mensuels. J'ai complété ce parcours par un an d'alternance en trésorerie chez Bouygues Construction, centré sur les prévisions.\n\nJe peux prendre part rapidement au budget annuel, aux reforecasts et au reporting mensuel, ainsi qu'à l'analyse des marges, des coûts et de la rentabilité par activité. Excel avancé et Power BI me permettent de produire des analyses fiables et lisibles, et je suis à l'aise pour rédiger des reportings en anglais.\n\nLa croissance de Geolith et ses enjeux de transition énergétique sont un cadre motivant pour débuter. Mobile, je suis prêt à m'installer en Alsace.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }

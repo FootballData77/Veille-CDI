@@ -67,7 +67,7 @@
   <select id="cat"><option value="">Toutes les familles</option></select>
   <select id="reg"><option value="">Toutes les régions</option></select>
   <label><input id="onlyNew" type="checkbox"> Nouvelles du jour</label>
-  <label><input id="showExpired" type="checkbox"> Afficher les offres de plus de 14 jours</label>
+  <label><input id="showExpired" type="checkbox"> Afficher les offres de plus de 30 jours</label>
 </div>
 
 <main id="main"></main>
@@ -130,7 +130,7 @@ function render(){
 
   let list = DATA.offres.filter(o => {
     const age = ageDays(o);
-    if(!showExpired && ((age !== null && age > 14) || o.retiree)) return false;
+    if(!showExpired && ((age !== null && age > 30) || o.retiree)) return false;
     if(onlyNew && !newIds.has(o.id)) return false;
     if(cat && o.categorie !== cat) return false;
     if(reg && o.region !== reg) return false;
@@ -172,14 +172,14 @@ function render(){
 function banner(){
   const p = DATA.dernier_passage || {};
   const n = (p.nouvelles_offres || []).length;
-  const active = DATA.offres.filter(o => { const a = ageDays(o); return a === null || a <= 14; }).length;
+  const active = DATA.offres.filter(o => { const a = ageDays(o); return a === null || a <= 30; }).length;
   const el = document.getElementById("banner");
   if(!p.date){ el.className = "banner none"; el.innerHTML = "<strong>Aucune recherche n'a encore été lancée.</strong>Le premier passage remplira cette page."; return; }
   el.className = "banner" + (n ? "" : " none");
   el.innerHTML = `<strong>${n ? `${n} nouvelle${n>1?"s":""} offre${n>1?"s":""} vérifiée${n>1?"s":""} le ${fmt(p.date)}`
                                : `Aucune nouvelle offre vérifiée le ${fmt(p.date)}`}</strong>
     ${esc(p.resume || "")}
-    <div class="stats"><span class="stat">${active} offre${active>1?"s":""} de moins de 14 jours</span>
+    <div class="stats"><span class="stat">${active} offre${active>1?"s":""} de moins de 30 jours</span>
     <span class="stat">${DATA.offres.length} au total depuis le début</span></div>`;
 }
 
