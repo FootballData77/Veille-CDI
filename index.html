@@ -231,9 +231,17 @@
 
 <script>
 const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
-const REGIONS = ["Île-de-France","Côte d'Azur","Autres régions"];
-const REG_SHORT = {"Île-de-France":"Île-de-France","Côte d'Azur":"Côte d'Azur","Autres régions":"Autres régions"};
-const CAT_SHORT = {"Trésorerie / Cash management":"Trésorerie","Finance d'entreprise / Analyse":"Contrôle de gestion & FP&A","Transformation / Systèmes / Conseil":"Conseil & transformation"};
+const REGIONS = ["Île-de-France","Côte d'Azur"];
+const REG_SHORT = {"Île-de-France":"Île-de-France","Côte d'Azur":"Côte d'Azur"};
+const CAT_SHORT = {"Trésorerie / Cash management":"Trésorerie","Finance d'entreprise / Analyse":"Contrôle de gestion & FP&A","Transformation / Systèmes / Conseil":"Conseil & transformation","Autres métiers de la finance":"Autres métiers finance"};
+const CAT_ORDER = ["Trésorerie / Cash management","Finance d'entreprise / Analyse","Transformation / Systèmes / Conseil","Autres métiers de la finance"];
+const BUCKETS = [
+  {k:"today", t:"Aujourd'hui", f:a => a !== null && a <= 0},
+  {k:"3d", t:"3 derniers jours", f:a => a !== null && a >= 1 && a <= 3},
+  {k:"7d", t:"Cette semaine", f:a => a !== null && a >= 4 && a <= 7},
+  {k:"old", t:"Plus d'une semaine", f:a => a !== null && a > 7},
+  {k:"nd", t:"Date à confirmer", f:a => a === null}
+];
 const COLORS = ["#3D5AFE","#0EA5E9","#10B981","#F59E0B","#EF4444","#8B5CF6","#EC4899","#14B8A6","#6366F1","#F97316"];
 const DAY = 864e5, MAXAGE = 30;
 const $ = id => document.getElementById(id);
@@ -252,7 +260,7 @@ const company = o => (o.entreprise || "").replace(/\s*\(.*$/, "");
 const initials = o => company(o).split(/[\s\-–]+/).filter(Boolean).slice(0,2).map(w => w[0]).join("").toUpperCase() || "?";
 const color = o => COLORS[[...company(o)].reduce((a,c) => a + c.charCodeAt(0), 0) % COLORS.length];
 const isNew = o => (DATA?.dernier_passage?.nouvelles_offres || []).includes(o.id);
-const active = o => { const a = age(o); return !o.retiree && (a === null || a <= MAXAGE); };
+const active = o => { const a = age(o); return !o.retiree && REGIONS.includes(o.region) && (a === null || a <= MAXAGE); };
 const expShort = s => { s = s || ""; const m = s.match(/(\d+\s*(à|-)\s*\d+\s*ans?|\d+\s*an[s]?\s*minimum|\d+\s*an[s]?)/i); if(/aucune|débutant|jeune dipl|première exp/i.test(s) && !m) return "Débutant accepté"; return m ? m[0].replace(/\s+/g," ") : (s.length > 22 ? "Voir détail" : s); };
 
 // ---- Profil (stocké sur l'appareil uniquement) ----
@@ -346,20 +354,20 @@ function cardHTML(o){
 
 function filtered(){
   return DATA.offres.filter(o => active(o)
-    && (!fReg || (o.region || "Autres régions") === fReg)
+    && (!fReg || o.region === fReg)
     && (!fCat || o.categorie === fCat)
     && (!fNew || isNew(o))
     && (!q || [o.intitule,o.entreprise,o.ville,o.missions,o.experience].join(" ").toLowerCase().includes(q)))
-   .sort((a,b) => (isNew(b) - isNew(a)) || String(b.date_publication||"").localeCompare(String(a.date_publication||"")));
+   .sort((a,b) => String(b.date_publication||"").localeCompare(String(a.date_publication||"")) || (isNew(b) - isNew(a)));
 }
 
 function renderChips(){
   const act = DATA.offres.filter(active);
   const cnt = f => act.filter(f).length;
-  $("chips-reg").innerHTML = [["", "Toutes", act.length], ...REGIONS.map(r => [r, REG_SHORT[r], cnt(o => (o.region||"Autres régions") === r)])]
+  $("chips-reg").innerHTML = [["", "Toutes", act.length], ...REGIONS.map(r => [r, REG_SHORT[r], cnt(o => o.region === r)])]
     .map(([v,l,n]) => `<button class="chip ${fReg===v && !fNew ? "on":""}" data-reg="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("")
     + `<button class="chip ${fNew ? "on":""}" data-new="1">✨ Nouvelles<span class="n">${cnt(isNew)}</span></button>`;
-  const cats = [...new Set(act.map(o => o.categorie).filter(Boolean))];
+  const cats = CAT_ORDER.filter(c => act.some(o => o.categorie === c));
   $("chips-cat").innerHTML = [["", "Tous les métiers"], ...cats.map(c => [c, CAT_SHORT[c] || c])]
     .map(([v,l]) => `<button class="chip ${fCat===v ? "on":""}" data-cat="${esc(v)}">${esc(l)}</button>`).join("");
 }
@@ -381,13 +389,11 @@ function render(){
   let html = "";
   if(!list.length){
     html = `<div class="empty"><b>Aucune offre ici</b>${fNew ? "Pas de nouvelle offre lors du dernier passage." : "Essaie un autre filtre ou une autre recherche."}</div>`;
-  } else if(fReg || fNew || q){
-    html = list.map(cardHTML).join("");
   } else {
-    for(const r of REGIONS){
-      const it = list.filter(o => (o.region || "Autres régions") === r);
+    for(const b of BUCKETS){
+      const it = list.filter(o => b.f(age(o)));
       if(!it.length) continue;
-      html += `<div class="section-h"><h2>${esc(r)}</h2><span>${it.length} offre${it.length>1?"s":""}</span></div>` + it.map(cardHTML).join("");
+      html += `<div class="section-h"><h2>${esc(b.t)}</h2><span>${it.length} offre${it.length>1?"s":""}</span></div>` + it.map(cardHTML).join("");
     }
   }
   $("list").innerHTML = html;

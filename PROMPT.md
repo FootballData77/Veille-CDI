@@ -32,7 +32,11 @@ Aucun quota ou plafond de résultats.
 
 # Précisions ajoutées par le candidat
 
-**Fenêtre** : offres publiées dans les **30 derniers jours** (critère élargi par le candidat).
+**Fenêtre** : offres publiées dans les **30 derniers jours** (critère élargi par le candidat). Toujours relever la date exacte de publication (le site classe les offres en « Aujourd'hui », « 3 derniers jours », « Cette semaine », « Plus d'une semaine ») ; privilégier les plus récentes.
+
+**Zones (prime sur « mobilité non restreinte » ci-dessus)** : UNIQUEMENT **Île-de-France** et **Côte d'Azur** (Alpes-Maritimes, Var côtier, Monaco). Ne plus retenir aucune offre d'une autre région.
+
+**Quatrième famille : « Autres métiers de la finance »** (catégorie `Autres métiers de la finance`). En plus des trois familles cibles, chercher activement les postes finance juniors où le profil est un bon candidat même s'ils ne sont ni trésorerie ni contrôle de gestion au sens strict : contrôleur financier junior, financial controller / business controller junior, analyste financier corporate, credit analyst / analyste crédit corporate (banque), chargé d'affaires / analyste corporate banking, analyste financement de projets ou financements structurés junior, analyste risques financiers / risque de liquidité, middle office / opérations bancaires (paiements, cash management bancaire), consolidation-reporting groupe junior (si non purement comptable), audit interne / contrôle interne finance junior, analyste corporate finance / M&A / transaction services junior, analyste investissements (immobilier compris, ex. asset management immobilier junior), chargé de financement (promotion immobilière), product/business analyst fintech paiements, consultant finance (cabinets). Mêmes règles : CDI, expérience ≤ 1-2 ans (ou 2 ans avec alternance comptée), pas de poste comptable, pas de senior/manager. Dans « pertinence », expliquer quelles compétences du profil font de lui un bon candidat (trésorerie, prévisions, SAP/KTP, SWIFT/EBICS, Power BI, contrôle de gestion, immobilier/construction chez Bouygues).
 
 **Expérience** : le candidat a environ 2 ans d'expérience EN COMPTANT stages et alternance (6 mois + 6 mois chez Bouygues Immobilier, 1 an d'alternance chez Bouygues Construction), moins hors alternance. CONSERVER : débutant accepté, jeune diplômé, première expérience, 0-1 an, 1 an, 1-2 ans, 0-2 ans, ET les offres demandant 2 ans (ou « 2 à X ans ») uniquement si l'annonce précise explicitement que l'alternance et/ou les stages comptent, ou que les jeunes diplômés issus d'alternance sont acceptés. EXCLURE : 2 ans sans cette précision, et toute exigence de 3 ans ou plus. Si l'en-tête et le texte se contredisent, retenir l'exigence la plus élevée.
 
@@ -49,7 +53,7 @@ Viser au moins 15 sources différentes par passage ; une même annonce trouvée 
 
 Le site affiche l'avancement de la recherche en lisant `data/statut.json`. Pendant TOUT le passage, tenir ce fichier à jour et le pousser (git pull --rebase, commit « Avancement », push) :
 - **Au démarrage** : `en_cours: true`, `debut` et `maj` = heure actuelle (ISO avec fuseau +01:00), `titre` (type de passage), `etape` (ce que tu fais), `etapes_faites: 0`, `etapes_total: 8`, `sources_faites: []`, `offres_trouvees: 0`, et ajouter une ligne `{ "heure": "HH:MM", "texte": "…" }` à `journal`.
-- **Après chaque étape** (8 étapes : 1 plateformes généralistes Apec/France Travail ; 2 LinkedIn/Indeed/Welcome to the Jungle/Cadremploi/JobTeaser ; 3 sites finance et AFTE ; 4 cabinets de recrutement ; 5 grands groupes et banques ; 6 éditeurs et cabinets de conseil ; 7 Côte d'Azur/Monaco et autres régions ; 8 vérification des annonces et rédaction des lettres) : incrémenter `etapes_faites`, mettre à jour `etape`, `maj`, `sources_faites`, `offres_trouvees` (offres retenues jusqu'ici) et ajouter une ligne au `journal` (ex. « Apec : 3 pistes, 1 retenue »). Pousser à chaque étape.
+- **Après chaque étape** (8 étapes : 1 plateformes généralistes Apec/France Travail ; 2 LinkedIn/Indeed/Welcome to the Jungle/Cadremploi/JobTeaser ; 3 sites finance et AFTE ; 4 cabinets de recrutement ; 5 grands groupes et banques ; 6 éditeurs et cabinets de conseil ; 7 Côte d'Azur/Monaco et famille « Autres métiers de la finance » ; 8 vérification des annonces et rédaction des lettres) : incrémenter `etapes_faites`, mettre à jour `etape`, `maj`, `sources_faites`, `offres_trouvees` (offres retenues jusqu'ici) et ajouter une ligne au `journal` (ex. « Apec : 3 pistes, 1 retenue »). Pousser à chaque étape.
 - **À la fin** (en même temps que `offres.json`) : `en_cours: false`, `etapes_faites` = `etapes_total`, `etape` = résumé final, `maj` = heure de fin, ligne finale dans `journal`. Garder au plus les 40 dernières lignes du journal.
 
 # Règles de mise à jour du site
@@ -65,8 +69,8 @@ Les résultats sont stockés dans `data/offres.json`, que le site lit.
   "intitule": "intitulé exact de l'annonce",
   "entreprise": "",
   "ville": "",
-  "region": "Île-de-France | Côte d'Azur | Autres régions",
-  "categorie": "Trésorerie / Cash management | Finance d'entreprise / Analyse | Transformation / Systèmes / Conseil",
+  "region": "Île-de-France | Côte d'Azur",
+  "categorie": "Trésorerie / Cash management | Finance d'entreprise / Analyse | Transformation / Systèmes / Conseil | Autres métiers de la finance",
   "date_publication": "AAAA-MM-JJ ou null",
   "date_verifiee": true,
   "salaire": "texte ou null",
