@@ -1,15 +1,19 @@
 {
   "en_cours": true,
   "debut": "2026-12-15T15:58:38+01:00",
-  "maj": "2026-12-15T16:04:33+01:00",
+  "maj": "2026-12-15T16:11:06+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 2/8 : LinkedIn, Indeed, Welcome to the Jungle, Cadremploi, JobTeaser",
-  "etapes_faites": 1,
+  "etape": "Étape 3/8 : sites finance spécialisés et AFTE",
+  "etapes_faites": 2,
   "etapes_total": 8,
   "sources_faites": [
     "Apec",
     "France Travail",
-    "Hellowork"
+    "Hellowork",
+    "Indeed",
+    "Glassdoor",
+    "Welcome to the Jungle",
+    "LinkedIn Jobs (page non accessible)"
   ],
   "offres_trouvees": 0,
   "journal": [
@@ -40,6 +44,10 @@
     {
       "heure": "16:04",
       "texte": "Apec / France Travail / Hellowork : 8 pistes trésorerie IDF ouvertes (Klepierre, Sinclair, DIOT-SIACI, Hays, Parts Holding, InVivo…), 0 retenue (3 à 10 ans exigés)"
+    },
+    {
+      "heure": "16:11",
+      "texte": "Indeed / Glassdoor / Welcome to the Jungle / LinkedIn (bloqué) : 12 pistes ouvertes (Michael Page Cagnes et Biot, Fed Finance Mougins, Eau d'Azur, Actual Vélizy…), 0 retenue (5 ans ou 3 ans exigés dans le texte)"
     }
   ]
 }
