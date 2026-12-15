@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F5F6FA">
 <meta name="color-scheme" content="light">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Veille CDI">
@@ -231,6 +233,15 @@
 
 <script>
 const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
+const APP_VERSION = "2026-12-15-3";
+function checkVersion(){
+  fetch(RAW + "version.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(v => {
+    if(v.version && v.version !== APP_VERSION){
+      const k = "reloadedFor"; let done = null; try{ done = sessionStorage.getItem(k); }catch(e){}
+      if(done !== v.version){ try{ sessionStorage.setItem(k, v.version); }catch(e){} location.replace(location.pathname + "?v=" + encodeURIComponent(v.version)); }
+    }
+  }).catch(() => {});
+}
 const REGIONS = ["Île-de-France","Côte d'Azur"];
 const REG_SHORT = {"Île-de-France":"Île-de-France","Côte d'Azur":"Côte d'Azur"};
 const CAT_SHORT = {"Trésorerie / Cash management":"Trésorerie","Finance d'entreprise / Analyse":"Contrôle de gestion & FP&A","Transformation / Systèmes / Conseil":"Conseil & transformation","Autres métiers de la finance":"Autres métiers finance"};
@@ -367,7 +378,7 @@ function renderChips(){
   $("chips-reg").innerHTML = [["", "Toutes", act.length], ...REGIONS.map(r => [r, REG_SHORT[r], cnt(o => o.region === r)])]
     .map(([v,l,n]) => `<button class="chip ${fReg===v && !fNew ? "on":""}" data-reg="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("")
     + `<button class="chip ${fNew ? "on":""}" data-new="1">✨ Nouvelles<span class="n">${cnt(isNew)}</span></button>`;
-  const cats = CAT_ORDER.filter(c => act.some(o => o.categorie === c));
+  const cats = CAT_ORDER;
   $("chips-cat").innerHTML = [["", "Tous les métiers"], ...cats.map(c => [c, CAT_SHORT[c] || c])]
     .map(([v,l]) => `<button class="chip ${fCat===v ? "on":""}" data-cat="${esc(v)}">${esc(l)}</button>`).join("");
 }
@@ -392,8 +403,9 @@ function render(){
   } else {
     for(const b of BUCKETS){
       const it = list.filter(o => b.f(age(o)));
-      if(!it.length) continue;
-      html += `<div class="section-h"><h2>${esc(b.t)}</h2><span>${it.length} offre${it.length>1?"s":""}</span></div>` + it.map(cardHTML).join("");
+      if(!it.length && b.k === "nd") continue;
+      html += `<div class="section-h"><h2>${esc(b.t)}</h2><span>${it.length} offre${it.length>1?"s":""}</span></div>`
+        + (it.length ? it.map(cardHTML).join("") : `<div class="card" style="color:var(--muted);font-size:14px;justify-content:center;pointer-events:none">Aucune offre pour l'instant</div>`);
     }
   }
   $("list").innerHTML = html;
@@ -517,6 +529,8 @@ $("hint-x").onclick = () => { $("hint").hidden = true; store.set("hintClosed", t
 
 loadOffres(false).then(() => loadOffres(true));
 pollStatut(); setInterval(pollStatut, 20000);
+checkVersion(); setInterval(checkVersion, 60000);
+document.addEventListener("visibilitychange", () => { if(!document.hidden){ checkVersion(); pollStatut(); } });
 </script>
 </body>
 </html>
