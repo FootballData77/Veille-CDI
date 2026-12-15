@@ -51,6 +51,19 @@
   .apply{margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;font-size:.9rem;font-weight:600}
   .empty{color:var(--muted);font-style:italic}
   .history li{margin:4px 0}
+  .live{background:var(--card);border:1px solid var(--accent);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+  .live.done{border-color:var(--new)}
+  .live-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .live-time{color:var(--muted);font-size:.85rem;margin-left:auto}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);animation:pulse 1.2s infinite}
+  .live.done .dot{background:var(--new);animation:none}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .live-step{margin:6px 0;font-size:.95rem}
+  .bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden}
+  .bar-fill{height:100%;width:0;background:var(--accent);transition:width .6s}
+  .live.done .bar-fill{background:var(--new)}
+  .live-meta{color:var(--muted);font-size:.85rem;margin-top:6px}
+  .live-log{font-size:.85rem;padding-left:18px;max-height:220px;overflow:auto}
   footer{max-width:1100px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:.85rem}
 </style>
 </head>
@@ -60,7 +73,16 @@
   <p class="sub">Profil GEM PGE Finance d'entreprise · Cash management, contrôle de gestion, trésorerie front office · Île-de-France, Côte d'Azur et mobilité</p>
 </header>
 
-<section class="status"><div id="banner" class="banner">Chargement…</div></section>
+<section class="status">
+  <div id="live" class="live" hidden>
+    <div class="live-top"><span class="dot"></span><strong id="live-title">Recherche en cours</strong><span id="live-time" class="live-time"></span></div>
+    <div id="live-step" class="live-step"></div>
+    <div class="bar"><div id="live-bar" class="bar-fill"></div></div>
+    <div id="live-meta" class="live-meta"></div>
+    <details><summary>Journal de la recherche</summary><ul id="live-log" class="live-log"></ul></details>
+  </div>
+  <div id="banner" class="banner">Chargement…</div>
+</section>
 
 <div class="controls">
   <input id="q" type="search" placeholder="Rechercher (intitulé, entreprise, ville, mission…)">
@@ -183,15 +205,42 @@ function banner(){
     <span class="stat">${DATA.offres.length} au total depuis le début</span></div>`;
 }
 
-fetch("data/offres.json?t=" + Date.now()).then(r => r.json()).then(d => {
+const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
+const hm = iso => iso ? new Date(iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}) : "";
+let lastMaj = null, wasRunning = null;
+function pollStatut(){
+  fetch(RAW + "statut.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(st => {
+    const box = document.getElementById("live");
+    box.hidden = false;
+    box.className = "live" + (st.en_cours ? "" : " done");
+    document.getElementById("live-title").textContent = st.en_cours ? (st.titre || "Recherche en cours") : "Dernière recherche terminée";
+    document.getElementById("live-time").textContent = st.en_cours ? `démarrée à ${hm(st.debut)} · mise à jour ${hm(st.maj)}` : `terminée à ${hm(st.maj)}`;
+    document.getElementById("live-step").textContent = st.etape || "";
+    const pct = st.etapes_total ? Math.round(100 * (st.etapes_faites || 0) / st.etapes_total) : 0;
+    document.getElementById("live-bar").style.width = (st.en_cours ? Math.max(pct, 5) : 100) + "%";
+    const nS = (st.sources_faites || []).length;
+    document.getElementById("live-meta").textContent = `${st.en_cours ? pct + " % · " : ""}${nS} source${nS>1?"s":""} consultée${nS>1?"s":""}${nS ? " (" + st.sources_faites.join(", ") + ")" : ""} · ${st.offres_trouvees || 0} nouvelle${(st.offres_trouvees||0)>1?"s":""} offre${(st.offres_trouvees||0)>1?"s":""} retenue${(st.offres_trouvees||0)>1?"s":""}`;
+    document.getElementById("live-log").innerHTML = (st.journal || []).slice().reverse().map(j => `<li><strong>${esc(j.heure)}</strong> ${esc(j.texte)}</li>`).join("");
+    if((lastMaj && st.maj !== lastMaj) || (wasRunning && !st.en_cours)) loadOffres(true);
+    lastMaj = st.maj; wasRunning = st.en_cours;
+  }).catch(() => {});
+}
+setInterval(pollStatut, 20000); pollStatut();
+
+function loadOffres(fromRaw){
+ return fetch((fromRaw ? RAW + "offres.json" : "data/offres.json") + "?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(d => {
+  const first = DATA === null;
   DATA = d; DATA.offres = DATA.offres || [];
+  if(!first){ banner(); render(); return; }
   const cats = [...new Set(DATA.offres.map(o => o.categorie).filter(Boolean))].sort();
   document.getElementById("cat").innerHTML += cats.map(c => `<option>${esc(c)}</option>`).join("");
   document.getElementById("reg").innerHTML += REGIONS.map(r => `<option>${esc(r)}</option>`).join("");
   document.getElementById("updated").textContent = DATA.derniere_mise_a_jour ? ` Dernière mise à jour : ${fmt(DATA.derniere_mise_a_jour)}.` : "";
   ["q","cat","reg","onlyNew","showExpired"].forEach(id => document.getElementById(id).addEventListener("input", render));
   banner(); render();
-}).catch(() => { document.getElementById("banner").textContent = "Impossible de charger data/offres.json."; });
+ }).catch(() => { if(DATA === null) document.getElementById("banner").textContent = "Impossible de charger data/offres.json."; });
+}
+loadOffres(false);
 </script>
 </body>
 </html>

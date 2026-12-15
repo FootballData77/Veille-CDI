@@ -45,6 +45,13 @@ Viser au moins 15 sources différentes par passage ; une même annonce trouvée 
 
 **Lettre de motivation** : pour chaque offre retenue, rédiger une lettre de motivation personnalisée en français dans le champ `lettre`, sur le modèle des lettres déjà présentes dans `data/offres.json` (même ton et même structure : en-tête `[Prénom Nom]` / `[Téléphone] · [E-mail] · [Ville]`, objet précisant l'intitulé exact, la mention CDI et la ville ; paragraphe d'accroche lié au poste ou à l'entreprise ; parcours : PGE GEM Finance d'entreprise, alternance d'un an en Cash Management / Trésorerie Front Office chez Bouygues Construction, stage de six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, stage de six mois en contrôle de gestion chez Bouygues Immobilier ; outils pertinents parmi Excel avancé, Power BI, KTP, SAP trésorerie, SWIFT, EBICS, cash pooling, prévisions de trésorerie ; reprise précise des missions de l'annonce ; motivation pour l'entreprise et mobilité si le poste est hors IDF ; formule de politesse). 250 à 330 mots, aucun cliché générique, aucune compétence ou expérience inventée.
 
+# Suivi en temps réel (obligatoire)
+
+Le site affiche l'avancement de la recherche en lisant `data/statut.json`. Pendant TOUT le passage, tenir ce fichier à jour et le pousser (git pull --rebase, commit « Avancement », push) :
+- **Au démarrage** : `en_cours: true`, `debut` et `maj` = heure actuelle (ISO avec fuseau +01:00), `titre` (type de passage), `etape` (ce que tu fais), `etapes_faites: 0`, `etapes_total: 8`, `sources_faites: []`, `offres_trouvees: 0`, et ajouter une ligne `{ "heure": "HH:MM", "texte": "…" }` à `journal`.
+- **Après chaque étape** (8 étapes : 1 plateformes généralistes Apec/France Travail ; 2 LinkedIn/Indeed/Welcome to the Jungle/Cadremploi/JobTeaser ; 3 sites finance et AFTE ; 4 cabinets de recrutement ; 5 grands groupes et banques ; 6 éditeurs et cabinets de conseil ; 7 Côte d'Azur/Monaco et autres régions ; 8 vérification des annonces et rédaction des lettres) : incrémenter `etapes_faites`, mettre à jour `etape`, `maj`, `sources_faites`, `offres_trouvees` (offres retenues jusqu'ici) et ajouter une ligne au `journal` (ex. « Apec : 3 pistes, 1 retenue »). Pousser à chaque étape.
+- **À la fin** (en même temps que `offres.json`) : `en_cours: false`, `etapes_faites` = `etapes_total`, `etape` = résumé final, `maj` = heure de fin, ligne finale dans `journal`. Garder au plus les 40 dernières lignes du journal.
+
 # Règles de mise à jour du site
 
 Les résultats sont stockés dans `data/offres.json`, que le site lit.
