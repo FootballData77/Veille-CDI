@@ -6,7 +6,9 @@
       "la-maison-des-charcutiers-controleur-de-gestion-junior-mordelles",
       "michael-page-controleur-de-gestion-nice",
       "nexus-hr-controleur-de-gestion-junior-nice",
-      "emerson-audit-conseil-consultant-tresorerie-paris"
+      "emerson-audit-conseil-consultant-tresorerie-paris",
+      "ingeniance-analyste-flux-cash-management-paris",
+      "alten-tresorier-middle-office-boulogne-billancourt"
     ],
     "resume": "4 nouvelles offres vérifiées selon les critères élargis (30 jours) : Île-de-France 1 (Emerson Audit & Conseil), Côte d'Azur 2 (Michael Page et Nexus HR, Nice), autres régions 1 (La Maison des Charcutiers, Mordelles). Les autres pistes exigeaient 3 ans ou plus, n'étaient pas des CDI ou dépassaient 30 jours.",
     "sources": [
@@ -72,6 +74,11 @@
       "date": "2026-12-15",
       "nouvelles": 4,
       "note": "Veille sur 30 jours : 4 nouvelles offres vérifiées (Île-de-France : 1, Côte d'Azur : 2, autres régions : 1). 35 sources consultées."
+    },
+    {
+      "date": "2026-12-15",
+      "nouvelles": 2,
+      "note": "Recherche directe sur l'Apec (navigateur) : Ingéniance et Alten ajoutées."
     }
   ],
   "offres": [
@@ -398,6 +405,42 @@
       "source": "Hellowork",
       "premiere_detection": "2026-12-15",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant Trésorerie H/F (CDI) – Paris\n\nMadame, Monsieur,\n\nAccompagner des sociétés cotées et des ETI sur leurs systèmes de trésorerie, leur cash management et leur contrôle interne : votre poste de Consultant Trésorerie me permet de mettre une expérience opérationnelle de la trésorerie au service de plusieurs directions financières.\n\nDiplômé du Programme Grande École de Grenoble École de Management (majeure Finance d'entreprise), j'ai passé un an en alternance en Cash Management / Trésorerie Front Office chez Bouygues Construction : suivi des positions bancaires, préparation des paiements, prévisions de trésorerie et mécanismes de cash pooling. J'y ai utilisé le module trésorerie de SAP, KTP et les protocoles de communication bancaire SWIFT et EBICS. J'ai ensuite effectué six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise.\n\nCette expérience côté entreprise me sera utile sur vos missions : analyser l'organisation et le contrôle interne d'une trésorerie, participer au choix et au déploiement de systèmes de gestion de trésorerie, structurer des reportings, y compris IFRS, et optimiser le cash management. Je souhaite aussi approfondir la gestion des risques de change, de taux et de matières premières, que je connais surtout sous l'angle des flux. Excel avancé et Power BI me permettront de produire des diagnostics et des livrables clairs pour vos clients.\n\nRejoindre un cabinet spécialisé, au contact de directions financières variées, est pour moi le meilleur moyen de progresser vite tout en restant au cœur de la trésorerie.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "ingeniance-analyste-flux-cash-management-paris",
+      "intitule": "Analyste Flux Cash Management F/H",
+      "entreprise": "Ingéniance (mission chez un client banque/finance)",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Trésorerie / Cash management",
+      "date_publication": "2026-12-10",
+      "date_verifiee": true,
+      "salaire": "À négocier",
+      "experience": "Une première expérience en cash management, support client ou flux de paiement",
+      "missions": "Support quotidien aux trésoriers d'entreprises sur leurs flux (SCT, instant payment, virements internationaux), gestion des incidents cash management avec back et middle office, analyse de l'activité clients et amélioration des procédures, suivi de la satisfaction (NPS).",
+      "pertinence": "Flux de paiement et cash management au cœur du poste ; une première expérience suffit, ce que couvrent le stage cash management et l'alternance trésorerie.",
+      "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179964711W",
+      "source": "Apec (via Hellowork)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste d'Analyste Flux Cash Management F/H (CDI) – Paris\n\nMadame, Monsieur,\n\nAccompagner chaque jour des trésoriers d'entreprise sur leurs flux de paiement, c'est voir de l'autre côté du guichet le métier que j'ai exercé pendant deux ans. C'est pourquoi votre poste d'Analyste Flux Cash Management a retenu toute mon attention.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis un an d'alternance en trésorerie front office chez Bouygues Construction. J'y préparais et contrôlais les paiements, suivais les positions bancaires et traitais les rejets et anomalies avec les banques, en utilisant SWIFT, EBICS, SAP trésorerie et KTP. Six mois en contrôle de gestion chez Bouygues Immobilier m'ont aussi appris à analyser une activité pour en améliorer les processus.\n\nJe connais donc concrètement les attentes d'un trésorier face à un virement SEPA, international ou instantané bloqué. Je peux apporter ce regard « client » au support quotidien, à la résolution des incidents avec les équipes back et middle office, et à l'analyse de l'activité pour proposer des améliorations. Excel avancé et Power BI me permettent de suivre finement les indicateurs, dont la satisfaction client.\n\nRigoureux, réactif et attaché à la qualité de service, je souhaite rejoindre Ingéniance et m'investir durablement dans l'écosystème cash management de votre client.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "alten-tresorier-middle-office-boulogne-billancourt",
+      "intitule": "Trésorier Middle Office F/H",
+      "entreprise": "Alten (Direction Trésorerie et Financements Groupe)",
+      "ville": "Boulogne-Billancourt",
+      "region": "Île-de-France",
+      "categorie": "Trésorerie / Cash management",
+      "date_publication": "2026-11-19",
+      "date_verifiee": true,
+      "salaire": "À négocier",
+      "experience": "Au moins 2 ans en finance d'entreprise ou opérations de marché ; expérience en apprentissage appréciée",
+      "missions": "Exécution des opérations de trésorerie sur un périmètre critique (prévisions, paiements, relation bancaire, reporting) sous Kyriba ; middle office : garanties bancaires, frais bancaires, financement intra-groupe, risque de change ; support au déploiement du modèle de trésorerie à l'international.",
+      "pertinence": "Poste trésorerie groupe très proche de l'alternance front office ; l'annonce valorise l'apprentissage dans les 2 ans demandés. Anglais requis.",
+      "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179836444W",
+      "source": "Apec (via Hellowork)",
+      "premiere_detection": "2026-12-15",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Trésorier Middle Office F/H (CDI) – Boulogne-Billancourt\n\nMadame, Monsieur,\n\nConstruire des prévisions de trésorerie, gérer les paiements et la relation bancaire, puis contribuer au middle office d'une direction de la trésorerie et des financements internationale : votre poste réunit précisément ce que j'ai pratiqué et ce que je souhaite approfondir au sein du Groupe Alten.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai acquis environ deux ans d'expérience opérationnelle en finance d'entreprise dans le groupe Bouygues, dont une année en apprentissage. Chez Bouygues Immobilier, j'ai passé six mois en trésorerie et financements (cash management), puis six mois en contrôle de gestion. J'ai ensuite consacré un an d'alternance à la trésorerie front office de Bouygues Construction : positionnement quotidien, cash pooling, prévisions, paiements et relation bancaire, avec SAP trésorerie, KTP, SWIFT et EBICS.\n\nJe peux ainsi prendre en charge rapidement l'exécution des opérations de trésorerie sur votre périmètre, la construction des prévisionnels et le reporting. Je souhaite aussi m'investir dans les activités de middle office : garanties bancaires, suivi des frais bancaires, financement intra-groupe et risque de change. Utilisateur quotidien d'Excel avancé et de Power BI, je m'intéresse aussi à l'usage de l'IA pour automatiser les tâches répétitives. Je suis prêt à monter rapidement en compétence sur Kyriba.\n\nÀ l'aise en anglais, rigoureux et doté d'un vrai goût pour l'opérationnel, je serais heureux d'accompagner le déploiement de votre modèle de trésorerie à l'international.\n\nJe serais ravi d'échanger avec vous lors d'un entretien pour vous présenter plus en détail ce que je peux apporter à votre équipe.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }
