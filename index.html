@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille CDI – Trésorerie & Finance d'entreprise</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#16202c; --muted:#5d6b7a; --line:#e3e7ec;
+    --accent:#0b5cad; --new:#0f8a4b; --warn:#b26a00; --chip:#eef3f9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f141a; --card:#171e26; --ink:#e6ebf0; --muted:#94a3b3; --line:#26303b;
+      --accent:#5aa2ef; --new:#3fc07f; --warn:#e3a33b; --chip:#1f2a36; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+  header{padding:28px 20px 18px;max-width:1100px;margin:0 auto}
+  h1{margin:0 0 4px;font-size:1.6rem}
+  .sub{color:var(--muted);margin:0}
+  .status{max-width:1100px;margin:0 auto 14px;padding:0 20px}
+  .banner{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px}
+  .banner.none{border-left-color:var(--muted)}
+  .banner strong{display:block}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+  .stat{background:var(--chip);border-radius:8px;padding:6px 10px;font-size:.9rem}
+  .controls{max-width:1100px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
+  .controls input,.controls select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:.95rem}
+  .controls input{flex:1;min-width:200px}
+  .controls label{display:flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted)}
+  main{max-width:1100px;margin:0 auto;padding:0 20px 40px}
+  h2{font-size:1.15rem;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  h2 .count{color:var(--muted);font-weight:400;font-size:.95rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+  .card.is-new{border-color:var(--new);box-shadow:0 0 0 1px var(--new) inset}
+  .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+  .title{font-weight:650;font-size:1.02rem;margin:0}
+  .company{color:var(--muted);font-size:.92rem}
+  .badges{display:flex;gap:6px;flex-wrap:wrap}
+  .b{font-size:.75rem;padding:2px 8px;border-radius:999px;background:var(--chip);white-space:nowrap}
+  .b.new{background:var(--new);color:#fff}
+  .b.warn{background:var(--warn);color:#fff}
+  .meta{font-size:.88rem;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+  .meta dt{color:var(--muted)} .meta dd{margin:0}
+  details{font-size:.9rem} summary{cursor:pointer;color:var(--accent)}
+  .fit{font-size:.9rem;background:var(--chip);border-radius:8px;padding:8px 10px}
+  .apply{margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;font-size:.9rem;font-weight:600}
+  .empty{color:var(--muted);font-style:italic}
+  .history li{margin:4px 0}
+  footer{max-width:1100px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Veille CDI : trésorerie et finance d'entreprise</h1>
+  <p class="sub">Profil GEM PGE Finance d'entreprise · Cash management, contrôle de gestion, trésorerie front office · Île-de-France, Côte d'Azur et mobilité</p>
+</header>
+
+<section class="status"><div id="banner" class="banner">Chargement…</div></section>
+
+<div class="controls">
+  <input id="q" type="search" placeholder="Rechercher (intitulé, entreprise, ville, mission…)">
+  <select id="cat"><option value="">Toutes les familles</option></select>
+  <select id="reg"><option value="">Toutes les régions</option></select>
+  <label><input id="onlyNew" type="checkbox"> Nouvelles du jour</label>
+  <label><input id="showExpired" type="checkbox"> Afficher les offres de plus de 14 jours</label>
+</div>
+
+<main id="main"></main>
+
+<footer>
+  Mise à jour quotidienne automatique. Chaque offre est vérifiée sur sa page d'origine (CDI, lieu, date de publication, expérience, missions).
+  Les postes comptables, seniors/managers, stages, alternances, CDD, intérim et freelance sont exclus.
+  <span id="updated"></span>
+</footer>
+
+<script>
+const REGIONS = ["Île-de-France","Côte d'Azur","Autres régions"];
+const DAY = 86400000;
+let DATA = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = d => d ? new Date(d + "T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"}) : "—";
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+
+function ageDays(o){
+  if(!o.date_publication) return null;
+  return Math.floor((Date.now() - new Date(o.date_publication + "T12:00:00")) / DAY);
+}
+
+function card(o, isNew){
+  const age = ageDays(o);
+  const badges = [];
+  if(isNew) badges.push('<span class="b new">Nouvelle</span>');
+  if(!o.date_verifiee) badges.push('<span class="b warn">Date à confirmer</span>');
+  if(o.categorie) badges.push(`<span class="b">${esc(o.categorie)}</span>`);
+  return `<article class="card${isNew ? " is-new" : ""}">
+    <div class="top"><div>
+      <p class="title">${esc(o.intitule)}</p>
+      <div class="company">${esc(o.entreprise)} · ${esc(o.ville)}</div>
+    </div></div>
+    <div class="badges">${badges.join("")}</div>
+    <dl class="meta">
+      <dt>Publiée</dt><dd>${fmt(o.date_publication)}${age !== null ? ` (il y a ${age} j)` : ""}</dd>
+      <dt>Contrat</dt><dd>CDI</dd>
+      <dt>Salaire</dt><dd>${esc(o.salaire || "Non indiqué")}</dd>
+      <dt>Expérience</dt><dd>${esc(o.experience || "—")}</dd>
+      <dt>Source</dt><dd>${esc(o.source || "—")}</dd>
+    </dl>
+    <details><summary>Missions</summary><p>${esc(o.missions)}</p></details>
+    <div class="fit"><strong>Pertinence :</strong> ${esc(o.pertinence)}</div>
+    <a class="apply" href="${esc(safeUrl(o.lien))}" target="_blank" rel="noopener">Candidater ↗</a>
+  </article>`;
+}
+
+function render(){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const cat = document.getElementById("cat").value;
+  const reg = document.getElementById("reg").value;
+  const onlyNew = document.getElementById("onlyNew").checked;
+  const showExpired = document.getElementById("showExpired").checked;
+  const newIds = new Set(DATA.dernier_passage?.nouvelles_offres || []);
+
+  let list = DATA.offres.filter(o => {
+    const age = ageDays(o);
+    if(!showExpired && ((age !== null && age > 14) || o.retiree)) return false;
+    if(onlyNew && !newIds.has(o.id)) return false;
+    if(cat && o.categorie !== cat) return false;
+    if(reg && o.region !== reg) return false;
+    if(q){
+      const hay = [o.intitule,o.entreprise,o.ville,o.missions,o.pertinence,o.experience].join(" ").toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  list.sort((a,b) => (newIds.has(b.id) - newIds.has(a.id)) || String(b.date_publication||"").localeCompare(String(a.date_publication||"")));
+
+  const verified = list.filter(o => o.date_verifiee);
+  const toConfirm = list.filter(o => !o.date_verifiee);
+  let html = "";
+  for(const r of REGIONS){
+    if(reg && r !== reg) continue;
+    const items = verified.filter(o => (o.region || "Autres régions") === r);
+    html += `<h2>${esc(r)} <span class="count">· ${items.length} offre${items.length>1?"s":""}</span></h2>`;
+    html += items.length ? `<div class="grid">${items.map(o => card(o, newIds.has(o.id))).join("")}</div>`
+                         : `<p class="empty">Aucune offre vérifiée pour cette zone.</p>`;
+  }
+  if(toConfirm.length){
+    html += `<h2>Date à confirmer <span class="count">· ${toConfirm.length}</span></h2>
+      <p class="empty">Annonces pertinentes dont la date de publication n'a pas pu être vérifiée sur la page d'origine.</p>
+      <div class="grid">${toConfirm.map(o => card(o, newIds.has(o.id))).join("")}</div>`;
+  }
+  const hist = (DATA.historique || []).slice(-15).reverse();
+  if(hist.length){
+    html += `<h2>Historique des passages</h2><ul class="history">${hist.map(h =>
+      `<li><strong>${fmt(h.date)}</strong> : ${h.nouvelles} nouvelle${h.nouvelles>1?"s":""} offre${h.nouvelles>1?"s":""}${h.note ? " · " + esc(h.note) : ""}</li>`).join("")}</ul>`;
+  }
+  document.getElementById("main").innerHTML = html;
+}
+
+function banner(){
+  const p = DATA.dernier_passage || {};
+  const n = (p.nouvelles_offres || []).length;
+  const active = DATA.offres.filter(o => { const a = ageDays(o); return a === null || a <= 14; }).length;
+  const el = document.getElementById("banner");
+  if(!p.date){ el.className = "banner none"; el.innerHTML = "<strong>Aucune recherche n'a encore été lancée.</strong>Le premier passage remplira cette page."; return; }
+  el.className = "banner" + (n ? "" : " none");
+  el.innerHTML = `<strong>${n ? `${n} nouvelle${n>1?"s":""} offre${n>1?"s":""} vérifiée${n>1?"s":""} le ${fmt(p.date)}`
+                               : `Aucune nouvelle offre vérifiée le ${fmt(p.date)}`}</strong>
+    ${esc(p.resume || "")}
+    <div class="stats"><span class="stat">${active} offre${active>1?"s":""} de moins de 14 jours</span>
+    <span class="stat">${DATA.offres.length} au total depuis le début</span></div>`;
+}
+
+fetch("data/offres.json?t=" + Date.now()).then(r => r.json()).then(d => {
+  DATA = d; DATA.offres = DATA.offres || [];
+  const cats = [...new Set(DATA.offres.map(o => o.categorie).filter(Boolean))].sort();
+  document.getElementById("cat").innerHTML += cats.map(c => `<option>${esc(c)}</option>`).join("");
+  document.getElementById("reg").innerHTML += REGIONS.map(r => `<option>${esc(r)}</option>`).join("");
+  document.getElementById("updated").textContent = DATA.derniere_mise_a_jour ? ` Dernière mise à jour : ${fmt(DATA.derniere_mise_a_jour)}.` : "";
+  ["q","cat","reg","onlyNew","showExpired"].forEach(id => document.getElementById(id).addEventListener("input", render));
+  banner(); render();
+}).catch(() => { document.getElementById("banner").textContent = "Impossible de charger data/offres.json."; });
+</script>
+</body>
+</html>
