@@ -3,27 +3,21 @@
   "dernier_passage": {
     "date": "2026-12-16",
     "nouvelles_offres": [
-      "idex-analyste-financier-f-h-courbevoie",
-      "credit-mutuel-alliance-federale-analyste-financiere-financier-analyste-financements-de-pro",
-      "keyrus-consultant-junior-digital-finance-performance-management-nb-levallois-perret-ile-de",
-      "oaklen-consulting-consultant-e-junior-paiements-digitaux-tresorerie-paris-ile-de-france",
-      "credit-agricole-operateur-de-marches-tresorerie-paris-ile-de-france",
-      "deloitte-consultant-junior-en-banque-finance-risques-paris-ile-de-france",
-      "deloitte-consultant-junior-gestion-des-risques-audit-interne-controle-interne-conformite-p",
-      "deloitte-consultant-junior-m-a-operations-paris-ile-de-france",
-      "elis-audit-interne-puteaux-ile-de-france",
-      "kpmg-france-consultant-junior-structured-finance-courbevoie-ile-de-france",
-      "bpce-lease-controleur-de-gestion-charenton-le-pont-ile-de-france",
-      "kpmg-france-consultant-junior-m-a-courbevoie-ile-de-france",
-      "proxiteam-controleur-de-gestion-h-f-levallois-perret",
-      "geodis-controleur-de-gestion-h-f-evry-courcouronnes"
+      "lynx-rh-controleur-de-gestion-h-f-provins",
+      "le-mercato-de-l-emploi-controleur-de-gestion-marketing-h-f-corbeil-essonnes",
+      "ionis-education-group-controleur-de-gestion-junior-h-f-paris",
+      "quanteam-consultant-back-office-change-et-tresorerie-h-f-paris",
+      "kpmg-france-consultant-junior-transaction-services-modeling-courbevoie-ile-de-france",
+      "kpmg-france-consultant-junior-transaction-services-deal-analytics-courbevoie-ile-de-france"
     ],
-    "resume": "Pistes du robot vérifiées par Claude : 14 offres conformes ajoutées (toutes en Île-de-France), avec leur lettre. 10 pistes « conformes à première vue » écartées après lecture (5 ans exigés, poste commercial ou juridique, hors région, déjà publiées…).",
+    "resume": "Pistes du robot relues (223) à partir des extraits, les pages d'origine n'étant pas joignables lors de ce passage : 6 offres conformes ajoutées en Île-de-France (Finance d'entreprise 3, Autres métiers de la finance 3), 27 pistes écartées. Les pistes France Travail restent à vérifier (extraits ne correspondant pas aux intitulés). Côte d'Azur : rien de nouveau vérifié.",
     "sources": [
-      "Welcome to the Jungle",
+      "Meteojob",
       "Hellowork",
+      "Welcome to the Jungle",
       "Jobijoba",
-      "Meteojob (pistes du robot, vérifiées sur la page d'origine ou l'extrait)"
+      "France Travail",
+      "LinkedIn (pistes du robot)"
     ]
   },
   "historique": [
@@ -86,6 +80,11 @@
       "date": "2026-12-16",
       "nouvelles": 14,
       "note": "Pistes « conformes » du robot vérifiées et intégrées aux offres : Autres métiers de la finance 7, Transformation / Systèmes / Conseil 3, Trésorerie / Cash management 1, Finance d'entreprise / Analyse 3."
+    },
+    {
+      "date": "2026-12-16",
+      "nouvelles": 6,
+      "note": "Second passage : 6 pistes du robot retenues (Lynx RH Provins, Le Mercato de l'Emploi Corbeil, IONIS, Quanteam, KPMG TS Modeling, KPMG TS Deal Analytics) ; 27 écartées."
     }
   ],
   "offres": [
@@ -664,6 +663,114 @@
       "source": "Hellowork, trouvée par le robot",
       "premiere_detection": "2026-12-16",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion H/F (opérationnel) (CDI) – Évry-Courcouronnes\n\nMadame, Monsieur,\n\nÊtre le business partner de sites logistiques et suivre au plus près la rentabilité de leurs contrats : votre poste de Contrôleur de gestion opérationnel chez GEODIS, à Évry, m'attire pour ce contact direct avec l'exploitation.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. Le stage en contrôle de gestion m'a confié la préparation des budgets, le suivi des réalisations et l'analyse des écarts par opération.\n\nJe souhaite contribuer à la production mensuelle des comptes de résultat par site et par dossier, aux budgets et reprévisions, à l'analyse de la performance au regard du budget et de l'année précédente, ainsi qu'aux plans d'actions des sites sous-performants. Mon expérience de la trésorerie m'aidera dans le suivi du recouvrement clients, et ma pratique d'Excel avancé et de Power BI dans l'animation de la base de coûts.\n\nRigoureux, curieux du terrain et à l'aise avec des interlocuteurs opérationnels, je serais heureux de rejoindre votre direction du contrôle de gestion.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "lynx-rh-controleur-de-gestion-h-f-provins",
+      "intitule": "Contrôleur de gestion H/F",
+      "entreprise": "Lynx RH (pour un client du secteur de Provins)",
+      "ville": "Provins",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-11-27",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "À partir de 1-2 ans (en-tête Meteojob, 12 mois) ; « expérience significative ou première expérience réussie en contrôle de gestion »",
+      "missions": "Création et structuration du contrôle de gestion d'une entreprise en développement : définition des KPI, tableaux de bord et reporting, suivi du P&L, forecasts et budgets, analyse des écarts, des coûts et des marges, présentation des analyses à la direction.",
+      "pertinence": "Budget, prévisions et analyse d'écarts pratiqués en contrôle de gestion chez Bouygues Immobilier ; Excel avancé et Power BI pour bâtir les tableaux de bord ; la culture des prévisions de trésorerie aide pour les forecasts.",
+      "lien": "https://www.meteojob.com/jobs/58359285",
+      "source": "Meteojob (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
+      "premiere_detection": "2026-12-16",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de gestion H/F (CDI) – Provins\n\nMadame, Monsieur,\n\nParticiper à la mise en place d'un véritable dispositif de contrôle de gestion, en construisant les outils plutôt qu'en les héritant : c'est ce qui m'attire dans le poste que vous proposez pour votre client du secteur de Provins.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. En contrôle de gestion, j'ai préparé des budgets, suivi les réalisations et analysé les écarts par opération.\n\nJe souhaite contribuer à la définition des KPI, à la conception des tableaux de bord et du reporting, au suivi du P&L, à l'élaboration des forecasts et des budgets, ainsi qu'à l'analyse des coûts, des marges et de la rentabilité. Ma pratique d'Excel avancé et de Power BI me permettra de créer rapidement des outils lisibles pour la direction et les équipes opérationnelles. Autonome et rigoureux, j'aime proposer des actions correctives concrètes à partir des chiffres.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "le-mercato-de-l-emploi-controleur-de-gestion-marketing-h-f-corbeil-essonnes",
+      "intitule": "Contrôleur de gestion Marketing H/F",
+      "entreprise": "Le Mercato de l'Emploi (pour un client)",
+      "ville": "Corbeil-Essonnes",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-14",
+      "date_verifiee": true,
+      "salaire": "48 000 à 50 000 € par an",
+      "experience": "À partir de 1-2 ans (en-tête Meteojob, 12 mois) ; « première expérience réussie sur une fonction similaire »",
+      "missions": "Partenaire des directions opérationnelles au sein de la direction financière : reportings hebdomadaires et mensuels, tableaux de bord, participation aux clôtures mensuelles, suivi des KPI et analyse des écarts, budgets, forecasts et réestimés, analyses économiques pour la décision.",
+      "pertinence": "Contrôle de gestion chez Bouygues Immobilier (budgets, écarts), Excel avancé (TCD) et SAP, cité comme atout ; poste orienté analyse plutôt que comptabilité.",
+      "lien": "https://www.meteojob.com/jobs/58677131",
+      "source": "Meteojob (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
+      "premiere_detection": "2026-12-16",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de gestion Marketing H/F (CDI) – Corbeil-Essonnes\n\nMadame, Monsieur,\n\nÊtre le partenaire chiffré des équipes marketing et opérationnelles, en les aidant à piloter leurs actions par la performance : votre poste de Contrôleur de gestion Marketing à Corbeil-Essonnes correspond à la manière dont j'envisage le métier.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. Le stage en contrôle de gestion m'a confié la préparation des budgets, le suivi des réalisations et l'analyse des écarts.\n\nJe souhaite prendre en charge les reportings hebdomadaires et mensuels, les tableaux de bord de pilotage, le suivi des indicateurs et l'analyse des écarts, ainsi que les budgets, forecasts et réestimés. Je maîtrise Excel en profondeur (tableaux croisés dynamiques, fonctions avancées) ainsi que Power BI, et j'ai travaillé sous SAP. Rigoureux et à l'aise avec des interlocuteurs variés, je serais heureux de contribuer aussi aux projets transverses de votre direction financière.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "ionis-education-group-controleur-de-gestion-junior-h-f-paris",
+      "intitule": "Contrôleur de Gestion Junior H/F",
+      "entreprise": "IONIS Education Group",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Finance d'entreprise / Analyse",
+      "date_publication": "2026-12-15",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "Poste junior (intitulé) ; en-tête Hellowork « 1 à 7 ans », 1 an minimum détecté",
+      "missions": "Contrôle de gestion d'une partie des écoles du groupe : suivi des indicateurs (chiffre d'affaires, marges), reporting mensuel par école, analyse des écarts budget/réalisé et synthèses commentées, élaboration et pilotage des prévisions et budgets.",
+      "pertinence": "Reporting, budget et analyse d'écarts déjà pratiqués chez Bouygues Immobilier ; Excel avancé et Power BI pour un reporting multi-écoles.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86535531.html",
+      "source": "Hellowork (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
+      "premiere_detection": "2026-12-16",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Contrôleur de Gestion Junior H/F (CDI) – Paris\n\nMadame, Monsieur,\n\nSuivre la performance de plusieurs écoles et traduire leur activité en éléments financiers utiles à leurs directions : votre poste de Contrôleur de gestion junior chez IONIS Education Group m'attire par cette proximité avec le terrain.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. En contrôle de gestion, j'ai préparé des budgets, suivi les réalisations et analysé les écarts.\n\nJe souhaite prendre en charge le reporting mensuel des écoles de mon périmètre, le suivi du chiffre d'affaires et des marges, l'analyse des écarts entre budgets et réalisé et la rédaction des synthèses de commentaires, puis contribuer à l'élaboration des prévisions. Ma pratique d'Excel avancé et de Power BI facilitera un reporting homogène entre écoles. Curieux et rigoureux, je serais heureux de rejoindre l'équipe de votre Responsable du contrôle de gestion.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "quanteam-consultant-back-office-change-et-tresorerie-h-f-paris",
+      "intitule": "Consultant Back Office Change et Trésorerie H/F",
+      "entreprise": "Quanteam",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Autres métiers de la finance",
+      "date_publication": "2026-11-28",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "1 à 3 ans (en-tête Hellowork, 12 mois) ; « une expérience de 1/3 ans en gestion de trésorerie et change serait un plus »",
+      "missions": "Consultant en mission chez un client BFI (capital markets) : émission et contrôle des confirmations, analyse et suivi des écarts, confirmation et réalisation des paiements, gestion des suspens et litiges, dossiers de réclamation, suivi des écarts avec la comptabilité.",
+      "pertinence": "Opérations de trésorerie, paiements et flux bancaires (SWIFT, EBICS) pratiqués en front office trésorerie chez Bouygues Construction et en cash management chez Bouygues Immobilier. Point d'attention : maîtrise de SQL et anglais exigés.",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/82800486.html",
+      "source": "Hellowork (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
+      "premiere_detection": "2026-12-16",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant Back Office Change et Trésorerie H/F (CDI) – Paris\n\nMadame, Monsieur,\n\nAccompagner une banque de financement et d'investissement sur ses opérations de change et de trésorerie, au plus près du Front Office : votre mission de consultant back office chez Quanteam rejoint directement mon expérience des flux.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. J'y ai traité des paiements et suivi les flux via SWIFT et EBICS.\n\nJe souhaite contribuer à l'émission et au contrôle des confirmations, au suivi des écarts, à la réalisation des paiements et à la gestion des suspens et litiges. L'habitude des rapprochements bancaires et du cash pooling m'a appris à traquer un écart jusqu'à sa cause, et mon Excel avancé facilite ces analyses. J'aborde avec motivation la montée en compétence en SQL que demande la mission, et je travaille volontiers en anglais.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "kpmg-france-consultant-junior-transaction-services-modeling-courbevoie-ile-de-france",
+      "intitule": "Consultant Junior Transaction Services Modeling",
+      "entreprise": "KPMG France",
+      "ville": "Courbevoie",
+      "region": "Île-de-France",
+      "categorie": "Autres métiers de la finance",
+      "date_publication": "2026-12-11",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "Débutant accepté (Welcome to the Jungle), poste junior",
+      "missions": "Due diligences à l'achat et à la vente, diagnostics préliminaires de cibles, modélisation des effets de la transaction pour l'acquéreur, construction et revue de modèles financiers pour des sociétés cotées ou privées ; sujets transverses du département.",
+      "pertinence": "Modélisation sous Excel avancé, prévisions de trésorerie et lecture des financements acquises chez Bouygues ; le contrôle de gestion apporte l'analyse de la performance des cibles.",
+      "lien": "https://www.welcometothejungle.com/fr/companies/kpmg-france/jobs/consultant-junior-transaction-services-modeling-f-h",
+      "source": "Welcome to the Jungle (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
+      "premiere_detection": "2026-12-16",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant Junior Transaction Services Modeling (CDI) – Courbevoie\n\nMadame, Monsieur,\n\nConstruire des modèles financiers fiables qui éclairent une décision d'acquisition ou de cession : votre poste de Consultant junior Transaction Services Modeling chez KPMG m'attire pour cette alliance entre analyse et modélisation.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. Le contrôle de gestion m'a ensuite appris à analyser la performance et les écarts.\n\nJe souhaite contribuer aux due diligences à l'achat et à la vente, aux diagnostics préliminaires de cibles et à la construction et la revue de modèles financiers souples et fiables. Ma pratique quotidienne d'Excel avancé et des prévisions de trésorerie m'a habitué à construire des modèles lisibles et à vérifier leur cohérence, et ma connaissance des financements m'aidera à modéliser les effets d'une transaction pour l'acquéreur. Rigoureux et curieux, je souhaite progresser auprès de vos équipes.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "kpmg-france-consultant-junior-transaction-services-deal-analytics-courbevoie-ile-de-france",
+      "intitule": "Consultant Junior Transaction Services Deal Analytics",
+      "entreprise": "KPMG France",
+      "ville": "Courbevoie",
+      "region": "Île-de-France",
+      "categorie": "Autres métiers de la finance",
+      "date_publication": "2026-12-01",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "Débutant accepté (Welcome to the Jungle), poste junior",
+      "missions": "Collecte, fiabilisation et transformation de volumes importants de données financières et opérationnelles (ETL), construction de modèles analytiques, datacubes et KPI pour les investisseurs, analyse des indicateurs et traduction en messages pour la transaction.",
+      "pertinence": "Power BI et Excel avancé, construction de KPI et de reportings en contrôle de gestion, données de flux de trésorerie chez Bouygues.",
+      "lien": "https://www.welcometothejungle.com/fr/companies/kpmg-france/jobs/consultant-junior-transaction-services-deal-analytics-f-h_courbevoie",
+      "source": "Welcome to the Jungle (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
+      "premiere_detection": "2026-12-16",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant Junior Transaction Services Deal Analytics (CDI) – Courbevoie\n\nMadame, Monsieur,\n\nTransformer de grands volumes de données financières en indicateurs clairs pour des investisseurs : votre poste de Consultant junior Transaction Services Deal Analytics chez KPMG associe deux choses que j'apprécie, la donnée et l'analyse financière.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. Le contrôle de gestion m'a ensuite appris à construire des indicateurs et à analyser les écarts.\n\nJe souhaite contribuer à la collecte, à la fiabilisation et à la transformation des données financières et opérationnelles, à la construction de modèles analytiques et de KPI robustes, puis à l'analyse des principaux indicateurs pour en tirer des messages utiles à la transaction. Ma pratique de Power BI et d'Excel avancé, mobilisée pour les reportings et les prévisions, me donne une base solide pour ces travaux. Rigoureux et curieux, je souhaite progresser au sein de vos équipes.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }

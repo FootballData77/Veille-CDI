@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-16T06:50:51+01:00",
-  "maj": "2026-12-16T06:57:03+01:00",
+  "maj": "2026-12-16T06:57:59+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Pistes du robot : 223 relues (extraits ; pages d'origine non joignables depuis ce passage). Les extraits France Travail ne correspondent pas aux intitulés : non vérifiables. 6 pistes conformes, 27 écartées.",
-  "etapes_faites": 1,
+  "etape": "Terminé : 6 nouvelles offres vérifiées en Île-de-France (Finance d'entreprise 3 : Lynx RH Provins, Le Mercato Corbeil, IONIS ; Autres métiers de la finance 3 : Quanteam, KPMG TS Modeling, KPMG TS Deal Analytics), lettres incluses ; 27 pistes écartées ; Côte d'Azur : rien de nouveau.",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot (Meteojob, Hellowork, Welcome to the Jungle, Jobijoba, France Travail, LinkedIn)"
@@ -106,6 +106,10 @@
     {
       "heure": "06:57",
       "texte": "Pistes du robot : 223 relues (extraits ; pages d'origine non joignables depuis ce passage). Les extraits France Travail ne correspondent pas aux intitulés : non vérifiables. 6 pistes conformes, 27 écartées."
+    },
+    {
+      "heure": "06:57",
+      "texte": "Terminé : 6 nouvelles offres vérifiées en Île-de-France (Finance d'entreprise 3 : Lynx RH Provins, Le Mercato Corbeil, IONIS ; Autres métiers de la finance 3 : Quanteam, KPMG TS Modeling, KPMG TS Deal Analytics), lettres incluses ; 27 pistes écartées ; Côte d'Azur : rien de nouveau."
     }
   ]
 }
