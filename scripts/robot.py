@@ -94,7 +94,7 @@ IDF_WORDS = re.compile(
     r"paris|[îi]le[- ]de[- ]france|hauts[- ]de[- ]seine|seine[- ]saint[- ]denis|val[- ]de[- ]marne|val[- ]d'oise|"
     r"yvelines|essonne|seine[- ]et[- ]marne|la d[ée]fense|courbevoie|puteaux|nanterre|boulogne|issy|levallois|"
     r"neuilly|clichy|montrouge|malakoff|saint[- ]denis|saint[- ]ouen|rueil|suresnes|massy|[ée]vry|guyancourt|"
-    r"v[ée]lizy|versailles|saint[- ]quentin|cergy|cr[ée]teil|ivry|vincennes|montreuil|noisy|marne[- ]la[- ]vall|"
+    r"v[ée]lizy|versailles|saint[- ]quentin[- ]en[- ]yvelines|cergy|cr[ée]teil|ivry|vincennes|montreuil|noisy|marne[- ]la[- ]vall|"
     r"rungis|orly|roissy|colombes|asni[èe]res|gennevilliers|meudon|s[èe]vres|chatillon|ch[âa]tillon|bagneux|"
     r"arcueil|gentilly|fontenay|nogent|charenton|pantin|aubervilliers|saclay|palaiseau|les ulis|plaisir|poissy|"
     r"saint[- ]germain[- ]en[- ]laye|chessy|bobigny|clamart|antony|"
@@ -166,8 +166,14 @@ def pause(a=0.6, b=1.4):
     time.sleep(random.uniform(a, b))
 
 
+OTHER_REGIONS = re.compile(r"hauts[- ]de[- ]france|occitanie|bretagne|normandie|grand[- ]est|nouvelle[- ]aquitaine|"
+                           r"auvergne|bourgogne|centre[- ]val|pays de la loire|corse|belgique|suisse|luxembourg", re.I)
+
+
 def region_of(loc):
     loc = loc or ""
+    if OTHER_REGIONS.search(loc):
+        return None
     for m in re.findall(r"\b(\d{5})\b", loc):
         if m[:2] in IDF_DEPTS:
             return "Île-de-France"
@@ -231,6 +237,7 @@ NUM = {"un": 1, "une": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "six": 
 def experience(text):
     """Renvoie (années minimales détectées ou None, alternance comptée?, libellé court)."""
     t = " " + (text or "").lower().replace("\xa0", " ") + " "
+    t = re.sub(r"(\d+)[.,]0\b", r"\1", t)  # « 5.0 ans » -> « 5 ans »
     for w, n in NUM.items():
         t = re.sub(rf"\b{w}\s+(ans|années|years)", f"{n} \\1", t)
     mins = []
@@ -994,13 +1001,16 @@ def main():
     for o in offres.get("offres", []):
         known_keys.add(norm(o.get("entreprise", "").split("(")[0])[:25] + "|" + norm(clean_title(o.get("intitule", "")))[:40])
         known_keys.add(o.get("id"))
-    prev = [p for p in old.get("pistes", []) if p.get("id") not in known_keys]
+    ecartees = old.get("ecartees", {})  # pistes écartées après vérification (id -> raison) : ne jamais les reproposer
+    known_keys.update(ecartees.keys())
+    pkey = lambda p: norm((p.get("entreprise") or "").split("(")[0])[:25] + "|" + norm(clean_title(p.get("intitule", "")))[:40]
+    prev = [p for p in old.get("pistes", []) if p.get("id") not in known_keys and pkey(p) not in known_keys]
 
     etat = {
         "en_cours": True, "debut": now_iso(), "maj": now_iso(), "fin": None,
         "declencheur": os.environ.get("GITHUB_EVENT_NAME", "manuel"),
         "etape": "Démarrage du robot", "etapes_faites": 0, "etapes_total": len(SOURCES) + 2,
-        "sources": {}, "nouvelles": [], "pistes": prev,
+        "sources": {}, "nouvelles": [], "pistes": prev, "ecartees": ecartees,
     }
     save(PISTES, etat)
     git_push("Robot : recherche lancée")
@@ -1092,11 +1102,11 @@ def main():
             rejected["experience"] += 1
             continue
         key = norm(j.get("entreprise", "").split("(")[0])[:25] + "|" + norm(j["titre"])[:40]
-        if key in known_keys:
+        pid = slug(j.get("entreprise", "") or j["source"], j["titre"], re.sub(r"\d+", "", j.get("lieu", "").split("/")[0]))
+        if key in known_keys or pid in known_keys:
             rejected["doublon"] += 1
             continue
         known_keys.add(key)
-        pid = slug(j.get("entreprise", "") or j["source"], j["titre"], re.sub(r"\d+", "", j.get("lieu", "").split("/")[0]))
         extrait = re.sub(r"\s+", " ", txt).strip()
         kept.append({
             "id": pid, "intitule": j["titre"], "entreprise": j.get("entreprise", "") or "Non précisée",

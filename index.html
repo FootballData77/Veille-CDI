@@ -193,7 +193,7 @@
 
   <!-- TAB: Pistes (robot) -->
   <section id="tab-pistes" hidden>
-    <div class="hint" style="display:block"><b>Pistes trouvées par le robot</b>, classées selon ce qui reste à confirmer. Elles ont passé les filtres de base (Île-de-France / Côte d'Azur, moins de 30 jours, pas de poste senior, comptable ou de stage) ; Claude les vérifie et écrit leur lettre au passage suivant.</div>
+    <div class="hint" style="display:block"><b>Pistes trouvées par le robot</b>, classées selon ce qui reste à confirmer. <b>Glisse une piste vers la droite</b> (ou ouvre-la) pour l'ajouter à tes offres avec une lettre de motivation. Elles ont passé les filtres de base (Île-de-France / Côte d'Azur, moins de 30 jours, pas de poste senior, comptable ou de stage) ; Claude les vérifie et écrit leur lettre au passage suivant.</div>
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="qp" type="search" placeholder="Poste, entreprise, ville…" autocomplete="off">
@@ -261,7 +261,7 @@
 
 <script>
 const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
-const APP_VERSION = "2026-12-15-6";
+const APP_VERSION = "2026-12-16-1";
 function checkVersion(){
   fetch(RAW + "version.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(v => {
     if(v.version && v.version !== APP_VERSION){
@@ -320,6 +320,9 @@ function manques(p){
 const ORDER = CRITS.map(c => c.k);
 const primary = p => { const m = manques(p); return m.length ? ORDER.find(k => m.includes(k)) : "ok"; };
 let applied = store.get("applied", {});
+let mine = store.get("mesOffres", {});   // pistes ajoutées par l'utilisateur (sur ce téléphone)
+const ALL = () => { const ids = new Set((DATA?.offres || []).map(o => o.id)); return (DATA?.offres || []).concat(Object.values(mine).filter(o => !ids.has(o.id))); };
+const isMine = o => !!mine[o.id] && !(DATA?.offres || []).some(x => x.id === o.id);
 
 const age = o => o.date_publication ? Math.floor((Date.now() - new Date(o.date_publication + "T12:00:00")) / DAY) : null;
 const ageTxt = o => { const a = age(o); return a === null ? null : a <= 0 ? "Aujourd'hui" : a === 1 ? "Hier" : `Il y a ${a} j`; };
@@ -406,6 +409,7 @@ function toast(t){ const el = $("toast"); el.textContent = t; el.classList.add("
 function cardHTML(o){
   const tags = [];
   if(isNew(o)) tags.push('<span class="tag new">Nouvelle</span>');
+  if(isMine(o)) tags.push('<span class="tag new">Ajoutée par moi</span>');
   if(applied[o.id]) tags.push('<span class="tag ok">✓ Postulé</span>');
   const a = ageTxt(o); tags.push(a ? `<span class="tag">${a}</span>` : '<span class="tag warn">Date à confirmer</span>');
   if(o.salaire && !/négocier|non indiqu/i.test(o.salaire)) tags.push(`<span class="tag">${esc(o.salaire)}</span>`);
@@ -422,7 +426,7 @@ function cardHTML(o){
 }
 
 function filtered(){
-  return DATA.offres.filter(o => active(o)
+  return ALL().filter(o => active(o)
     && (!fReg || o.region === fReg)
     && (!fCat || o.categorie === fCat)
     && (!fNew || isNew(o))
@@ -431,7 +435,7 @@ function filtered(){
 }
 
 function renderChips(){
-  const act = DATA.offres.filter(active);
+  const act = ALL().filter(active);
   const cnt = f => act.filter(f).length;
   $("chips-reg").innerHTML = [["", "Toutes", act.length], ...REGIONS.map(r => [r, REG_SHORT[r], cnt(o => o.region === r)])]
     .map(([v,l,n]) => `<button class="chip ${fReg===v && !fNew ? "on":""}" data-reg="${esc(v)}">${esc(l)}<span class="n">${n}</span></button>`).join("")
@@ -443,7 +447,7 @@ function renderChips(){
 
 function render(){
   if(!DATA) return;
-  const act = DATA.offres.filter(active);
+  const act = ALL().filter(active);
   $("s-new").textContent = act.filter(isNew).length;
   $("s-idf").textContent = act.filter(o => o.region === "Île-de-France").length;
   $("s-all").textContent = act.length;
@@ -468,7 +472,7 @@ function render(){
   }
   $("list").innerHTML = html;
 
-  const ap = DATA.offres.filter(o => applied[o.id]).sort((a,b) => applied[b.id].localeCompare(applied[a.id]));
+  const ap = ALL().filter(o => applied[o.id]).sort((a,b) => applied[b.id].localeCompare(applied[a.id]));
   $("list-applied").innerHTML = ap.length
     ? `<div class="section-h"><h2>Mes candidatures</h2><span>${ap.length}</span></div>` + ap.map(cardHTML).join("")
     : `<div class="empty"><b>Aucune candidature pour l'instant</b>Ouvre une offre et touche « Marquer comme postulé » pour la retrouver ici.</div>`;
@@ -478,7 +482,7 @@ function render(){
 }
 
 function openSheet(id){
-  const o = DATA.offres.find(x => x.id === id); if(!o) return;
+  const o = ALL().find(x => x.id === id); if(!o) return;
   const a = ageTxt(o);
   $("sheet-body").innerHTML = `
     <div class="grab"></div>
@@ -487,17 +491,19 @@ function openSheet(id){
     <div class="grid">
       <div class="cell"><small>Lieu</small><div>${esc(o.ville)}</div></div>
       <div class="cell"><small>Publiée</small><div>${o.date_publication ? esc(fmtDate(o.date_publication)) + (a ? ` · ${esc(a.toLowerCase())}` : "") : "À confirmer"}</div></div>
-      <div class="cell"><small>Contrat</small><div>CDI</div></div>
+      <div class="cell"><small>Contrat</small><div>${esc(o.contrat_affiche || "CDI")}</div></div>
       <div class="cell"><small>Salaire</small><div>${esc(o.salaire || "Non indiqué")}</div></div>
       <div class="cell full"><small>Expérience demandée</small><div>${esc(o.experience || "—")}</div></div>
     </div>
     <div class="blk"><h4>Pourquoi ça te correspond</h4><div class="fit">${esc(o.pertinence)}</div></div>
     <div class="blk"><h4>Missions</h4><p>${esc(o.missions)}</p></div>
+    ${isMine(o) ? `<p style="font-size:12.5px;color:var(--amber);margin:14px 2px 0">Offre ajoutée par toi depuis les pistes : sa lettre a été générée automatiquement à partir de ton parcours et de l'intitulé. Relis-la et adapte-la aux missions de l'annonce avant de l'envoyer.</p>` : ""}
     ${o.lettre ? `<div class="blk"><h4>Lettre de motivation</h4><div class="letter" id="letter">${esc(fillLetter(o.lettre))}</div>
       <div class="row"><button class="btn soft" id="l-more">Tout afficher</button><button class="btn soft" id="l-copy">Copier</button></div>
       <div class="row"><button class="btn soft" id="l-pdf" style="background:var(--primary-soft);color:var(--primary)">⬇︎ Télécharger en PDF</button></div>
       ${profileOk() ? "" : '<p style="font-size:12.5px;color:var(--amber);margin:8px 2px 0">Renseigne tes coordonnées dans l\'onglet Suivi pour les ajouter à la lettre.</p>'}</div>` : ""}
     <div class="blk"><h4>Source</h4><p style="color:var(--ink2);font-size:14px">${esc(o.source || "—")}</p></div>
+    ${isMine(o) ? `<div class="row"><button class="btn soft" id="unmine">Remettre dans les pistes</button></div>` : ""}
     <div class="sticky-actions"><div class="row">
       <button class="btn ${applied[o.id] ? "done" : "soft"}" id="mark">${applied[o.id] ? "✓ Postulé" : "Marquer comme postulé"}</button>
       <a class="btn primary" href="${esc(safeUrl(o.lien))}" target="_blank" rel="noopener">Candidater ↗</a>
@@ -508,6 +514,7 @@ function openSheet(id){
   const lm = $("l-more"); if(lm) lm.onclick = () => { $("letter").classList.toggle("open"); lm.textContent = $("letter").classList.contains("open") ? "Réduire" : "Tout afficher"; };
   const lc = $("l-copy"); if(lc) lc.onclick = () => navigator.clipboard.writeText(fillLetter(o.lettre)).then(() => toast("Lettre copiée"), () => toast("Copie impossible"));
   const lp = $("l-pdf"); if(lp) lp.onclick = () => makePDF(o);
+  const um = $("unmine"); if(um) um.onclick = () => { delete mine[o.id]; store.set("mesOffres", mine); closeSheet(); render(); renderPistes(); toast("Remise dans les pistes"); };
   $("mark").onclick = () => {
     if(applied[o.id]) delete applied[o.id]; else applied[o.id] = new Date().toISOString();
     store.set("applied", applied);
@@ -518,7 +525,66 @@ function openSheet(id){
   };
 }
 // ---- Pistes du robot ----
-const pActive = p => { const a = age(p); return REGIONS.includes(p.region) && (a === null || a <= MAXAGE); };
+const normKey = o => ((o.entreprise||"").split("(")[0] + "|" + (o.intitule||"")).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\b(h\/f|f\/h)\b/g,"").replace(/[^a-z0-9|]+/g," ").trim();
+const pActive = p => {
+  const a = age(p);
+  if(!REGIONS.includes(p.region) || (a !== null && a > MAXAGE)) return false;
+  // déjà dans les offres (publiée par Claude ou ajoutée par l'utilisateur) : n'apparaît plus dans les pistes
+  const all = ALL(); if(all.some(o => o.id === p.id || normKey(o) === normKey(p))) return false;
+  return true;
+};
+const FAM_TXT = {
+  "Trésorerie / Cash management": ["trésorerie et cash management",
+    "Je souhaite mettre au service de vos équipes ma pratique du suivi quotidien de la position de trésorerie, des prévisions à court terme, des flux bancaires et du cash pooling. J'ai utilisé au quotidien SWIFT, EBICS, KTP et SAP trésorerie, et je mesure l'importance de la sécurisation des paiements et de la qualité de la relation avec les banques. Mon niveau avancé sur Excel me permet de fiabiliser les reportings et d'automatiser les tâches répétitives."],
+  "Finance d'entreprise / Analyse": ["contrôle de gestion et analyse financière",
+    "Je souhaite contribuer à la préparation des budgets et des prévisions, à la production des reportings mensuels et à l'analyse des écarts entre le réalisé et les objectifs, en lien étroit avec les équipes opérationnelles. Mon niveau avancé sur Excel et ma pratique de Power BI me permettront de construire des tableaux de bord clairs et fiables, et ma culture de la trésorerie m'aide à relier les résultats à la génération de cash."],
+  "Transformation / Systèmes / Conseil": ["finance d'entreprise et conseil",
+    "Je souhaite mettre au service de vos clients ma connaissance concrète des processus financiers : prévisions et flux de trésorerie, outils bancaires (SWIFT, EBICS, KTP, SAP trésorerie), budgets et reportings. Ayant été moi-même utilisateur de ces outils, je comprends les attentes des directions financières, et ma pratique de Power BI et d'Excel avancé m'aidera à analyser les données, à formaliser les besoins et à proposer des améliorations concrètes et durables."],
+  "Autres métiers de la finance": ["finance",
+    "Je souhaite mettre au service de ce poste ma capacité d'analyse financière, acquise en contrôle de gestion (budgets, analyse des écarts, rentabilité), et ma compréhension des flux, des financements et de la relation bancaire, acquise en trésorerie. Mon niveau avancé sur Excel me permet de construire des analyses structurées et fiables, et ma pratique de Power BI de les présenter clairement à mes interlocuteurs, qu'ils soient financiers ou opérationnels."]
+};
+function autoLetter(p){
+  const fam = FAM_TXT[p.categorie] || FAM_TXT["Autres métiers de la finance"];
+  const c = company(p) || "votre entreprise";
+  const ville = (p.ville || p.region || "").replace(/\s+\d{5}$/,"").replace(/\s{2,}.*$/,"").trim();
+  const t = p.intitule;
+  return `[Prénom Nom]
+[Téléphone] · [E-mail] · [Ville]
+
+Objet : Candidature au poste de ${t} (CDI) – ${ville}
+
+Madame, Monsieur,
+
+Votre offre de ${t} chez ${c} a retenu toute mon attention : elle s'inscrit dans la continuité directe de mon parcours en ${fam[0]}, et je souhaite aujourd'hui m'engager durablement dans ce métier.
+
+Diplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques.
+
+${fam[1]}
+
+Rigoureux, organisé et à l'aise avec des interlocuteurs variés, je serais heureux de rejoindre ${c} et de contribuer à la réussite de vos équipes.
+
+Je serais ravi d'en échanger avec vous lors d'un entretien.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+[Prénom Nom]`;
+}
+function addToMine(id){
+  const p = (PISTES?.pistes || []).find(x => x.id === id); if(!p) return;
+  const m = manques(p);
+  mine[p.id] = {
+    id: p.id, intitule: p.intitule, entreprise: p.entreprise, ville: (p.ville || "").replace(/\s{2,}/g," "), region: p.region,
+    categorie: p.categorie, date_publication: p.date_publication, date_verifiee: !m.includes("date"),
+    salaire: p.salaire || null, experience: p.experience, contrat_affiche: p.contrat === "CDI" ? "CDI" : "CDI à confirmer",
+    missions: (p.extrait || "").slice(0, 600) + ((p.extrait || "").length > 600 ? "…" : ""),
+    pertinence: m.length ? "Ajoutée depuis les pistes. Points à vérifier sur l'annonce : " + m.map(k => CRIT[k].t.toLowerCase()).join(", ") + "." : "Ajoutée depuis les pistes : tous les critères semblaient remplis à la lecture automatique.",
+    lien: p.lien, source: p.source + " (piste du robot, ajoutée par moi)", premiere_detection: p.premiere_detection,
+    lettre: autoLetter(p), ajoutee_le: new Date().toISOString()
+  };
+  store.set("mesOffres", mine);
+  render(); renderPistes();
+  toast("Ajoutée à tes offres, avec sa lettre");
+}
 const pNew = p => (PISTES?.nouvelles || []).includes(p.id);
 function pisteCard(p){
   const tags = [];
@@ -595,14 +661,16 @@ function openPiste(id){
     <div class="blk"><h4>À confirmer</h4>${manques(p).length
       ? `<div class="fit" style="background:var(--amber-soft);color:#7A4A06">${manques(p).map(k => `<b>${esc(CRIT[k].t)}</b> : ${esc(CRIT[k].d)}`).join("<br>")}</div>`
       : `<div class="fit" style="background:var(--green-soft);color:#14532D">Tous les critères sont remplis d'après la lecture automatique. Relis l'annonce avant de postuler.</div>`}</div>
-    <p style="font-size:12.5px;color:var(--muted);margin:10px 2px 0">Claude vérifiera cette piste et écrira sa lettre de motivation au prochain passage.</p>
+    <p style="font-size:12.5px;color:var(--muted);margin:10px 2px 0">Ajoute-la à tes offres pour obtenir tout de suite une lettre de motivation (générée à partir de ton parcours, à relire). Sinon, Claude la vérifiera et écrira une lettre sur mesure au prochain passage.</p>
     ${p.extrait ? `<div class="blk"><h4>Extrait de l'annonce</h4><div class="letter">${esc(p.extrait)}</div></div>` : ""}
     <div class="sticky-actions"><div class="row">
-      <a class="btn primary" href="${esc(safeUrl(p.lien))}" target="_blank" rel="noopener">Voir l'annonce ↗</a>
+      <a class="btn soft" href="${esc(safeUrl(p.lien))}" target="_blank" rel="noopener">Voir l'annonce ↗</a>
+      <button class="btn primary" id="p-add">＋ Ajouter à mes offres</button>
     </div></div>`;
   $("sheet").scrollTop = 0;
   $("sheet").classList.add("on"); $("scrim").classList.add("on");
   document.body.style.overflow = "hidden";
+  $("p-add").onclick = () => { addToMine(p.id); closeSheet(); };
 }
 function openSearchSheet(){
   const run = PISTES?.en_cours;
@@ -684,7 +752,7 @@ function pollStatut(){
 }
 function loadOffres(fromRaw){
   return fetch((fromRaw ? RAW + "offres.json" : "data/offres.json") + "?t=" + Date.now(), {cache:"no-store"})
-    .then(r => r.json()).then(d => { d.offres = d.offres || []; DATA = d; render(); renderLive(); })
+    .then(r => r.json()).then(d => { d.offres = d.offres || []; DATA = d; render(); renderLive(); if(PISTES) renderPistes(); })
     .catch(() => { if(!DATA) $("list").innerHTML = '<div class="empty"><b>Impossible de charger les offres</b>Vérifie ta connexion puis actualise.</div>'; });
 }
 
@@ -698,7 +766,7 @@ function setTab(t){
 
 // Events
 document.addEventListener("click", e => {
-  const c = e.target.closest(".card"); if(c){ if(c.dataset.pid) openPiste(c.dataset.pid); else if(c.dataset.id) openSheet(c.dataset.id); return; }
+  const c = e.target.closest(".card"); if(c){ if(c.dataset.swiped) return; if(c.dataset.pid) openPiste(c.dataset.pid); else if(c.dataset.id) openSheet(c.dataset.id); return; }
   const pr = e.target.closest("[data-preg]"); if(pr){ fPReg = pr.dataset.preg; renderPistes(); return; }
   const sr = e.target.closest("[data-src]"); if(sr){ fSrc = sr.dataset.src; renderPistes(); return; }
   const cr = e.target.closest("[data-crit]"); if(cr){ fCrit = cr.dataset.crit; renderPistes(); return; }
@@ -721,6 +789,20 @@ $("sheet").addEventListener("touchstart", e => { ty = $("sheet").scrollTop <= 0 
 $("sheet").addEventListener("touchmove", e => { if(ty !== null && e.touches[0].clientY - ty > 90){ ty = null; closeSheet(); } }, {passive:true});
 $("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
 $("refresh").onclick = () => { pollPistes(); openSearchSheet(); };
+// Glisser une piste vers la droite = l'ajouter à mes offres
+let sw = null;
+$("list-pistes").addEventListener("touchstart", e => { const c = e.target.closest(".card[data-pid]"); sw = c ? {c, x:e.touches[0].clientX, y:e.touches[0].clientY, dx:0} : null; }, {passive:true});
+$("list-pistes").addEventListener("touchmove", e => {
+  if(!sw) return; const dx = e.touches[0].clientX - sw.x, dy = e.touches[0].clientY - sw.y;
+  if(Math.abs(dy) > Math.abs(dx) && Math.abs(dx) < 12){ sw.c.style.transform = ""; sw = null; return; }
+  sw.dx = Math.max(0, dx); sw.c.style.transition = "none"; sw.c.style.transform = `translateX(${sw.dx}px)`;
+  sw.c.style.background = sw.dx > 90 ? "var(--green-soft)" : "";
+}, {passive:true});
+$("list-pistes").addEventListener("touchend", () => {
+  if(!sw) return; const {c, dx} = sw; sw = null;
+  c.style.transition = "transform .2s"; c.style.transform = "";
+  if(dx > 90){ c.dataset.swiped = "1"; addToMine(c.dataset.pid); }
+});
 $("qp").addEventListener("input", e => { qp = e.target.value.trim().toLowerCase(); renderPistes(); });
 
 const standalone = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
