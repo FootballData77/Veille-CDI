@@ -2,8 +2,11 @@
   "derniere_mise_a_jour": "2026-12-17",
   "dernier_passage": {
     "date": "2026-12-17",
-    "nouvelles_offres": [],
-    "resume": "Aucune nouvelle offre vérifiée. 9 pistes du robot écartées (expérience similaire exigée, CDD, poste confirmé, hors cible) ; les autres pistes restent à vérifier, leurs extraits ne précisant pas l'expérience et les pages d'origine n'étant pas joignables. Recherche complémentaire sur 26 sources : annonces closes, anciennes (> 30 jours) ou exigeant 2 ans sans alternance ou plus.",
+    "nouvelles_offres": [
+      "swan-io-payment-operations-analyst-h-f-paris",
+      "michael-page-gestionnaire-financements-tresorerie-et-administration-h-f-puteaux"
+    ],
+    "resume": "Second passage (pistes du robot vérifiées sur leurs pages d'origine) : 2 nouvelles offres en Île-de-France (Swan Payment Operations Analyst ; Michael Page Gestionnaire Financements, Trésorerie et Administration à Puteaux). 16 pistes écartées au total aujourd'hui (3 à 10 ans exigés, CDD, hors cible).",
     "sources": [
       "Pistes du robot (extraits)",
       "Apec",
@@ -30,7 +33,12 @@
       "Wavestone",
       "KPMG Monaco",
       "Amadeus",
-      "Greenhouse (iBanFirst)"
+      "Greenhouse (iBanFirst)",
+      "Teamtailor (Swan)",
+      "Lever (Malt)",
+      "Wizbii",
+      "VINCI (site carrières)",
+      "SCOR / eFinancialCareers"
     ]
   },
   "historique": [
@@ -103,6 +111,11 @@
       "date": "2026-12-17",
       "nouvelles": 0,
       "note": "Aucune nouvelle offre vérifiée ; 9 pistes du robot écartées ; 26 sources consultées."
+    },
+    {
+      "date": "2026-12-17",
+      "nouvelles": 2,
+      "note": "Second passage : Swan Payment Operations Analyst et Michael Page Gestionnaire Financements Puteaux ajoutés ; 7 pistes de plus écartées."
     }
   ],
   "offres": [
@@ -789,6 +802,42 @@
       "source": "Welcome to the Jungle (extrait de l'annonce recopié par le robot ; page d'origine non joignable lors de ce passage)",
       "premiere_detection": "2026-12-16",
       "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Consultant Junior Transaction Services Deal Analytics (CDI) – Courbevoie\n\nMadame, Monsieur,\n\nTransformer de grands volumes de données financières en indicateurs clairs pour des investisseurs : votre poste de Consultant junior Transaction Services Deal Analytics chez KPMG associe deux choses que j'apprécie, la donnée et l'analyse financière.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai passé six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, puis six mois en contrôle de gestion dans la même entreprise. Auparavant, un an d'alternance en trésorerie front office chez Bouygues Construction m'a formé aux prévisions de trésorerie, aux flux bancaires et à la relation avec les banques. Le contrôle de gestion m'a ensuite appris à construire des indicateurs et à analyser les écarts.\n\nJe souhaite contribuer à la collecte, à la fiabilisation et à la transformation des données financières et opérationnelles, à la construction de modèles analytiques et de KPI robustes, puis à l'analyse des principaux indicateurs pour en tirer des messages utiles à la transaction. Ma pratique de Power BI et d'Excel avancé, mobilisée pour les reportings et les prévisions, me donne une base solide pour ces travaux. Rigoureux et curieux, je souhaite progresser au sein de vos équipes.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "swan-io-payment-operations-analyst-h-f-paris",
+      "intitule": "Payment Operations Analyst",
+      "entreprise": "Swan",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "categorie": "Autres métiers de la finance",
+      "date_publication": "2026-12-02",
+      "date_verifiee": true,
+      "salaire": null,
+      "experience": "Aucune durée exigée ; expérience en paiements ou en banque appréciée (« Preferred experience »)",
+      "missions": "Résolution de bout en bout des incidents sur virements, prélèvements et cartes avec les équipes internes et les partenaires (banques, processeur, Mastercard), litiges et chargebacks, contrôles de niveau 1 sur les flux et le cantonnement, rapprochements compensation / règlement, usage quotidien d'agents IA et remontée des besoins d'automatisation.",
+      "pertinence": "Expérience des flux bancaires, virements et prélèvements en trésorerie chez Bouygues, protocoles SWIFT et EBICS, traitement des rejets bancaires ; Excel avancé et Power BI pour l'analyse des flux.",
+      "lien": "https://www.welcometothejungle.com/fr/companies/swan/jobs/payment-operations-analyst_paris_SWAN_DPzx2W8",
+      "source": "Welcome to the Jungle (page d'origine, publiée il y a environ un mois) et Hellowork (date du 02/12/2026 relevée par le robot)",
+      "premiere_detection": "2026-12-17",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Payment Operations Analyst (CDI) – Paris\n\nMadame, Monsieur,\n\nTraiter les incidents de paiement que les règles automatiques ne savent pas trancher, en lien avec les banques partenaires et en s'appuyant sur des agents IA : le poste de Payment Operations Analyst chez Swan rejoint directement ce que j'ai pratiqué en trésorerie, du côté des entreprises clientes des banques.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai effectué un an d'alternance en trésorerie front office chez Bouygues Construction, puis six mois en trésorerie et financements (cash management) et six mois en contrôle de gestion chez Bouygues Immobilier. J'y ai suivi au quotidien les flux bancaires, les virements et les prélèvements, avec les protocoles SWIFT et EBICS, et j'ai traité les rejets et anomalies remontés par les banques.\n\nJe souhaite prendre en charge les incidents de virements, prélèvements et cartes jusqu'à leur cause racine, réaliser les contrôles de niveau 1 et les rapprochements entre compensation et règlement, et être le référent paiement des équipes support et produit. Ma pratique d'Excel avancé et de Power BI m'aide à analyser les données de flux et à repérer les tâches répétitives à automatiser, ce qui correspond à votre façon de travailler.\n\nRigoureux et curieux, je serais heureux de mettre cette expérience des moyens de paiement au service d'une fintech en forte croissance.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
+    },
+    {
+      "id": "michael-page-gestionnaire-financements-tresorerie-et-administration-h-f-puteaux",
+      "intitule": "Gestionnaire Financements, Trésorerie et Administration H/F",
+      "entreprise": "Michael Page (pour un client)",
+      "ville": "Puteaux",
+      "region": "Île-de-France",
+      "categorie": "Trésorerie / Cash management",
+      "date_publication": "2026-11-30",
+      "date_verifiee": true,
+      "salaire": "40 000 € à 45 000 € par an",
+      "experience": "Expérience en gestion financière, trésorerie ou gestion de contrats, sans durée précisée",
+      "missions": "Constitution, mise à jour et archivage des dossiers de financement, préparation des tirages et suivi des échéances ; gestion des flux bancaires, virements et rejets ; ouverture et fermeture de comptes, KYC, pouvoirs et habilitations ; organisation de la signature des contrats et avenants avec les équipes juridiques.",
+      "pertinence": "Expérience en trésorerie et financements chez Bouygues Immobilier et en trésorerie front office chez Bouygues Construction (flux bancaires, KTP, SAP trésorerie, SWIFT, EBICS). Point à confirmer avec le cabinet : le niveau d'expérience attendu n'est pas chiffré.",
+      "lien": "https://www.michaelpage.fr/job-detail/gestionnaire-financements-tresorerie-et-administration-hf/ref/jn-112026-7154379",
+      "source": "Michael Page (page d'origine, ajoutée le 30/11/2026)",
+      "premiere_detection": "2026-12-17",
+      "lettre": "[Prénom Nom]\n[Téléphone] · [E-mail] · [Ville]\n\nObjet : Candidature au poste de Gestionnaire Financements, Trésorerie et Administration (CDI) – Puteaux\n\nMadame, Monsieur,\n\nLe poste de Gestionnaire Financements, Trésorerie et Administration que vous proposez à Puteaux réunit le suivi des dossiers de financement et la gestion des opérations bancaires, deux sujets que j'ai pratiqués au cours de mon parcours.\n\nDiplômé du PGE de Grenoble École de Management (Finance d'entreprise), j'ai effectué un an d'alternance en trésorerie front office chez Bouygues Construction, puis six mois en trésorerie et financements (cash management) chez Bouygues Immobilier, suivis de six mois en contrôle de gestion dans la même entreprise. J'y ai suivi les flux bancaires et les virements, les prévisions de trésorerie et les financements, sur KTP et SAP trésorerie, avec les échanges SWIFT et EBICS.\n\nJe souhaite contribuer à la constitution, à la mise à jour et à l'archivage des dossiers de financement, à la préparation des tirages et au suivi des échéances, ainsi qu'au traitement des anomalies et rejets bancaires. Les ouvertures et fermetures de comptes, les démarches KYC, les pouvoirs et habilitations ainsi que l'organisation des signatures de contrats correspondent à des tâches que je souhaite approfondir avec rigueur et discrétion.\n\nOrganisé et à l'aise avec Excel avancé, je saurai gérer plusieurs dossiers en parallèle et coordonner les échanges avec les équipes juridiques et les conseils.\n\nJe serais ravi d'en échanger avec vous lors d'un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]"
     }
   ]
 }
