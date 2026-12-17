@@ -1,23 +1,36 @@
 {
-  "derniere_mise_a_jour": "2026-12-16",
+  "derniere_mise_a_jour": "2026-12-17",
   "dernier_passage": {
-    "date": "2026-12-16",
-    "nouvelles_offres": [
-      "lynx-rh-controleur-de-gestion-h-f-provins",
-      "le-mercato-de-l-emploi-controleur-de-gestion-marketing-h-f-corbeil-essonnes",
-      "ionis-education-group-controleur-de-gestion-junior-h-f-paris",
-      "quanteam-consultant-back-office-change-et-tresorerie-h-f-paris",
-      "kpmg-france-consultant-junior-transaction-services-modeling-courbevoie-ile-de-france",
-      "kpmg-france-consultant-junior-transaction-services-deal-analytics-courbevoie-ile-de-france"
-    ],
-    "resume": "Pistes du robot relues (223) à partir des extraits, les pages d'origine n'étant pas joignables lors de ce passage : 6 offres conformes ajoutées en Île-de-France (Finance d'entreprise 3, Autres métiers de la finance 3), 27 pistes écartées. Les pistes France Travail restent à vérifier (extraits ne correspondant pas aux intitulés). Côte d'Azur : rien de nouveau vérifié.",
+    "date": "2026-12-17",
+    "nouvelles_offres": [],
+    "resume": "Aucune nouvelle offre vérifiée. 9 pistes du robot écartées (expérience similaire exigée, CDD, poste confirmé, hors cible) ; les autres pistes restent à vérifier, leurs extraits ne précisant pas l'expérience et les pages d'origine n'étant pas joignables. Recherche complémentaire sur 26 sources : annonces closes, anciennes (> 30 jours) ou exigeant 2 ans sans alternance ou plus.",
     "sources": [
-      "Meteojob",
-      "Hellowork",
-      "Welcome to the Jungle",
-      "Jobijoba",
+      "Pistes du robot (extraits)",
+      "Apec",
       "France Travail",
-      "LinkedIn (pistes du robot)"
+      "Welcome to the Jungle",
+      "JobTeaser",
+      "LinkedIn",
+      "Indeed",
+      "eFinancialCareers",
+      "AFTE",
+      "Michael Page",
+      "Page Personnel",
+      "Robert Walters",
+      "Hays",
+      "Robert Half",
+      "Hellowork",
+      "Meteojob",
+      "Jobijoba",
+      "BNP Paribas (site carrières)",
+      "EDF (site carrières)",
+      "Kyriba",
+      "EY",
+      "KPMG",
+      "Wavestone",
+      "KPMG Monaco",
+      "Amadeus",
+      "Greenhouse (iBanFirst)"
     ]
   },
   "historique": [
@@ -85,6 +98,11 @@
       "date": "2026-12-16",
       "nouvelles": 6,
       "note": "Second passage : 6 pistes du robot retenues (Lynx RH Provins, Le Mercato de l'Emploi Corbeil, IONIS, Quanteam, KPMG TS Modeling, KPMG TS Deal Analytics) ; 27 écartées."
+    },
+    {
+      "date": "2026-12-17",
+      "nouvelles": 0,
+      "note": "Aucune nouvelle offre vérifiée ; 9 pistes du robot écartées ; 26 sources consultées."
     }
   ],
   "offres": [
