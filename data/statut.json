@@ -1,40 +1,12 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-17T06:48:27+01:00",
-  "maj": "2026-12-17T06:55:57+01:00",
+  "en_cours": true,
+  "debut": "2026-12-17T11:08:07+01:00",
+  "maj": "2026-12-17T11:08:07+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé : aucune nouvelle offre vérifiée ; 9 pistes du robot écartées ; 26 sources consultées (Île-de-France et Côte d'Azur).",
-  "etapes_faites": 8,
+  "etape": "Second passage lancé : vérification des pistes du robot via leurs pages d'origine (fin avant 11h40)",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Pistes du robot",
-    "Apec",
-    "France Travail",
-    "Welcome to the Jungle",
-    "JobTeaser",
-    "LinkedIn",
-    "Indeed",
-    "eFinancialCareers",
-    "AFTE",
-    "Michael Page",
-    "Page Personnel",
-    "Robert Walters",
-    "Hays",
-    "Robert Half",
-    "BNP Paribas",
-    "EDF",
-    "Kyriba",
-    "EY",
-    "KPMG",
-    "Wavestone",
-    "Michael Page Nice",
-    "KPMG Monaco",
-    "Amadeus",
-    "Jobijoba",
-    "Hellowork",
-    "Meteojob",
-    "Greenhouse (iBanFirst)"
-  ],
+  "sources_faites": [],
   "offres_trouvees": 0,
   "journal": [
     {
@@ -172,6 +144,10 @@
     {
       "heure": "06:55",
       "texte": "Vérification terminée : aucune nouvelle offre vérifiée, 9 pistes écartées, 26 sources"
+    },
+    {
+      "heure": "11:08",
+      "texte": "Second passage lancé : vérification des pistes du robot via leurs pages d'origine (fin avant 11h40)"
     }
   ]
 }
