@@ -1,12 +1,15 @@
 {
   "en_cours": true,
   "debut": "2026-12-18T06:48:35+01:00",
-  "maj": "2026-12-18T06:48:35+01:00",
+  "maj": "2026-12-18T06:54:39+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : vérification des pistes du robot",
-  "etapes_faites": 0,
+  "etape": "Pistes du robot : 18 écartées, vérification en cours",
+  "etapes_faites": 1,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Pistes du robot (extraits)",
+    "France Travail"
+  ],
   "offres_trouvees": 0,
   "journal": [
     {
@@ -156,6 +159,10 @@
     {
       "heure": "06:48",
       "texte": "Passage quotidien lancé : pistes du robot puis recherche IDF et Côte d'Azur, 30 jours, 4 familles"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Pistes du robot : 18 écartées (doublons, hors cible, comptable, hors fenêtre) ; extraits France Travail du robot incohérents avec les intitulés"
     }
   ]
 }
