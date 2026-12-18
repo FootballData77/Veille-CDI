@@ -1,25 +1,12 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-18T06:48:35+01:00",
-  "maj": "2026-12-18T06:54:50+01:00",
+  "en_cours": true,
+  "debut": "2026-12-18T08:35:39+01:00",
+  "maj": "2026-12-18T08:35:39+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Passage terminé : aucune nouvelle offre vérifiée. 18 pistes du robot écartées ; les autres restent à vérifier (pages d'origine inaccessibles depuis ce passage).",
-  "etapes_faites": 8,
+  "etape": "Second passage approfondi : LinkedIn et JobTeaser en priorité",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Pistes du robot (extraits)",
-    "France Travail",
-    "Welcome to the Jungle",
-    "JobTeaser",
-    "Michael Page",
-    "Hellowork",
-    "Meteojob",
-    "Wizbii",
-    "VINCI (site carrières)",
-    "Club Med (site carrières)",
-    "Talent.com",
-    "Jobijoba"
-  ],
+  "sources_faites": [],
   "offres_trouvees": 0,
   "journal": [
     {
@@ -177,6 +164,10 @@
     {
       "heure": "06:54",
       "texte": "Terminé : aucune nouvelle offre vérifiée ; 18 pistes écartées ; 12 sources consultées"
+    },
+    {
+      "heure": "08:35",
+      "texte": "Second passage lancé à la demande du candidat : recherche approfondie jusqu'à 9h30 (LinkedIn, JobTeaser, plus de sources)"
     }
   ]
 }
