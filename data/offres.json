@@ -1,44 +1,22 @@
 {
-  "derniere_mise_a_jour": "2026-12-17",
+  "derniere_mise_a_jour": "2026-12-18",
   "dernier_passage": {
-    "date": "2026-12-17",
-    "nouvelles_offres": [
-      "swan-io-payment-operations-analyst-h-f-paris",
-      "michael-page-gestionnaire-financements-tresorerie-et-administration-h-f-puteaux"
-    ],
-    "resume": "Second passage (pistes du robot vérifiées sur leurs pages d'origine) : 2 nouvelles offres en Île-de-France (Swan Payment Operations Analyst ; Michael Page Gestionnaire Financements, Trésorerie et Administration à Puteaux). 16 pistes écartées au total aujourd'hui (3 à 10 ans exigés, CDD, hors cible).",
+    "date": "2026-12-18",
+    "nouvelles_offres": [],
+    "resume": "Aucune nouvelle offre vérifiée. 18 pistes du robot écartées (doublons, postes informatiques ou juridiques, audit légal, facturation, annonce hors fenêtre) ; les extraits France Travail du robot ne correspondent pas aux intitulés et les pages d'origine n'ont pas pu être ouvertes, d'où une vérification partielle.",
     "sources": [
       "Pistes du robot (extraits)",
-      "Apec",
       "France Travail",
       "Welcome to the Jungle",
       "JobTeaser",
-      "LinkedIn",
-      "Indeed",
-      "eFinancialCareers",
-      "AFTE",
       "Michael Page",
-      "Page Personnel",
-      "Robert Walters",
-      "Hays",
-      "Robert Half",
       "Hellowork",
       "Meteojob",
-      "Jobijoba",
-      "BNP Paribas (site carrières)",
-      "EDF (site carrières)",
-      "Kyriba",
-      "EY",
-      "KPMG",
-      "Wavestone",
-      "KPMG Monaco",
-      "Amadeus",
-      "Greenhouse (iBanFirst)",
-      "Teamtailor (Swan)",
-      "Lever (Malt)",
       "Wizbii",
       "VINCI (site carrières)",
-      "SCOR / eFinancialCareers"
+      "Club Med (site carrières)",
+      "Talent.com",
+      "Jobijoba"
     ]
   },
   "historique": [
@@ -116,6 +94,11 @@
       "date": "2026-12-17",
       "nouvelles": 2,
       "note": "Second passage : Swan Payment Operations Analyst et Michael Page Gestionnaire Financements Puteaux ajoutés ; 7 pistes de plus écartées."
+    },
+    {
+      "date": "2026-12-18",
+      "nouvelles": 0,
+      "note": "Aucune nouvelle offre vérifiée ; 18 pistes du robot écartées, vérification limitée (pages d'origine inaccessibles, extraits France Travail incohérents)."
     }
   ],
   "offres": [
