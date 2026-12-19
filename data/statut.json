@@ -1,18 +1,25 @@
 {
   "en_cours": true,
   "debut": "2026-12-19T06:48:20+01:00",
-  "maj": "2026-12-19T06:48:20+01:00",
+  "maj": "2026-12-19T06:54:28+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : vérification des pistes du robot",
-  "etapes_faites": 0,
+  "etape": "Pistes du robot et plateformes : vérification en cours (pages France Travail/WTTJ en partie inaccessibles)",
+  "etapes_faites": 4,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Pistes du robot",
+    "Welcome to the Jungle",
+    "Hellowork",
+    "Lever (Malt)",
+    "France Travail (bloqué)",
+    "Talent.com",
+    "Wizbii",
+    "Michael Page",
+    "eFinancialCareers (bloqué)",
+    "Free-work"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "14:27",
-      "texte": "Terminé : 5 nouvelles offres (AP-HP DRCI, NW, Michael Page moyens de paiement, VINCI Construction, L'Oréal Caudry) ; Côte d'Azur : rien de nouveau"
-    },
     {
       "heure": "14:35",
       "texte": "Pistes IDF nommées vérifiées en partie (Kyriba : offre close ; Reply : Bruxelles ; Pluxee, ArcelorMittal : rien de récent) ; passage interrompu par la limite d'usage, à relancer après 15h30"
@@ -168,6 +175,10 @@
     {
       "heure": "06:48",
       "texte": "Veille du 19/12 lancée : pistes du robot puis recherche complémentaire"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Étapes 1-4 : pistes Malt (hors fenêtre) et Sopra Steria BA cash management (7-12 ans) écartées ; pages France Travail inaccessibles"
     }
   ]
 }
