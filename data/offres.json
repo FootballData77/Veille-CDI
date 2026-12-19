@@ -1,42 +1,28 @@
 {
-  "derniere_mise_a_jour": "2026-12-18",
+  "derniere_mise_a_jour": "2026-12-19",
   "dernier_passage": {
-    "date": "2026-12-18",
-    "nouvelles_offres": [
-      "52-entertainment-analyste-fp-a-junior-boulogne-billancourt",
-      "ray-studios-analyste-financier-automatisation-paris",
-      "robert-walters-tresorier-paris",
-      "bred-charge-financements-acquisition-paris",
-      "banque-populaire-rives-de-paris-analyste-credits-entreprises-h-f-paris",
-      "robert-walters-paris-contract-auditeur-interne-levallois-perret"
-    ],
-    "resume": "Second passage approfondi : 6 nouvelles offres en Île-de-France (52 Entertainment, Ray studios, Robert Walters Trésorier, BRED, Banque Populaire Rives de Paris, Robert Walters Auditeur interne), dont 2 pistes du robot. LinkedIn et JobTeaser n'ont pu être lus (sites bloqués pour la lecture automatique). Rien de nouveau sur la Côte d'Azur.",
+    "date": "2026-12-19",
+    "nouvelles_offres": [],
+    "resume": "Aucune nouvelle offre vérifiée. Passage court : 3 pistes du robot écartées (Malt hors fenêtre, Sopra Steria 7-12 ans) ; la plupart des pages d'origine (France Travail, JobTeaser, eFinancialCareers, Welcome to the Jungle hors recherche) étaient inaccessibles à la lecture automatique, et les extraits France Travail du robot ne correspondent pas aux intitulés ; 135 pistes restent à vérifier.",
     "sources": [
       "Pistes du robot",
       "Welcome to the Jungle",
-      "Indeed",
-      "Glassdoor",
-      "Meteojob",
-      "Apec (connexion requise)",
-      "LinkedIn (bloqué)",
-      "JobTeaser (bloqué)",
-      "Michael Page",
-      "Robert Walters",
-      "Fed Finance",
-      "Robert Half",
-      "Hays",
-      "Morgan Philips",
-      "AFTE",
-      "eFinancialCareers",
-      "France Travail",
       "Hellowork",
-      "Crédit Mutuel Arkéa (site carrières)",
-      "BNP Paribas (site carrières)",
-      "TotalEnergies (site carrières)",
-      "SAP (site carrières)",
-      "Sia Partners",
-      "KPMG Monaco",
-      "Wizbii"
+      "Lever (Malt)",
+      "France Travail (pages bloquées)",
+      "Talent.com",
+      "Wizbii",
+      "Michael Page",
+      "eFinancialCareers (page bloquée)",
+      "Free-work",
+      "JobTeaser (page bloquée)",
+      "Greenhouse (iBanFirst, page bloquée)",
+      "Jobijoba",
+      "Meteojob",
+      "ZipRecruiter",
+      "Sites carrières VINCI",
+      "EDF Recrute",
+      "KPMG Monaco"
     ]
   },
   "historique": [
@@ -124,6 +110,11 @@
       "date": "2026-12-18",
       "nouvelles": 6,
       "note": "Second passage approfondi : 52-entertainment-analyste-fp-a-junior-boulogne-billancourt, ray-studios-analyste-financier-automatisation-paris, robert-walters-tresorier-paris, bred-charge-financements-acquisition-paris, banque-populaire-rives-de-paris-analyste-credits-entreprises-h-f-paris, robert-walters-paris-contract-auditeur-interne-levallois-perret"
+    },
+    {
+      "date": "2026-12-19",
+      "nouvelles": 0,
+      "note": "Aucune nouvelle offre vérifiée ; 3 pistes écartées, pages d'origine majoritairement inaccessibles."
     }
   ],
   "offres": [

@@ -1,29 +1,33 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-19T06:48:20+01:00",
-  "maj": "2026-12-19T06:54:28+01:00",
+  "maj": "2026-12-19T06:54:51+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Pistes du robot et plateformes : vérification en cours (pages France Travail/WTTJ en partie inaccessibles)",
-  "etapes_faites": 4,
+  "etape": "Terminé : aucune nouvelle offre vérifiée ; 3 pistes écartées ; pages d'origine en grande partie inaccessibles",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot",
     "Welcome to the Jungle",
     "Hellowork",
     "Lever (Malt)",
-    "France Travail (bloqué)",
+    "France Travail (pages bloquées)",
     "Talent.com",
     "Wizbii",
     "Michael Page",
-    "eFinancialCareers (bloqué)",
-    "Free-work"
+    "eFinancialCareers (page bloquée)",
+    "Free-work",
+    "JobTeaser (page bloquée)",
+    "Greenhouse (iBanFirst, page bloquée)",
+    "Jobijoba",
+    "Meteojob",
+    "ZipRecruiter",
+    "Sites carrières VINCI",
+    "EDF Recrute",
+    "KPMG Monaco"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "14:35",
-      "texte": "Pistes IDF nommées vérifiées en partie (Kyriba : offre close ; Reply : Bruxelles ; Pluxee, ArcelorMittal : rien de récent) ; passage interrompu par la limite d'usage, à relancer après 15h30"
-    },
     {
       "heure": "15:58",
       "texte": "Passage quotidien lancé : IDF et Côte d'Azur, 30 jours, 4 familles"
@@ -179,6 +183,10 @@
     {
       "heure": "06:54",
       "texte": "Étapes 1-4 : pistes Malt (hors fenêtre) et Sopra Steria BA cash management (7-12 ans) écartées ; pages France Travail inaccessibles"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Terminé : aucune nouvelle offre vérifiée (3 pistes écartées, 18 sources consultées)"
     }
   ]
 }
