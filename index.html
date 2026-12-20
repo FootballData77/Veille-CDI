@@ -271,12 +271,14 @@
 
 <script>
 const RAW = "https://raw.githubusercontent.com/FootballData77/Veille-CDI/main/data/";
-const APP_VERSION = "2026-12-20-1";
+const APP_VERSION = "2026-12-20-2";
 function checkVersion(){
   fetch(RAW + "version.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(v => {
     if(v.version && v.version !== APP_VERSION){
-      const k = "reloadedFor"; let done = null; try{ done = sessionStorage.getItem(k); }catch(e){}
-      if(done !== v.version){ try{ sessionStorage.setItem(k, v.version); }catch(e){} location.replace(location.pathname + "?v=" + encodeURIComponent(v.version)); }
+      // Recharge vers la nouvelle version ; si GitHub Pages sert encore l'ancienne (déploiement en cours), réessaie toutes les 90 s (5 fois max)
+      const k = "reloadTry"; let d = null; try{ d = JSON.parse(sessionStorage.getItem(k)); }catch(e){}
+      if(!d || d.v !== v.version) d = {v:v.version, n:0, t:0};
+      if(d.n < 5 && Date.now() - d.t > 90000){ d.n++; d.t = Date.now(); try{ sessionStorage.setItem(k, JSON.stringify(d)); }catch(e){} location.replace(location.pathname + "?v=" + encodeURIComponent(v.version) + "-" + d.n); }
     }
   }).catch(() => {});
 }
