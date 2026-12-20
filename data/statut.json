@@ -1,18 +1,23 @@
 {
   "en_cours": true,
   "debut": "2026-12-20T06:48:20+01:00",
-  "maj": "2026-12-20T06:48:20+01:00",
+  "maj": "2026-12-20T06:54:13+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Vérification des pistes du robot",
-  "etapes_faites": 0,
+  "etape": "Sites finance, cabinets et grands groupes",
+  "etapes_faites": 2,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Pistes du robot",
+    "Welcome to the Jungle",
+    "France Travail (pages en partie bloquées)",
+    "JobTeaser (page bloquée)",
+    "Wizbii (page bloquée)",
+    "Michael Page (page bloquée)",
+    "Jobijoba",
+    "Talent.com"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "16:04",
-      "texte": "Apec / France Travail / Hellowork : 8 pistes trésorerie IDF ouvertes (Klepierre, Sinclair, DIOT-SIACI, Hays, Parts Holding, InVivo…), 0 retenue (3 à 10 ans exigés)"
-    },
     {
       "heure": "16:11",
       "texte": "Indeed / Glassdoor / Welcome to the Jungle / LinkedIn (bloqué) : 12 pistes ouvertes (Michael Page Cagnes et Biot, Fed Finance Mougins, Eau d'Azur, Actual Vélizy…), 0 retenue (5 ans ou 3 ans exigés dans le texte)"
@@ -168,6 +173,10 @@
     {
       "heure": "06:48",
       "texte": "Passage quotidien du 20/12 lancé : pistes du robot puis recherche IDF et Côte d'Azur (30 jours, 4 familles)"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Pistes du robot et plateformes (France Travail, WTTJ, JobTeaser, Jobijoba) : 20 pistes à extrait complet examinées, expérience absente des extraits ; Dassault Systèmes Cashflow Forecasting écarté (3 ans, annonce de 2025)"
     }
   ]
 }
