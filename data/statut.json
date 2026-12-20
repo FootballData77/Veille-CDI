@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-20T06:48:20+01:00",
-  "maj": "2026-12-20T06:54:13+01:00",
+  "maj": "2026-12-20T06:54:56+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Sites finance, cabinets et grands groupes",
-  "etapes_faites": 2,
+  "etape": "Terminé : aucune nouvelle offre vérifiée ; 2 pistes du robot écartées ; 134 pistes restent à vérifier (pages d'origine inaccessibles)",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot",
@@ -14,14 +14,17 @@
     "Wizbii (page bloquée)",
     "Michael Page (page bloquée)",
     "Jobijoba",
-    "Talent.com"
+    "Talent.com",
+    "Hellowork (extrait du robot)",
+    "LinkedIn (extrait du robot)",
+    "Station F Jobs",
+    "Robert Half",
+    "Meteojob",
+    "Sites carrières VINCI",
+    "Michael Page"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "16:11",
-      "texte": "Indeed / Glassdoor / Welcome to the Jungle / LinkedIn (bloqué) : 12 pistes ouvertes (Michael Page Cagnes et Biot, Fed Finance Mougins, Eau d'Azur, Actual Vélizy…), 0 retenue (5 ans ou 3 ans exigés dans le texte)"
-    },
     {
       "heure": "16:12",
       "texte": "AFTE / eFinancialCareers / Jooble / Freehire : 14 pistes (Exail gestionnaire trésorerie, Vinci Energies, Pennylane, BPRP, Caisse d'Epargne, CASDEN, Swan…), 0 retenue (expérience confirmée, intérim ou publication > 30 j)"
@@ -177,6 +180,10 @@
     {
       "heure": "06:54",
       "texte": "Pistes du robot et plateformes (France Travail, WTTJ, JobTeaser, Jobijoba) : 20 pistes à extrait complet examinées, expérience absente des extraits ; Dassault Systèmes Cashflow Forecasting écarté (3 ans, annonce de 2025)"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Fin du passage : cabinets (Michael Page : Cash Manager freelance, Contrôleur de gestion Nice déjà publié), WTTJ (RSM, Alma, Spendesk, CybelAngel retirées ou 2-4 ans), Côte d'Azur (Département 06 hors fenêtre) : aucune nouvelle offre vérifiée"
     }
   ]
 }

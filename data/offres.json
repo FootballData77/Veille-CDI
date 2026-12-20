@@ -1,28 +1,24 @@
 {
-  "derniere_mise_a_jour": "2026-12-19",
+  "derniere_mise_a_jour": "2026-12-20",
   "dernier_passage": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "nouvelles_offres": [],
-    "resume": "Aucune nouvelle offre vérifiée. Passage court : 3 pistes du robot écartées (Malt hors fenêtre, Sopra Steria 7-12 ans) ; la plupart des pages d'origine (France Travail, JobTeaser, eFinancialCareers, Welcome to the Jungle hors recherche) étaient inaccessibles à la lecture automatique, et les extraits France Travail du robot ne correspondent pas aux intitulés ; 135 pistes restent à vérifier.",
+    "resume": "Aucune nouvelle offre vérifiée. Passage court : 2 pistes du robot écartées (Département des Alpes-Maritimes, poste territorial publié il y a plus de 30 jours) ; les autres pistes n'ont pas pu être vérifiées (expérience absente des extraits, pages d'origine France Travail, JobTeaser et Wizbii inaccessibles). Offres hors critères écartées : Dassault Systèmes Cashflow Forecasting (3 ans), Michael Page Cash Manager International (freelance), RSM, Alma, Spendesk et CybelAngel (2 ans ou plus, offres retirées) ; Michael Page Contrôleur de gestion Nice (alternance comprise) déjà publié.",
     "sources": [
       "Pistes du robot",
       "Welcome to the Jungle",
-      "Hellowork",
-      "Lever (Malt)",
-      "France Travail (pages bloquées)",
-      "Talent.com",
-      "Wizbii",
-      "Michael Page",
-      "eFinancialCareers (page bloquée)",
-      "Free-work",
+      "France Travail (pages en partie bloquées)",
       "JobTeaser (page bloquée)",
-      "Greenhouse (iBanFirst, page bloquée)",
+      "Wizbii (page bloquée)",
+      "Michael Page",
       "Jobijoba",
+      "Talent.com",
+      "Hellowork (extrait du robot)",
+      "LinkedIn (extrait du robot)",
+      "Station F Jobs",
+      "Robert Half",
       "Meteojob",
-      "ZipRecruiter",
-      "Sites carrières VINCI",
-      "EDF Recrute",
-      "KPMG Monaco"
+      "Sites carrières VINCI"
     ]
   },
   "historique": [
@@ -115,6 +111,11 @@
       "date": "2026-12-19",
       "nouvelles": 0,
       "note": "Aucune nouvelle offre vérifiée ; 3 pistes écartées, pages d'origine majoritairement inaccessibles."
+    },
+    {
+      "date": "2026-12-20",
+      "nouvelles": 0,
+      "note": "Aucune nouvelle offre vérifiée ; 2 pistes du robot écartées, 134 restent à vérifier."
     }
   ],
   "offres": [
