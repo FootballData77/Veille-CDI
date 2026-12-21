@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-21T06:48:15+01:00",
-  "maj": "2026-12-21T06:51:48+01:00",
+  "maj": "2026-12-21T06:54:23+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 7/8 : Côte d'Azur, Monaco, autres métiers de la finance",
-  "etapes_faites": 7,
+  "etape": "Terminé : 1 nouvelle offre vérifiée en Île-de-France (CIC CIB, Chargé d'affaires structuration corporate junior) ; 95 pistes du robot écartées ; 48 sources",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot",
@@ -42,18 +42,15 @@
     "tsenta.com",
     "Wizbii (bloqué)",
     "iagora",
-    "Engagement Jeunes (bloqué)"
+    "Engagement Jeunes (bloqué)",
+    "Crédit Mutuel Alliance Fédérale / CIC CIB (WTTJ)",
+    "Curium carrières",
+    "Vinci Construction (WTTJ)",
+    "RSM (WTTJ)",
+    "Sifflet (WTTJ)"
   ],
-  "offres_trouvees": 0,
+  "offres_trouvees": 1,
   "journal": [
-    {
-      "heure": "16:25",
-      "texte": "Hellowork contrôle de gestion Paris / Hauts-de-Seine : 14 annonces ouvertes, 2 retenues (Michael Page Puteaux énergie, Michael Page Paris Maintenance & Exploitation) ; écartées : Galeries Lafayette (2-3 ans), Segula, MACSF, Saint-Gobain, Sinclair, SO'Focus, Unis-Cité…"
-    },
-    {
-      "heure": "16:31",
-      "texte": "Côte d'Azur / Monaco (Hellowork Monaco et PACA, Michael Page, Virbac Carros) : 0 retenue (Virbac : 2 ans sans mention de l'alternance ; autres déjà connues ou seniors)"
-    },
     {
       "heure": "16:31",
       "texte": "Rédaction des 4 lettres (Pro Seniors, Fed Finance Real Estate, Michael Page Puteaux, Michael Page Maintenance & Exploitation)"
@@ -205,6 +202,14 @@
     {
       "heure": "06:51",
       "texte": "Côte d'Azur : Julius Baer Monaco (5 ans, août) écarté ; fiches France Travail 06 sans description"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Vérification : CIC CIB structuration corporate junior retenue (lettre rédigée) ; Vinci (Clermont-Ferrand), Curium (pourvu), Bureau des Talents (2-4 ans), RSM (2 ans), Sifflet (>3 ans) écartés"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Fin du passage : 1 offre retenue (CIC CIB), 95 pistes du robot écartées, aucune nouvelle offre sur la Côte d'Azur"
     }
   ]
 }
