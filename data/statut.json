@@ -1,42 +1,51 @@
 {
   "en_cours": true,
   "debut": "2026-12-21T06:48:15+01:00",
-  "maj": "2026-12-21T06:48:15+01:00",
+  "maj": "2026-12-21T06:51:48+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : vérification des pistes du robot (95 en attente), puis recherche élargie",
-  "etapes_faites": 0,
+  "etape": "Étape 7/8 : Côte d'Azur, Monaco, autres métiers de la finance",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Pistes du robot",
+    "France Travail (fiches sans description)",
+    "Apec (via agrégateurs)",
+    "Welcome to the Jungle",
+    "Indeed",
+    "JobTeaser (bloqué)",
+    "Cadremploi (résultats de recherche)",
+    "LinkedIn (via iagora)",
+    "eFinancialCareers (bloqué)",
+    "AFTE (recherche)",
+    "Michael Page",
+    "Robert Half",
+    "Hays (via France Travail)",
+    "Fed Finance (via Meteojob)",
+    "Walters People (recherche)",
+    "Robert Walters (recherche)",
+    "Manpower (via Meteojob)",
+    "AXA (WTTJ)",
+    "BNP Paribas",
+    "La Banque Postale (WTTJ)",
+    "Rothschild & Co carrières",
+    "Kepler Cheuvreux (teamtailor)",
+    "Crédit Mutuel Alliance Fédérale (WTTJ)",
+    "Hellowork",
+    "Talent.com",
+    "Meteojob",
+    "Jobijoba",
+    "Jooble (bloqué)",
+    "Kyriba (WTTJ)",
+    "Keyrus (WTTJ)",
+    "Sia Partners carrières",
+    "Alvarez & Marsal (WTTJ)",
+    "tsenta.com",
+    "Wizbii (bloqué)",
+    "iagora",
+    "Engagement Jeunes (bloqué)"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "16:20",
-      "texte": "Conseil et éditeurs (Deloitte, EY, Forvis Mazars, Sia, Accenture, UTSIT, BDO) : 0 retenue (dates de publication anciennes ou non vérifiables)"
-    },
-    {
-      "heure": "16:20",
-      "texte": "Côte d'Azur / Monaco (France Travail Nice, JobMonaco, Monaco-emplois, Indosuez, Michael Page Monaco) et autres métiers (crédit, asset management, paiements) : 0 retenue"
-    },
-    {
-      "heure": "16:20",
-      "texte": "Terminé : aucune nouvelle offre vérifiée ; ~30 pistes écartées (expérience, contrat ou date)"
-    },
-    {
-      "heure": "16:21",
-      "texte": "Passage manuel lancé : priorité « Autres métiers de la finance », vérification de Transdev, Kering, Saint Laurent, Pluxee"
-    },
-    {
-      "heure": "16:22",
-      "texte": "Pistes du candidat : Kering Treasury & Back-Office (publiée le 15/07, expirée), Pluxee Treasury Analyst (30/07, 2-4 ans), Saint Laurent Junior FC (ancienne annonce supprimée ; la version actuelle EMEA FC du 17/11 exige 5 ans), Transdev Analyste Trésorerie (introuvable hors navigateur) : 0 retenue"
-    },
-    {
-      "heure": "16:23",
-      "texte": "Hellowork contrôle financier / analyste financier IDF : 16 pistes ouvertes, 2 retenues (Pro Seniors Analyste M&A, Fed Finance Analyste Asset Management Real Estate) ; écartées : Bouygues Construction (publiée le 12/11), Saint-Gobain, Vinci Energies, Safran, Synalt, GEODIS, Direct Assurance…"
-    },
-    {
-      "heure": "16:24",
-      "texte": "Welcome to the Jungle / France Travail / Apec : 20 pistes (Team Vitality, Crédit Logement, BRED, Kering Analyste financier, Dassault, Fed Finance Le Cannet, Hays Grasse, Mayer Mougins…), 0 retenue de plus (annonces closes, > 30 j ou fiches sans descriptif vérifiable)"
-    },
     {
       "heure": "16:25",
       "texte": "Hellowork contrôle de gestion Paris / Hauts-de-Seine : 14 annonces ouvertes, 2 retenues (Michael Page Puteaux énergie, Michael Page Paris Maintenance & Exploitation) ; écartées : Galeries Lafayette (2-3 ans), Segula, MACSF, Saint-Gobain, Sinclair, SO'Focus, Unis-Cité…"
@@ -168,6 +177,34 @@
     {
       "heure": "06:48",
       "texte": "Démarrage : vérification des pistes du robot (95 en attente), puis recherche élargie"
+    },
+    {
+      "heure": "06:51",
+      "texte": "Apec/France Travail : fiches France Travail sans description (pistes robot non vérifiables), Apec lu via agrégateurs"
+    },
+    {
+      "heure": "06:51",
+      "texte": "WTTJ : 1 piste CIC CIB structuration junior ; Indeed/JobTeaser/Cadremploi : rien de vérifiable"
+    },
+    {
+      "heure": "06:51",
+      "texte": "eFinancialCareers bloqué (ALM, analyste crédit) ; SCOR SAP TRM 3-7 ans écarté"
+    },
+    {
+      "heure": "06:51",
+      "texte": "Michael Page, Robert Half, Hays, Fed Finance, Walters : postes confirmés, intérim ou déjà connus"
+    },
+    {
+      "heure": "06:51",
+      "texte": "AXA, BNP Paribas, LCL, La Banque Postale, Rothschild, Kepler Cheuvreux, Alan, Pigment : hors fenêtre ou expérience trop élevée"
+    },
+    {
+      "heure": "06:51",
+      "texte": "Kyriba, Keyrus, Sia Partners, Alvarez & Marsal, Forvis Mazars, KPMG : rien de vérifiable dans la fenêtre"
+    },
+    {
+      "heure": "06:51",
+      "texte": "Côte d'Azur : Julius Baer Monaco (5 ans, août) écarté ; fiches France Travail 06 sans description"
     }
   ]
 }
