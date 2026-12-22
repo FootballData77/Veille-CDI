@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-22T06:48:19+01:00",
-  "maj": "2026-12-22T06:57:23+01:00",
+  "maj": "2026-12-22T06:57:46+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 8/8 : vérification des annonces et rédaction des lettres",
-  "etapes_faites": 7,
+  "etape": "Terminé : 1 nouvelle offre vérifiée en Île-de-France (Alstom, Front Officer trésorerie, Saint-Ouen-sur-Seine) ; aucune piste du robot en attente ; 40 sources",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot",
@@ -39,10 +39,6 @@
   ],
   "offres_trouvees": 1,
   "journal": [
-    {
-      "heure": "06:54",
-      "texte": "Sites finance (eFinancialCareers, AFTE) : aucune offre junior récente vérifiable"
-    },
     {
       "heure": "06:54",
       "texte": "Cabinets (Michael Page, Page Personnel, Robert Walters, Hays, Robert Half) : Robert Walters Gestionnaire Trésorerie (7 ans, 2025), FinancePeople Trésorier junior (2 ans exigés, 2025) : 0 retenue"
@@ -198,6 +194,10 @@
     {
       "heure": "06:57",
       "texte": "Côte d'Azur / Monaco : aucune offre junior conforme (Analyste financier Adecco Monaco : 4-5 ans)"
+    },
+    {
+      "heure": "06:57",
+      "texte": "Fin du passage : 1 offre publiée avec sa lettre (Alstom) ; Côte d'Azur : aucune nouvelle offre"
     }
   ]
 }
