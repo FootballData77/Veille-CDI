@@ -1,60 +1,16 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-21T06:48:15+01:00",
-  "maj": "2026-12-21T06:54:23+01:00",
+  "en_cours": true,
+  "debut": "2026-12-22T06:48:19+01:00",
+  "maj": "2026-12-22T06:48:19+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé : 1 nouvelle offre vérifiée en Île-de-France (CIC CIB, Chargé d'affaires structuration corporate junior) ; 95 pistes du robot écartées ; 48 sources",
-  "etapes_faites": 8,
+  "etape": "Démarrage : lecture des pistes du robot et des offres publiées",
+  "etapes_faites": 0,
   "etapes_total": 8,
   "sources_faites": [
-    "Pistes du robot",
-    "France Travail (fiches sans description)",
-    "Apec (via agrégateurs)",
-    "Welcome to the Jungle",
-    "Indeed",
-    "JobTeaser (bloqué)",
-    "Cadremploi (résultats de recherche)",
-    "LinkedIn (via iagora)",
-    "eFinancialCareers (bloqué)",
-    "AFTE (recherche)",
-    "Michael Page",
-    "Robert Half",
-    "Hays (via France Travail)",
-    "Fed Finance (via Meteojob)",
-    "Walters People (recherche)",
-    "Robert Walters (recherche)",
-    "Manpower (via Meteojob)",
-    "AXA (WTTJ)",
-    "BNP Paribas",
-    "La Banque Postale (WTTJ)",
-    "Rothschild & Co carrières",
-    "Kepler Cheuvreux (teamtailor)",
-    "Crédit Mutuel Alliance Fédérale (WTTJ)",
-    "Hellowork",
-    "Talent.com",
-    "Meteojob",
-    "Jobijoba",
-    "Jooble (bloqué)",
-    "Kyriba (WTTJ)",
-    "Keyrus (WTTJ)",
-    "Sia Partners carrières",
-    "Alvarez & Marsal (WTTJ)",
-    "tsenta.com",
-    "Wizbii (bloqué)",
-    "iagora",
-    "Engagement Jeunes (bloqué)",
-    "Crédit Mutuel Alliance Fédérale / CIC CIB (WTTJ)",
-    "Curium carrières",
-    "Vinci Construction (WTTJ)",
-    "RSM (WTTJ)",
-    "Sifflet (WTTJ)"
+    "Pistes du robot"
   ],
-  "offres_trouvees": 1,
+  "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "16:31",
-      "texte": "Rédaction des 4 lettres (Pro Seniors, Fed Finance Real Estate, Michael Page Puteaux, Michael Page Maintenance & Exploitation)"
-    },
     {
       "heure": "16:32",
       "texte": "Terminé : 4 nouvelles offres (Pro Seniors, Fed Finance Real Estate, Michael Page Puteaux, Michael Page Maintenance & Exploitation) ; Kering, Pluxee, Saint Laurent écartées, Transdev introuvable"
@@ -210,6 +166,10 @@
     {
       "heure": "06:54",
       "texte": "Fin du passage : 1 offre retenue (CIC CIB), 95 pistes du robot écartées, aucune nouvelle offre sur la Côte d'Azur"
+    },
+    {
+      "heure": "06:48",
+      "texte": "Démarrage de la veille du 22/12/2026 ; aucune piste du robot en attente de vérification"
     }
   ]
 }
