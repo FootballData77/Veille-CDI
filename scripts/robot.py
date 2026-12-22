@@ -275,7 +275,7 @@ def exp_ok(m, alt):
     if m is None or m <= 1:
         return True
     if m == 2:
-        return alt
+        return True  # règle élargie le 22/12/2026 : 2 ans acceptés même sans mention de l'alternance
     return False
 
 
