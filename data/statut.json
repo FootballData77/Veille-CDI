@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-23T06:48:33+01:00",
-  "maj": "2026-12-23T06:56:48+01:00",
+  "maj": "2026-12-23T06:57:32+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 6 : éditeurs et cabinets de conseil",
-  "etapes_faites": 5,
+  "etape": "Étape 7 : Côte d’Azur / Monaco et autres métiers de la finance",
+  "etapes_faites": 6,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot (aucune en attente)",
@@ -33,14 +33,17 @@
     "Dogfinance",
     "TotalEnergies carrières",
     "Bouygues (Talent-soft, Wizbii)",
-    "Wizbii (bloqué)"
+    "Wizbii (bloqué)",
+    "Deloitte (WTTJ)",
+    "Forvis Mazars (Hellowork)",
+    "KPMG / EY (recherche)",
+    "Kyriba / Agicap carrières",
+    "Banque Palatine (WTTJ)",
+    "Fed Finance (via Meteojob)",
+    "Job Banque"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "11:09",
-      "texte": "Second passage terminé : 2 nouvelles offres vérifiées en Île-de-France (Swan Payment Operations Analyst, Michael Page Gestionnaire Financements Puteaux), lettres incluses ; 7 pistes de plus écartées."
-    },
     {
       "heure": "06:48",
       "texte": "Passage quotidien lancé : pistes du robot puis recherche IDF et Côte d'Azur, 30 jours, 4 familles"
@@ -196,6 +199,10 @@
     {
       "heure": "06:56",
       "texte": "Grands groupes et banques : BNP Analystes reporting financier (pourvus, 3-4 ans), TotalEnergies Contrôleur financier débutant (contrat pro), Bouygues trésorier junior (date non vérifiable, 2025) : 0 retenue"
+    },
+    {
+      "heure": "06:57",
+      "texte": "Éditeurs et conseil : Deloitte Treasury Advisory (5 ans+), Forvis Mazars Special Situations (3 ans), Agicap Treasury Expert (expert), Fed Finance back office trésorerie (septembre, hors fenêtre) : 0 retenue"
     }
   ]
 }
