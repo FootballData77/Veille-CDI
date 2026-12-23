@@ -1,67 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-23T06:48:33+01:00",
-  "maj": "2026-12-23T07:00:58+01:00",
+  "en_cours": true,
+  "debut": "2026-12-23T15:58:14+01:00",
+  "maj": "2026-12-23T15:58:14+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé : 3 nouvelles offres vérifiées en Île-de-France (Monnoyeur Trésorier(e) Junior, Saint-Denis ; Atlas Responsible Investors Analyste financier, Paris ; Recommerce Group Contrôleur de gestion, Gentilly) ; aucune piste du robot en attente ; Côte d’Azur : aucune ; 42 sources",
-  "etapes_faites": 8,
+  "etape": "Passage approfondi demandé par le candidat : recherche en parallèle sur toutes les sources",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Pistes du robot (aucune en attente)",
-    "France Travail (fiches sans description)",
-    "Apec (via agrégateurs)",
-    "Junior Job Finance (lecture refusée)",
-    "Meteojob",
-    "Welcome to the Jungle",
-    "Indeed (résultats)",
-    "LinkedIn (via recherche)",
-    "Cadremploi (via recherche)",
-    "JobTeaser (bloqué)",
-    "Jobijoba",
-    "Jooble",
-    "eFinancialCareers (bloqué)",
-    "AFTE (recherche)",
-    "Talent.com (recherche)",
-    "Hellowork",
-    "Michael Page",
-    "Fed Finance (bloqué)",
-    "Robert Walters (via France Travail)",
-    "Hays / Page Personnel / Walters People (recherche)",
-    "M.I. Monaco (JobMonaco)",
-    "BNP Paribas carrières",
-    "BPCE (via Wizbii, bloqué)",
-    "Dogfinance",
-    "TotalEnergies carrières",
-    "Bouygues (Talent-soft, Wizbii)",
-    "Wizbii (bloqué)",
-    "Deloitte (WTTJ)",
-    "Forvis Mazars (Hellowork)",
-    "KPMG / EY (recherche)",
-    "Kyriba / Agicap carrières",
-    "Banque Palatine (WTTJ)",
-    "Fed Finance (via Meteojob)",
-    "Job Banque",
-    "Talent.com (Antibes)",
-    "Actual group / Manpower (Hellowork)",
-    "Meteojob (analyste financier Paris)",
-    "Talent.com (analyste financier Paris)",
-    "Welcome to the Jungle (contrôle de gestion IDF)",
-    "Michael Page (contrôle de gestion IDF)",
-    "Atlas Responsible Investors (via Meteojob)",
-    "Recommerce Group (WTTJ)",
-    "Monnoyeur (Hellowork)",
-    "Kering (via Meteojob)",
-    "Hermès / NXO / Batibig / Raja / inherent Business (WTTJ)",
-    "JobMonaco",
-    "Jobaat (Monaco)",
-    "Mobilize Financial Services (Talent.com, JobTeaser)"
-  ],
-  "offres_trouvees": 3,
+  "sources_faites": [],
+  "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "08:35",
-      "texte": "Second passage lancé à la demande du candidat : recherche approfondie jusqu'à 9h30 (LinkedIn, JobTeaser, plus de sources)"
-    },
     {
       "heure": "08:50",
       "texte": "6 offres retenues en Île-de-France (52 Entertainment, Ray studios, Robert Walters x2, BRED, BP Rives de Paris) ; LinkedIn et JobTeaser illisibles (blocage des sites) ; 12 pistes de plus écartées"
@@ -217,6 +164,10 @@
     {
       "heure": "07:00",
       "texte": "Vérification terminée : 3 offres retenues avec leurs lettres, Mobilize (contrat non confirmé) et 20+ annonces écartées, 42 sources"
+    },
+    {
+      "heure": "15:58",
+      "texte": "Relance approfondie à la demande du candidat (toutes les sources, 4 recherches en parallèle)"
     }
   ]
 }
