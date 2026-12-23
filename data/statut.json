@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-23T15:58:14+01:00",
-  "maj": "2026-12-23T16:13:42+01:00",
+  "maj": "2026-12-23T16:16:03+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 8 : vérification et rédaction des lettres (16 offres)",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : 19 nouvelles offres aujourd’hui – 16 Île-de-France (dont Accor en date à confirmer) et 3 Côte d’Azur ; 60 sources",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork (fiches départements IDF et 06/83)",
@@ -24,12 +24,8 @@
     "Société Générale / BNP Paribas / TotalEnergies / VINCI / Engie carrières",
     "Rothschild & Co carrières"
   ],
-  "offres_trouvees": 16,
+  "offres_trouvees": 19,
   "journal": [
-    {
-      "heure": "08:57",
-      "texte": "Terminé : 6 nouvelles offres (52 Entertainment, Ray studios, Robert Walters Trésorier et Auditeur interne, BRED, BP Rives de Paris) ; 13 pistes de plus écartées ; quota de recherche web épuisé à 09h00"
-    },
     {
       "heure": "06:48",
       "texte": "Veille du 19/12 lancée : pistes du robot puis recherche complémentaire"
@@ -185,6 +181,10 @@
     {
       "heure": "16:13",
       "texte": "Recherche approfondie (4 recherches parallèles, plus de 60 sources) : 16 offres retenues (13 IDF dont 1 à date à confirmer, 3 Côte d’Azur), environ 90 annonces écartées"
+    },
+    {
+      "heure": "16:16",
+      "texte": "Passage approfondi terminé : 16 offres ajoutées avec leurs lettres (19 sur la journée), 60 sources"
     }
   ]
 }
