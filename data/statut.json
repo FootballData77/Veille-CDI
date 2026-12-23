@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-23T06:48:33+01:00",
-  "maj": "2026-12-23T06:57:32+01:00",
+  "maj": "2026-12-23T06:59:53+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 7 : Côte d’Azur / Monaco et autres métiers de la finance",
-  "etapes_faites": 6,
+  "etape": "Étape 8 : vérification des annonces et rédaction des lettres",
+  "etapes_faites": 7,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot (aucune en attente)",
@@ -40,18 +40,23 @@
     "Kyriba / Agicap carrières",
     "Banque Palatine (WTTJ)",
     "Fed Finance (via Meteojob)",
-    "Job Banque"
+    "Job Banque",
+    "Talent.com (Antibes)",
+    "Actual group / Manpower (Hellowork)",
+    "Meteojob (analyste financier Paris)",
+    "Talent.com (analyste financier Paris)",
+    "Welcome to the Jungle (contrôle de gestion IDF)",
+    "Michael Page (contrôle de gestion IDF)",
+    "Atlas Responsible Investors (via Meteojob)",
+    "Recommerce Group (WTTJ)",
+    "Monnoyeur (Hellowork)",
+    "Kering (via Meteojob)",
+    "Hermès / NXO / Batibig / Raja / inherent Business (WTTJ)",
+    "JobMonaco",
+    "Jobaat (Monaco)"
   ],
-  "offres_trouvees": 0,
+  "offres_trouvees": 3,
   "journal": [
-    {
-      "heure": "06:48",
-      "texte": "Passage quotidien lancé : pistes du robot puis recherche IDF et Côte d'Azur, 30 jours, 4 familles"
-    },
-    {
-      "heure": "06:54",
-      "texte": "Pistes du robot : 18 écartées (doublons, hors cible, comptable, hors fenêtre) ; extraits France Travail du robot incohérents avec les intitulés"
-    },
     {
       "heure": "06:54",
       "texte": "Terminé : aucune nouvelle offre vérifiée ; 18 pistes écartées ; 12 sources consultées"
@@ -203,6 +208,14 @@
     {
       "heure": "06:57",
       "texte": "Éditeurs et conseil : Deloitte Treasury Advisory (5 ans+), Forvis Mazars Special Situations (3 ans), Agicap Treasury Expert (expert), Fed Finance back office trésorerie (septembre, hors fenêtre) : 0 retenue"
+    },
+    {
+      "heure": "06:58",
+      "texte": "Recherche complémentaire Hellowork Île-de-France : Monnoyeur Trésorier(e) Junior (Saint-Denis, 22/12, 2 ans) retenu ; Klepierre, Apave, Sinclair (3 à 7 ans) écartés"
+    },
+    {
+      "heure": "06:59",
+      "texte": "Côte d’Azur / Monaco : Actual group et Manpower (3 ans min), M.I. Monaco (CDD) écartés ; autres métiers : Atlas Responsible Investors Analyste financier (1-2 ans) et Recommerce Contrôleur de gestion (2 ans) retenus, Kering (consolidation comptable) écarté"
     }
   ]
 }
