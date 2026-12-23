@@ -1,10 +1,10 @@
 {
   "en_cours": true,
   "debut": "2026-12-23T06:48:33+01:00",
-  "maj": "2026-12-23T06:55:53+01:00",
+  "maj": "2026-12-23T06:55:55+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étape 4 : cabinets de recrutement",
-  "etapes_faites": 3,
+  "etape": "Étape 5 : grands groupes et banques",
+  "etapes_faites": 4,
   "etapes_total": 8,
   "sources_faites": [
     "Pistes du robot (aucune en attente)",
@@ -22,14 +22,15 @@
     "eFinancialCareers (bloqué)",
     "AFTE (recherche)",
     "Talent.com (recherche)",
-    "Hellowork"
+    "Hellowork",
+    "Michael Page",
+    "Fed Finance (bloqué)",
+    "Robert Walters (via France Travail)",
+    "Hays / Page Personnel / Walters People (recherche)",
+    "M.I. Monaco (JobMonaco)"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:55",
-      "texte": "Vérification terminée : aucune nouvelle offre vérifiée, 9 pistes écartées, 26 sources"
-    },
     {
       "heure": "11:08",
       "texte": "Second passage lancé : vérification des pistes du robot via leurs pages d'origine (fin avant 11h40)"
@@ -185,6 +186,10 @@
     {
       "heure": "06:55",
       "texte": "Sites finance et AFTE (eFinancialCareers, Talent.com, Hellowork) : annonces anciennes ou confirmées : 0 retenue"
+    },
+    {
+      "heure": "06:55",
+      "texte": "Cabinets : Michael Page Cash Manager International (freelance), Analyste crédits entreprises (mission en intérim), Robert Walters conformité (3 ans) : 0 retenue"
     }
   ]
 }
