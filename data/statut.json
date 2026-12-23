@@ -1,20 +1,20 @@
 {
   "en_cours": true,
   "debut": "2026-12-23T06:48:33+01:00",
-  "maj": "2026-12-23T06:48:33+01:00",
+  "maj": "2026-12-23T06:54:18+01:00",
   "titre": "Veille quotidienne – Île-de-France et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : pistes du robot (aucune en attente), puis Apec / France Travail",
-  "etapes_faites": 0,
+  "etape": "Étape 2 : LinkedIn / Indeed / WTTJ / JobTeaser",
+  "etapes_faites": 1,
   "etapes_total": 8,
   "sources_faites": [
-    "Pistes du robot (aucune en attente)"
+    "Pistes du robot (aucune en attente)",
+    "France Travail (fiches sans description)",
+    "Apec (via agrégateurs)",
+    "Junior Job Finance (lecture refusée)",
+    "Meteojob"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:55",
-      "texte": "Grands groupes et banques (BNP Paribas, EDF) : BNP Treasury Management Operations Analyst (Luxembourg, 5-10 ans), pages EDF non joignables : 0 retenue"
-    },
     {
       "heure": "06:55",
       "texte": "Éditeurs et conseil (Kyriba, EY, KPMG, Wavestone) : Kyriba Junior Implementation Consultant et EY Transaction Strategy clos, KPMG Finance Strategy (date non vérifiable) : 0 retenue"
@@ -170,6 +170,10 @@
     {
       "heure": "06:48",
       "texte": "Démarrage du passage du 23/12 : aucune piste du robot en attente"
+    },
+    {
+      "heure": "06:54",
+      "texte": "Plateformes généralistes (France Travail, Apec, Meteojob) : fiches déjà connues ou hors critères, 0 retenue"
     }
   ]
 }
