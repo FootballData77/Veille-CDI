@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-24T06:48:28+01:00",
-  "maj": "2026-12-24T07:11:12+01:00",
+  "maj": "2026-12-24T07:13:37+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Recherches (c) grands groupes/banques et (d) Côte d’Azur/autres métiers terminées ; vérification des meilleures pistes",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : 8 nouvelles offres en Île-de-France (dont Bouygues en date à confirmer), aucune sur la Côte d’Azur ; 60 sources, ~180 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork (listes métiers/départements IDF)",
@@ -50,14 +50,12 @@
     "Monte Carlo Work",
     "Greenhouse / Lever",
     "Curium carrières",
-    "Alstom carrières"
+    "Alstom carrières",
+    "Kering (via Hellowork)",
+    "Saint-Gobain (via Hellowork)"
   ],
-  "offres_trouvees": 0,
+  "offres_trouvees": 8,
   "journal": [
-    {
-      "heure": "06:48",
-      "texte": "Passage quotidien du 20/12 lancé : pistes du robot puis recherche IDF et Côte d'Azur (30 jours, 4 familles)"
-    },
     {
       "heure": "06:54",
       "texte": "Pistes du robot et plateformes (France Travail, WTTJ, JobTeaser, Jobijoba) : 20 pistes à extrait complet examinées, expérience absente des extraits ; Dassault Systèmes Cashflow Forecasting écarté (3 ans, annonce de 2025)"
@@ -213,6 +211,10 @@
     {
       "heure": "07:11",
       "texte": "Recherches (c) et (d) : ~90 annonces ouvertes ; pistes Terralpha (SNCF Réseau), BNP Paribas AM, LogiRep ; Côte d’Azur/Monaco : rien de conforme (3 ans et plus, CDD, intérim)"
+    },
+    {
+      "heure": "07:13",
+      "texte": "Terminé : 8 offres retenues (Saint-Gobain, Balenciaga, France Télévisions, Terralpha, Entech, Malt, LogiRep, Bouygues à date à confirmer) ; Côte d’Azur : rien de conforme"
     }
   ]
 }
