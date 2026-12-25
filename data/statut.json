@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-25T06:48:25+01:00",
-  "maj": "2026-12-25T07:00:15+01:00",
+  "maj": "2026-12-25T07:07:39+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Recherches parallèles terminées ; vérification des meilleures pistes et rédaction des lettres",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : 4 nouvelles offres (3 en Île-de-France, 1 sur la Côte d’Azur) ; 60 sources, ~230 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork (pages métiers/départements IDF, 06, 83)",
@@ -52,18 +52,24 @@
     "Oetker careers",
     "Disney careers",
     "Built In",
-    "iagora"
+    "iagora",
+    "Monoprix recrutement (via Jobijoba)",
+    "Dassault Systèmes carrières",
+    "Hachette carrières (via JobTeaser)",
+    "Kering (via Wizbii, Builtin)",
+    "Bouygues (via Wizbii)",
+    "AG2R La Mondiale (via Hellowork)",
+    "Direct Assurance (via Hellowork)",
+    "Primexis (via Hellowork)",
+    "Emerson Audit & Conseil (via Hellowork)",
+    "Action Logement (via Hellowork)",
+    "Belvedia (via Hellowork)",
+    "LTD (via Hellowork)",
+    "Artefact (via Jobijoba)",
+    "RSM (via Welcome to the Jungle)"
   ],
-  "offres_trouvees": 0,
+  "offres_trouvees": 4,
   "journal": [
-    {
-      "heure": "18:18",
-      "texte": "Passage élargi terminé : 5 offres retenues (MO Titrisation, Aubade, CACIB, OHM Energie, Défi RH), 36 pistes du robot écartées, Finance Officer Monaco écarté (moitié comptable)"
-    },
-    {
-      "heure": "06:48",
-      "texte": "Démarrage : vérification des pistes du robot (95 en attente), puis recherche élargie"
-    },
     {
       "heure": "06:51",
       "texte": "Apec/France Travail : fiches France Travail sans description (pistes robot non vérifiables), Apec lu via agrégateurs"
@@ -215,6 +221,14 @@
     {
       "heure": "07:00",
       "texte": "Recherches (c) grands groupes/banques/conseil et (d) Côte d’Azur + autres métiers : ~95 annonces ouvertes ; pistes Action Logement ONV, Belvedia (Cagnes-sur-Mer), Swan, Hays Nice ; Monaco : rien de conforme"
+    },
+    {
+      "heure": "07:07",
+      "texte": "Vérification : Action Logement ONV, LTD, Lynx RH et Belvedia retenus (lettres rédigées) ; Emerson (Big 4 exigé), Michael Page Puteaux (3-5 ans), Saint Laurent (retirée), Monoprix (stages), Direct Assurance et Primexis (2 ans en assurance/conseil) écartés"
+    },
+    {
+      "heure": "07:07",
+      "texte": "Terminé : 4 offres ajoutées avec leurs lettres ; alerte sur Robert Walters Trésorier (reprise à 3 ans + Kyriba)"
     }
   ]
 }
