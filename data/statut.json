@@ -1,65 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-24T06:48:28+01:00",
-  "maj": "2026-12-24T07:13:37+01:00",
+  "en_cours": true,
+  "debut": "2026-12-25T06:48:25+01:00",
+  "maj": "2026-12-25T06:48:25+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé (passage approfondi) : 8 nouvelles offres en Île-de-France (dont Bouygues en date à confirmer), aucune sur la Côte d’Azur ; 60 sources, ~180 annonces ouvertes",
-  "etapes_faites": 8,
+  "etape": "Démarrage : pistes du robot puis 4 recherches parallèles",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Hellowork (listes métiers/départements IDF)",
-    "Agefiph espace-emploi",
-    "Jobijoba",
-    "Welcome to the Jungle",
-    "Indeed",
-    "Jooble",
-    "Meteojob",
-    "Talent.com",
-    "France Travail (bloqué)",
-    "JobTeaser (bloqué)",
-    "Wizbii",
-    "Michael Page",
-    "Robert Half",
-    "Robert Walters (via Hellowork)",
-    "Sinclair Ressources (via Hellowork)",
-    "Junior Job Finance",
-    "eFinancialCareers (bloqué)",
-    "Kwardz (via Hellowork)",
-    "Talents Banque & Assurance (via Hellowork)",
-    "Adsearch",
-    "BNP Paribas carrières",
-    "TotalEnergies carrières",
-    "Engagement-Jeunes",
-    "QuiRecrute",
-    "Glassdoor",
-    "Groupe Actual",
-    "EY carrières",
-    "VINCI carrières",
-    "Bouygues carrières",
-    "SNCF emploi",
-    "L’Oréal carrières",
-    "Handicap.fr",
-    "Polylogis recrutement",
-    "Freehire",
-    "Jobseek",
-    "Taleez",
-    "Lemonway (Recruitee)",
-    "Thales carrières",
-    "CA Indosuez / CACEIS (fermés)",
-    "CMB Monaco",
-    "Monte Carlo Work",
-    "Greenhouse / Lever",
-    "Curium carrières",
-    "Alstom carrières",
-    "Kering (via Hellowork)",
-    "Saint-Gobain (via Hellowork)"
-  ],
-  "offres_trouvees": 8,
+  "sources_faites": [],
+  "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:54",
-      "texte": "Pistes du robot et plateformes (France Travail, WTTJ, JobTeaser, Jobijoba) : 20 pistes à extrait complet examinées, expérience absente des extraits ; Dassault Systèmes Cashflow Forecasting écarté (3 ans, annonce de 2025)"
-    },
     {
       "heure": "06:54",
       "texte": "Fin du passage : cabinets (Michael Page : Cash Manager freelance, Contrôleur de gestion Nice déjà publié), WTTJ (RSM, Alma, Spendesk, CybelAngel retirées ou 2-4 ans), Côte d'Azur (Département 06 hors fenêtre) : aucune nouvelle offre vérifiée"
@@ -215,6 +164,10 @@
     {
       "heure": "07:13",
       "texte": "Terminé : 8 offres retenues (Saint-Gobain, Balenciaga, France Télévisions, Terralpha, Entech, Malt, LogiRep, Bouygues à date à confirmer) ; Côte d’Azur : rien de conforme"
+    },
+    {
+      "heure": "06:48",
+      "texte": "Veille approfondie du 25/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
     }
   ]
 }
