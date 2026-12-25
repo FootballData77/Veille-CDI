@@ -1,22 +1,61 @@
 {
   "en_cours": true,
   "debut": "2026-12-25T06:48:25+01:00",
-  "maj": "2026-12-25T06:48:25+01:00",
+  "maj": "2026-12-25T07:00:15+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : pistes du robot puis 4 recherches parallèles",
-  "etapes_faites": 0,
+  "etape": "Recherches parallèles terminées ; vérification des meilleures pistes et rédaction des lettres",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Hellowork (pages métiers/départements IDF, 06, 83)",
+    "Welcome to the Jungle",
+    "Talent.com",
+    "Jobijoba",
+    "Meteojob",
+    "Jooble",
+    "Indeed",
+    "Jobintree",
+    "Connexion-emploi",
+    "Cadremploi (recherche)",
+    "Optioncarriere (recherche)",
+    "Glassdoor (recherche)",
+    "Keljob (recherche)",
+    "France Travail (via relais)",
+    "Junior Job Finance",
+    "Michael Page",
+    "Robert Walters (via Hellowork)",
+    "Sinclair (via Hellowork)",
+    "Fed Finance (via Hellowork)",
+    "Finance People (via Hellowork)",
+    "Actual (via Hellowork)",
+    "Morgan Philips (via Hellowork)",
+    "Nexus HR (via Hellowork)",
+    "Manpower (via Hellowork)",
+    "Hays (via Hellowork)",
+    "Lynx RH (via Hellowork)",
+    "AFTE (recherche)",
+    "eFinancialCareers (bloqué)",
+    "LVMH carrières",
+    "BNP Paribas carrières",
+    "Société Générale carrières",
+    "Bouygues (Talentsoft)",
+    "TotalEnergies Jobs",
+    "VINCI Jobs",
+    "Alstom Jobs",
+    "EY Careers",
+    "Sia Partners",
+    "recrutement.bpce.fr (bloqué)",
+    "Teamtailor (Swan)",
+    "Lever (Qonto, Curium)",
+    "KPMG Monaco",
+    "Indosuez careers (fermé)",
+    "Oetker careers",
+    "Disney careers",
+    "Built In",
+    "iagora"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:54",
-      "texte": "Fin du passage : cabinets (Michael Page : Cash Manager freelance, Contrôleur de gestion Nice déjà publié), WTTJ (RSM, Alma, Spendesk, CybelAngel retirées ou 2-4 ans), Côte d'Azur (Département 06 hors fenêtre) : aucune nouvelle offre vérifiée"
-    },
-    {
-      "heure": "18:08",
-      "texte": "Passage complémentaire demandé par le candidat : sources élargies, sites bloquants consultés via des agrégateurs relais"
-    },
     {
       "heure": "18:18",
       "texte": "Passage élargi terminé : 5 offres retenues (MO Titrisation, Aubade, CACIB, OHM Energie, Défi RH), 36 pistes du robot écartées, Finance Officer Monaco écarté (moitié comptable)"
@@ -168,6 +207,14 @@
     {
       "heure": "06:48",
       "texte": "Veille approfondie du 25/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
+    },
+    {
+      "heure": "07:00",
+      "texte": "Recherches (a) plateformes IDF et (b) cabinets/sites finance : ~120 annonces ouvertes ; pistes LTD (Tremblay), Lynx RH (Coulommiers), Emerson Audit & Conseil ; trésorerie IDF : tout en 3 ans et plus (Antargaz, Exail, Klepierre, Sinclair…)"
+    },
+    {
+      "heure": "07:00",
+      "texte": "Recherches (c) grands groupes/banques/conseil et (d) Côte d’Azur + autres métiers : ~95 annonces ouvertes ; pistes Action Logement ONV, Belvedia (Cagnes-sur-Mer), Swan, Hays Nice ; Monaco : rien de conforme"
     }
   ]
 }
