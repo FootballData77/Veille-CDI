@@ -1,30 +1,63 @@
 {
   "en_cours": true,
   "debut": "2026-12-26T06:48:14+01:00",
-  "maj": "2026-12-26T06:48:14+01:00",
+  "maj": "2026-12-26T07:09:22+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : lecture des consignes et des pistes du robot ; lancement de 4 recherches parallèles",
-  "etapes_faites": 0,
+  "etape": "Retour des 4 recherches parallèles ; étape 8 : vérification des meilleures pistes et rédaction des lettres",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Junior Job Finance",
+    "Hellowork",
+    "Welcome to the Jungle",
+    "Michael Page",
+    "Meteojob",
+    "Talent.com",
+    "Jobijoba",
+    "Jooble",
+    "Indeed",
+    "France Travail (via relais)",
+    "Agefiph espace-emploi",
+    "Greenhouse (Artefact)",
+    "Société Générale carrières",
+    "Dassault Systèmes carrières",
+    "Comptalents",
+    "BNP Paribas carrières",
+    "EDF recrute",
+    "TotalEnergies Jobs",
+    "Engie Jobs",
+    "Orange carrières",
+    "Orano jobs",
+    "Engagement-jeunes",
+    "Connexion-emploi",
+    "Freehire",
+    "Aerocontact",
+    "Built In",
+    "Capco (Greenhouse)",
+    "KPMG Monaco",
+    "CMB Monaco (werecruit)",
+    "Rothschild & Co carrières",
+    "SAP jobs",
+    "Robert Half",
+    "Robert Walters (via Hellowork)",
+    "Fed Finance (via Hellowork)",
+    "Page Personnel (via Hellowork)",
+    "Hays (via Hellowork)",
+    "Nexus HR (via Hellowork)",
+    "Talents Finance (via Meteojob)",
+    "Sinclair (via Hellowork)",
+    "Actual (via Hellowork)",
+    "Manpower (via Hellowork)",
+    "Aptic Talents",
+    "Linkfinance",
+    "eFinancialCareers (bloqué)",
+    "Wizbii (bloqué)",
+    "JobTeaser (bloqué)",
+    "recrutement.bpce.fr (bloqué)",
+    "Walters People (bloqué)"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:51",
-      "texte": "WTTJ : 1 piste CIC CIB structuration junior ; Indeed/JobTeaser/Cadremploi : rien de vérifiable"
-    },
-    {
-      "heure": "06:51",
-      "texte": "eFinancialCareers bloqué (ALM, analyste crédit) ; SCOR SAP TRM 3-7 ans écarté"
-    },
-    {
-      "heure": "06:51",
-      "texte": "Michael Page, Robert Half, Hays, Fed Finance, Walters : postes confirmés, intérim ou déjà connus"
-    },
-    {
-      "heure": "06:51",
-      "texte": "AXA, BNP Paribas, LCL, La Banque Postale, Rothschild, Kepler Cheuvreux, Alan, Pigment : hors fenêtre ou expérience trop élevée"
-    },
     {
       "heure": "06:51",
       "texte": "Kyriba, Keyrus, Sia Partners, Alvarez & Marsal, Forvis Mazars, KPMG : rien de vérifiable dans la fenêtre"
@@ -168,6 +201,22 @@
     {
       "heure": "06:48",
       "texte": "Démarrage de la veille du 26/12/2026 ; aucune piste du robot en attente de vérification ; 4 recherches parallèles lancées"
+    },
+    {
+      "heure": "07:09",
+      "texte": "Plateformes IDF (Hellowork, WTTJ, Meteojob, Jobijoba, Talent.com…) : ~35 annonces, aucune conforme non connue ; pistes Thales, Artefact à vérifier"
+    },
+    {
+      "heure": "07:09",
+      "texte": "Cabinets et sites finance (Junior Job Finance, Michael Page, Fed Finance, Hays…) : postes seniors ou intérim ; pistes Caisse d'Epargne IDF, Lactalis à vérifier"
+    },
+    {
+      "heure": "07:09",
+      "texte": "Sites carrières (BNP, SG, EDF, TotalEnergies, Kering, Bouygues…) : ~50 fiches, une vingtaine de pistes récentes bloquées à revérifier"
+    },
+    {
+      "heure": "07:09",
+      "texte": "Côte d'Azur/Monaco et Autres métiers : 2 pistes (Kering Financial Analyst Paris, Nexus HR Finance Officer Monaco) ; marché azuréen très senior"
     }
   ]
 }
