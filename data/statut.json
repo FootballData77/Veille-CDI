@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-26T06:48:14+01:00",
-  "maj": "2026-12-26T07:09:22+01:00",
+  "maj": "2026-12-26T07:15:46+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Retour des 4 recherches parallèles ; étape 8 : vérification des meilleures pistes et rédaction des lettres",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; 53 sources, ~175 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Junior Job Finance",
@@ -54,18 +54,15 @@
     "Wizbii (bloqué)",
     "JobTeaser (bloqué)",
     "recrutement.bpce.fr (bloqué)",
-    "Walters People (bloqué)"
+    "Walters People (bloqué)",
+    "Universfreebox (Iliad)",
+    "Lactalis carrières (bloqué)",
+    "Kering carrières (bloqué)",
+    "Monoprix recrutement (bloqué)",
+    "Hachette carrières (bloqué)"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:51",
-      "texte": "Kyriba, Keyrus, Sia Partners, Alvarez & Marsal, Forvis Mazars, KPMG : rien de vérifiable dans la fenêtre"
-    },
-    {
-      "heure": "06:51",
-      "texte": "Côte d'Azur : Julius Baer Monaco (5 ans, août) écarté ; fiches France Travail 06 sans description"
-    },
     {
       "heure": "06:54",
       "texte": "Vérification : CIC CIB structuration corporate junior retenue (lettre rédigée) ; Vinci (Clermont-Ferrand), Curium (pourvu), Bureau des Talents (2-4 ans), RSM (2 ans), Sifflet (>3 ans) écartés"
@@ -217,6 +214,14 @@
     {
       "heure": "07:09",
       "texte": "Côte d'Azur/Monaco et Autres métiers : 2 pistes (Kering Financial Analyst Paris, Nexus HR Finance Officer Monaco) ; marché azuréen très senior"
+    },
+    {
+      "heure": "07:15",
+      "texte": "Vérification : Kering Financial Analyst (comptable/consolidation), Nexus HR Finance Officer Monaco (moitié comptable), Thales (CDI non confirmé) écartés ; pistes BPCE/Lactalis/Bouygues illisibles"
+    },
+    {
+      "heure": "07:15",
+      "texte": "Fin du passage : aucune nouvelle offre vérifiée ; aucune piste du robot en attente"
     }
   ]
 }
