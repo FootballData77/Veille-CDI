@@ -1,72 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-26T06:48:14+01:00",
-  "maj": "2026-12-26T07:15:46+01:00",
+  "en_cours": true,
+  "debut": "2026-12-27T06:48:26+01:00",
+  "maj": "2026-12-27T06:48:26+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; 53 sources, ~175 annonces ouvertes",
-  "etapes_faites": 8,
+  "etape": "Démarrage : lecture des données, lancement de 4 recherches parallèles",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Junior Job Finance",
-    "Hellowork",
-    "Welcome to the Jungle",
-    "Michael Page",
-    "Meteojob",
-    "Talent.com",
-    "Jobijoba",
-    "Jooble",
-    "Indeed",
-    "France Travail (via relais)",
-    "Agefiph espace-emploi",
-    "Greenhouse (Artefact)",
-    "Société Générale carrières",
-    "Dassault Systèmes carrières",
-    "Comptalents",
-    "BNP Paribas carrières",
-    "EDF recrute",
-    "TotalEnergies Jobs",
-    "Engie Jobs",
-    "Orange carrières",
-    "Orano jobs",
-    "Engagement-jeunes",
-    "Connexion-emploi",
-    "Freehire",
-    "Aerocontact",
-    "Built In",
-    "Capco (Greenhouse)",
-    "KPMG Monaco",
-    "CMB Monaco (werecruit)",
-    "Rothschild & Co carrières",
-    "SAP jobs",
-    "Robert Half",
-    "Robert Walters (via Hellowork)",
-    "Fed Finance (via Hellowork)",
-    "Page Personnel (via Hellowork)",
-    "Hays (via Hellowork)",
-    "Nexus HR (via Hellowork)",
-    "Talents Finance (via Meteojob)",
-    "Sinclair (via Hellowork)",
-    "Actual (via Hellowork)",
-    "Manpower (via Hellowork)",
-    "Aptic Talents",
-    "Linkfinance",
-    "eFinancialCareers (bloqué)",
-    "Wizbii (bloqué)",
-    "JobTeaser (bloqué)",
-    "recrutement.bpce.fr (bloqué)",
-    "Walters People (bloqué)",
-    "Universfreebox (Iliad)",
-    "Lactalis carrières (bloqué)",
-    "Kering carrières (bloqué)",
-    "Monoprix recrutement (bloqué)",
-    "Hachette carrières (bloqué)"
-  ],
+  "sources_faites": [],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:54",
-      "texte": "Vérification : CIC CIB structuration corporate junior retenue (lettre rédigée) ; Vinci (Clermont-Ferrand), Curium (pourvu), Bureau des Talents (2-4 ans), RSM (2 ans), Sifflet (>3 ans) écartés"
-    },
     {
       "heure": "06:54",
       "texte": "Fin du passage : 1 offre retenue (CIC CIB), 95 pistes du robot écartées, aucune nouvelle offre sur la Côte d'Azur"
@@ -222,6 +164,11 @@
     {
       "heure": "07:15",
       "texte": "Fin du passage : aucune nouvelle offre vérifiée ; aucune piste du robot en attente"
+    },
+    {
+      "heure": "06:48",
+      "texte": "Démarrage du passage du 27/12 : aucune piste du robot en attente ; 4 recherches parallèles lancées"
     }
-  ]
+  ],
+  "fin": null
 }
