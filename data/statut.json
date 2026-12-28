@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-28T06:48:28+01:00",
-  "maj": "2026-12-28T07:03:01+01:00",
+  "maj": "2026-12-28T07:10:16+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Côte d'Azur/Monaco et autres métiers traités ; vérification des meilleures pistes",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; ~150 annonces ouvertes ; offres récentes surtout à 3 ans et plus ou sur des sites bloqués",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork",
@@ -50,18 +50,18 @@
     "Accel jobs (Lydia)",
     "Rothschild & Co Monaco (bloqué)",
     "Adecco Monaco (bloqué)",
-    "Workable (bloqué)"
+    "Workable (bloqué)",
+    "Accor carrières",
+    "Simplify",
+    "Handicap.fr",
+    "Auditfriendly (Alstom)",
+    "France Travail (copies lisibles)",
+    "Universfreebox",
+    "Ergalis (via France Travail)",
+    "Junior Job Finance (copie)"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:54",
-      "texte": "Plateformes généralistes (France Travail, Apec, Meteojob) : fiches déjà connues ou hors critères, 0 retenue"
-    },
-    {
-      "heure": "06:55",
-      "texte": "LinkedIn / Indeed / WTTJ / Cadremploi / JobTeaser : Wakam et Mangopay hors ligne, Curium (JobTeaser) illisible, Jobijoba : postes hors zone ou 3 ans+ : 0 retenue"
-    },
     {
       "heure": "06:55",
       "texte": "Sites finance et AFTE (eFinancialCareers, Talent.com, Hellowork) : annonces anciennes ou confirmées : 0 retenue"
@@ -213,6 +213,14 @@
     {
       "heure": "07:03",
       "texte": "Côte d'Azur/Monaco et « Autres métiers de la finance » : 38 pages lues, Monaco/Nice sans offre retenable ; 2 pistes IDF à vérifier (Michael Page analyste crédits, Spendesk)"
+    },
+    {
+      "heure": "07:10",
+      "texte": "Vérification personnelle des meilleures pistes (CEVA, Accor Middle Office, Eutelsat, Club Med, KPMG, Michael Page analyste crédits, Spendesk, Alliance Automotive, TotalEnergies…) : toutes hors fenêtre, closes, 3 ans+, intérim ou sans date"
+    },
+    {
+      "heure": "07:10",
+      "texte": "Fin du passage : aucune nouvelle offre vérifiée (4 recherches parallèles, ~150 annonces ouvertes)"
     }
   ],
   "fin": null
