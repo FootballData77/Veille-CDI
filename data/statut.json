@@ -1,71 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-28T06:48:28+01:00",
-  "maj": "2026-12-28T07:10:16+01:00",
+  "en_cours": true,
+  "debut": "2026-12-29T06:52:00+01:00",
+  "maj": "2026-12-29T06:52:00+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; ~150 annonces ouvertes ; offres récentes surtout à 3 ans et plus ou sur des sites bloqués",
-  "etapes_faites": 8,
+  "etape": "Démarrage : lecture des consignes, des offres publiées et des pistes du robot",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Hellowork",
-    "Welcome to the Jungle",
-    "Meteojob",
-    "Jobijoba",
-    "Indeed",
-    "Glassdoor",
-    "Talent.com (erreur)",
-    "France Travail (bloqué)",
-    "JobTeaser (bloqué)",
-    "Wizbii (bloqué)",
-    "Engagement-jeunes (bloqué)",
-    "Agefiph (bloqué)",
-    "Junior Job Finance",
-    "Michael Page",
-    "Page Personnel (via Hellowork)",
-    "Fed Finance",
-    "Hays",
-    "Robert Walters",
-    "Robert Half (via Hellowork)",
-    "Sinclair (via Hellowork)",
-    "Comptalents",
-    "Dogfinance",
-    "Morgan Philips",
-    "Jooble",
-    "BNP Paribas carrières",
-    "Société Générale carrières",
-    "EY carrières",
-    "Safran carrières",
-    "EDF recrute",
-    "TotalEnergies Jobs",
-    "Engie jobs",
-    "Bouygues (Talent-soft)",
-    "Bouygues Construction carrières",
-    "Covivio (Flatchr)",
-    "Allianz (connexion-emploi)",
-    "eFinancialCareers (bloqué)",
-    "ZipRecruiter (bloqué)",
-    "KPMG Monaco",
-    "Oetker Hotels (Teamtailor)",
-    "Spendesk carrières",
-    "Accel jobs (Lydia)",
-    "Rothschild & Co Monaco (bloqué)",
-    "Adecco Monaco (bloqué)",
-    "Workable (bloqué)",
-    "Accor carrières",
-    "Simplify",
-    "Handicap.fr",
-    "Auditfriendly (Alstom)",
-    "France Travail (copies lisibles)",
-    "Universfreebox",
-    "Ergalis (via France Travail)",
-    "Junior Job Finance (copie)"
-  ],
+  "sources_faites": [],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:55",
-      "texte": "Sites finance et AFTE (eFinancialCareers, Talent.com, Hellowork) : annonces anciennes ou confirmées : 0 retenue"
-    },
     {
       "heure": "06:55",
       "texte": "Cabinets : Michael Page Cash Manager International (freelance), Analyste crédits entreprises (mission en intérim), Robert Walters conformité (3 ans) : 0 retenue"
@@ -221,7 +164,10 @@
     {
       "heure": "07:10",
       "texte": "Fin du passage : aucune nouvelle offre vérifiée (4 recherches parallèles, ~150 annonces ouvertes)"
+    },
+    {
+      "heure": "06:52",
+      "texte": "Début du passage approfondi du 29/12 : aucune piste du robot en attente ; lancement de 4 recherches parallèles"
     }
-  ],
-  "fin": null
+  ]
 }
