@@ -1,30 +1,49 @@
 {
   "en_cours": true,
   "debut": "2026-12-29T06:52:00+01:00",
-  "maj": "2026-12-29T06:52:00+01:00",
+  "maj": "2026-12-29T07:16:00+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : lecture des consignes, des offres publiées et des pistes du robot",
-  "etapes_faites": 0,
+  "etape": "Vérification personnelle des meilleures pistes (Robert Half Trésorier Saint-Denis, Wavestone, Artefact, HomeServe, Iter Advisors, Thales)",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Welcome to the Jungle",
+    "Meteojob",
+    "Jobijoba",
+    "Jooble",
+    "Hellowork",
+    "Indeed",
+    "Michael Page",
+    "Robert Half",
+    "Robert Walters",
+    "Nexus HR (via Hellowork)",
+    "Fed Finance / Fed Group",
+    "Free-work",
+    "Greenhouse (Artefact)",
+    "France Travail (copies)",
+    "BNP Paribas carrières",
+    "Société Générale carrières",
+    "KPMG Monaco",
+    "Curium carrières",
+    "Lever (BlaBlaCar)",
+    "connexion-emploi",
+    "Jobleads",
+    "Talent.com (erreur)",
+    "Wizbii (bloqué)",
+    "Junior Job Finance (bloqué)",
+    "Rothschild & Co carrières",
+    "TotalEnergies carrières",
+    "Oetker Hotels (Teamtailor)",
+    "Swan (Teamtailor)",
+    "SmartRecruiters (Natixis)",
+    "Greenhouse (iBanFirst)",
+    "Built In",
+    "Auditfriendly",
+    "eFinancialCareers (bloqué)",
+    "Walters People (erreur)"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:55",
-      "texte": "Cabinets : Michael Page Cash Manager International (freelance), Analyste crédits entreprises (mission en intérim), Robert Walters conformité (3 ans) : 0 retenue"
-    },
-    {
-      "heure": "06:56",
-      "texte": "Grands groupes et banques : BNP Analystes reporting financier (pourvus, 3-4 ans), TotalEnergies Contrôleur financier débutant (contrat pro), Bouygues trésorier junior (date non vérifiable, 2025) : 0 retenue"
-    },
-    {
-      "heure": "06:57",
-      "texte": "Éditeurs et conseil : Deloitte Treasury Advisory (5 ans+), Forvis Mazars Special Situations (3 ans), Agicap Treasury Expert (expert), Fed Finance back office trésorerie (septembre, hors fenêtre) : 0 retenue"
-    },
-    {
-      "heure": "06:58",
-      "texte": "Recherche complémentaire Hellowork Île-de-France : Monnoyeur Trésorier(e) Junior (Saint-Denis, 22/12, 2 ans) retenu ; Klepierre, Apave, Sinclair (3 à 7 ans) écartés"
-    },
     {
       "heure": "06:59",
       "texte": "Côte d’Azur / Monaco : Actual group et Manpower (3 ans min), M.I. Monaco (CDD) écartés ; autres métiers : Atlas Responsible Investors Analyste financier (1-2 ans) et Recommerce Contrôleur de gestion (2 ans) retenus, Kering (consolidation comptable) écarté"
@@ -168,6 +187,22 @@
     {
       "heure": "06:52",
       "texte": "Début du passage approfondi du 29/12 : aucune piste du robot en attente ; lancement de 4 recherches parallèles"
+    },
+    {
+      "heure": "07:15",
+      "texte": "Plateformes IDF (WTTJ, Meteojob, Jobijoba, Jooble, Hellowork, Indeed) : ~45 pages, aucune offre conforme, 4 pistes à vérifier"
+    },
+    {
+      "heure": "07:15",
+      "texte": "Cabinets et sites finance (Michael Page, Robert Half, Robert Walters, Fed Finance, Nexus HR, Free-work) : ~45 pages, majorité 5 ans+, intérim ou freelance"
+    },
+    {
+      "heure": "07:15",
+      "texte": "Banques, grands groupes, conseil (BNP, SG, KPMG, Curium, Kering…) : ~45 annonces, 1 piste (Robert Half Trésorier Saint-Denis)"
+    },
+    {
+      "heure": "07:16",
+      "texte": "Côte d'Azur/Monaco et « Autres métiers de la finance » : ~38 annonces, Monaco/Nice sans offre retenable ; Wavestone Internal Audit Officer à dater"
     }
   ]
 }
