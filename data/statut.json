@@ -1,55 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-29T06:52:00+01:00",
-  "maj": "2026-12-29T07:31:00+01:00",
+  "en_cours": true,
+  "debut": "2026-12-30T06:48+01:00",
+  "maj": "2026-12-30T06:48+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé (passage approfondi) : 2 nouvelles offres en Île-de-France (Robert Half Trésorier Saint-Denis, Wavestone Internal Audit Officer) ; ~180 annonces ouvertes",
-  "etapes_faites": 8,
+  "etape": "Lancement : pistes du robot puis 4 recherches parallèles",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Welcome to the Jungle",
-    "Meteojob",
-    "Jobijoba",
-    "Jooble",
-    "Hellowork",
-    "Indeed",
-    "Michael Page",
-    "Robert Half",
-    "Robert Walters",
-    "Nexus HR (via Hellowork)",
-    "Fed Finance / Fed Group",
-    "Free-work",
-    "Greenhouse (Artefact)",
-    "France Travail (copies)",
-    "BNP Paribas carrières",
-    "Société Générale carrières",
-    "KPMG Monaco",
-    "Curium carrières",
-    "Lever (BlaBlaCar)",
-    "connexion-emploi",
-    "Jobleads",
-    "Talent.com (erreur)",
-    "Wizbii (bloqué)",
-    "Junior Job Finance (bloqué)",
-    "Rothschild & Co carrières",
-    "TotalEnergies carrières",
-    "Oetker Hotels (Teamtailor)",
-    "Swan (Teamtailor)",
-    "SmartRecruiters (Natixis)",
-    "Greenhouse (iBanFirst)",
-    "Built In",
-    "Auditfriendly",
-    "eFinancialCareers (bloqué)",
-    "Walters People (erreur)",
-    "Jobijoba (liste Analyste financier IDF)",
-    "Paris Habitat (via Jobijoba)"
-  ],
-  "offres_trouvees": 2,
+  "sources_faites": [],
+  "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "15:58",
-      "texte": "Relance approfondie à la demande du candidat (toutes les sources, 4 recherches en parallèle)"
-    },
     {
       "heure": "16:13",
       "texte": "Recherche approfondie (4 recherches parallèles, plus de 60 sources) : 16 offres retenues (13 IDF dont 1 à date à confirmer, 3 Côte d’Azur), environ 90 annonces écartées"
@@ -205,7 +164,10 @@
     {
       "heure": "07:31",
       "texte": "Fin du passage : 2 nouvelles offres (Île-de-France), lettres rédigées"
+    },
+    {
+      "heure": "06:48",
+      "texte": "Veille approfondie du 30/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
     }
-  ],
-  "fin": "2026-12-29T07:31:00+01:00"
+  ]
 }
