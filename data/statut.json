@@ -1,18 +1,55 @@
 {
   "en_cours": true,
   "debut": "2026-12-30T06:48+01:00",
-  "maj": "2026-12-30T06:48+01:00",
+  "maj": "2026-12-30T07:02+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Lancement : pistes du robot puis 4 recherches parallèles",
-  "etapes_faites": 0,
+  "etape": "Vérification personnelle des meilleures pistes (Lactalis, Kering, Bouygues SA)",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Hellowork",
+    "Welcome to the Jungle",
+    "Jobijoba",
+    "Meteojob",
+    "Jooble",
+    "France Travail (copies)",
+    "Talent.com (erreur)",
+    "Michael Page",
+    "Robert Half",
+    "Comptalents (via Hellowork)",
+    "Talents Finance (via Hellowork)",
+    "Approach People (via Hellowork)",
+    "Nexus HR (via Hellowork)",
+    "Junior Job Finance",
+    "Wizbii",
+    "eFinancialCareers (bloqué)",
+    "Built In",
+    "Société Générale carrières",
+    "BNP Paribas carrières",
+    "Crédit Agricole CIB (site fermé jusqu au 04/01)",
+    "BPCE (illisible)",
+    "Bouygues carrières (bloqué)",
+    "Engie carrières",
+    "EDF carrières (erreur)",
+    "Safran (erreur)",
+    "Agicap (Lever)",
+    "Sia Partners",
+    "Forvis Mazars",
+    "TotalEnergies carrières",
+    "iagora",
+    "SBM Offshore carrières",
+    "EY carrières",
+    "Spendesk carrières",
+    "Atradius",
+    "Accel job board",
+    "Jobs.makesense",
+    "emploi.paris.fr",
+    "Workable (Q Energy)",
+    "Jobintree",
+    "iteradvisors.com"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "16:13",
-      "texte": "Recherche approfondie (4 recherches parallèles, plus de 60 sources) : 16 offres retenues (13 IDF dont 1 à date à confirmer, 3 Côte d’Azur), environ 90 annonces écartées"
-    },
     {
       "heure": "16:16",
       "texte": "Passage approfondi terminé : 16 offres ajoutées avec leurs lettres (19 sur la journée), 60 sources"
@@ -168,6 +205,10 @@
     {
       "heure": "06:48",
       "texte": "Veille approfondie du 30/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
+    },
+    {
+      "heure": "07:02",
+      "texte": "4 recherches parallèles terminées (~175 annonces ouvertes) : aucune offre conforme vérifiée ; pistes à vérifier : Lactalis CG commercial Choisy, Kering Contrôleur financier, Bouygues SA Audit interne ; LP Services Champlan écartée (VBA/SQL exigés)"
     }
   ]
 }
