@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-30T06:48+01:00",
-  "maj": "2026-12-30T07:02+01:00",
+  "maj": "2026-12-30T07:10+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Vérification personnelle des meilleures pistes (Lactalis, Kering, Bouygues SA)",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : 2 nouvelles offres en Île-de-France (Kering Contrôleur Financier Luxury Division, Bouygues SA Auditeur Interne Groupe – date à confirmer) ; ~185 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork",
@@ -46,14 +46,14 @@
     "emploi.paris.fr",
     "Workable (Q Energy)",
     "Jobintree",
-    "iteradvisors.com"
+    "iteradvisors.com",
+    "Kering carrières",
+    "Dassault Systèmes carrières",
+    "Lactalis (via iagora)",
+    "Bouygues (via Wizbii)"
   ],
-  "offres_trouvees": 0,
+  "offres_trouvees": 2,
   "journal": [
-    {
-      "heure": "16:16",
-      "texte": "Passage approfondi terminé : 16 offres ajoutées avec leurs lettres (19 sur la journée), 60 sources"
-    },
     {
       "heure": "06:48",
       "texte": "Veille approfondie du 24/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
@@ -209,6 +209,11 @@
     {
       "heure": "07:02",
       "texte": "4 recherches parallèles terminées (~175 annonces ouvertes) : aucune offre conforme vérifiée ; pistes à vérifier : Lactalis CG commercial Choisy, Kering Contrôleur financier, Bouygues SA Audit interne ; LP Services Champlan écartée (VBA/SQL exigés)"
+    },
+    {
+      "heure": "07:10",
+      "texte": "Terminé : 2 offres ajoutées avec leurs lettres (Kering Contrôleur Financier Paris 22/12 ; Bouygues SA Audit interne, date à confirmer) ; Lactalis (CDD) et LP Services (VBA/SQL) écartées ; 44 sources"
     }
-  ]
+  ],
+  "fin": "2026-12-30T07:10+01:00"
 }
