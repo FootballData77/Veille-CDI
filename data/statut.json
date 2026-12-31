@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2026-12-31T06:48+01:00",
-  "maj": "2026-12-31T07:01+01:00",
+  "maj": "2026-12-31T07:04+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Côte d Azur/Monaco et autres métiers de la finance terminés ; vérification personnelle en cours",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; aucune piste du robot ; 53 sources, ~180 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork",
@@ -47,14 +47,15 @@
     "Rothschild & Co",
     "Citi",
     "Atradius",
-    "Flatchr"
+    "Flatchr",
+    "Lagardère (via Wizbii)",
+    "Groupe Casino (via Wizbii)",
+    "Hermès (via WTTJ)",
+    "Artefact (Greenhouse)",
+    "Agefiph espace emploi"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "07:00",
-      "texte": "Recherches (a) plateformes IDF et (b) cabinets/sites finance : ~120 annonces ouvertes ; pistes LTD (Tremblay), Lynx RH (Coulommiers), Emerson Audit & Conseil ; trésorerie IDF : tout en 3 ans et plus (Antargaz, Exail, Klepierre, Sinclair…)"
-    },
     {
       "heure": "07:00",
       "texte": "Recherches (c) grands groupes/banques/conseil et (d) Côte d’Azur + autres métiers : ~95 annonces ouvertes ; pistes Action Logement ONV, Belvedia (Cagnes-sur-Mer), Swan, Hays Nice ; Monaco : rien de conforme"
@@ -210,6 +211,10 @@
     {
       "heure": "07:01",
       "texte": "Côte d Azur/Monaco + famille 4 IDF : ~65 pages, 0 retenue (Nexus HR Monaco comptable) ; vérification personnelle des meilleures pistes"
+    },
+    {
+      "heure": "07:04",
+      "texte": "Vérification personnelle (Safran, Artefact, Fed Finance, Casino, Lagardère, Caisse d Epargne…) : aucune offre conforme datée ; fin du passage – aucune nouvelle offre vérifiée"
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
