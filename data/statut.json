@@ -1,30 +1,56 @@
 {
   "en_cours": true,
   "debut": "2026-12-31T06:48+01:00",
-  "maj": "2026-12-31T06:48+01:00",
+  "maj": "2026-12-31T07:01+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Lancement : aucune piste du robot en attente ; 4 recherches parallèles en cours (IDF prioritaire)",
-  "etapes_faites": 0,
+  "etape": "Côte d Azur/Monaco et autres métiers de la finance terminés ; vérification personnelle en cours",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Hellowork",
+    "Welcome to the Jungle",
+    "Jobijoba",
+    "Meteojob",
+    "Talent.com",
+    "Indeed",
+    "Glassdoor",
+    "Jooble (illisible)",
+    "France Travail (bloqué)",
+    "JobTeaser (bloqué)",
+    "Michael Page",
+    "Robert Half",
+    "Fed Finance (via Jobijoba)",
+    "Talents Finance",
+    "Comptalents",
+    "Nexus HR",
+    "Spendesk carrières",
+    "Wizbii",
+    "eFinancialCareers",
+    "Free-work",
+    "Jobs.makesense",
+    "Agefiph emploi",
+    "BNP Paribas carrières",
+    "Société Générale (via Jobijoba)",
+    "Natixis (via Jobijoba)",
+    "TotalEnergies carrières",
+    "Junior Job Finance",
+    "Dassault Systèmes carrières",
+    "Sia Partners",
+    "KPMG",
+    "Forvis Mazars",
+    "Kyriba (via WTTJ)",
+    "Safran (erreur)",
+    "BPCE (bloqué)",
+    "Randstad",
+    "CMB Monaco",
+    "Kepler Cheuvreux",
+    "Rothschild & Co",
+    "Citi",
+    "Atradius",
+    "Flatchr"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "07:11",
-      "texte": "Recherches (a) et (b) : ~75 annonces ouvertes ; pistes Saint-Gobain, Balenciaga, France Télévisions, Entech, Malt à vérifier ; trésorerie : tout en 3 ans et plus ou déjà connu"
-    },
-    {
-      "heure": "07:11",
-      "texte": "Recherches (c) et (d) : ~90 annonces ouvertes ; pistes Terralpha (SNCF Réseau), BNP Paribas AM, LogiRep ; Côte d’Azur/Monaco : rien de conforme (3 ans et plus, CDD, intérim)"
-    },
-    {
-      "heure": "07:13",
-      "texte": "Terminé : 8 offres retenues (Saint-Gobain, Balenciaga, France Télévisions, Terralpha, Entech, Malt, LogiRep, Bouygues à date à confirmer) ; Côte d’Azur : rien de conforme"
-    },
-    {
-      "heure": "06:48",
-      "texte": "Veille approfondie du 25/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
-    },
     {
       "heure": "07:00",
       "texte": "Recherches (a) plateformes IDF et (b) cabinets/sites finance : ~120 annonces ouvertes ; pistes LTD (Tremblay), Lynx RH (Coulommiers), Emerson Audit & Conseil ; trésorerie IDF : tout en 3 ans et plus (Antargaz, Exail, Klepierre, Sinclair…)"
@@ -168,6 +194,22 @@
     {
       "heure": "06:48",
       "texte": "Veille approfondie du 31/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
+    },
+    {
+      "heure": "07:01",
+      "texte": "Plateformes IDF (Hellowork, WTTJ, Jobijoba, Indeed, Glassdoor…) : ~40 annonces, 0 retenue, 8 pistes juniors à vérifier (Artefact, SNCF, Menway, ICP…)"
+    },
+    {
+      "heure": "07:01",
+      "texte": "Cabinets et sites finance : ~38 annonces lues, 0 retenue (3 ans et plus, comptable, intérim) ; pistes Fed Finance cash management débutant à vérifier"
+    },
+    {
+      "heure": "07:01",
+      "texte": "Banques et groupes : ~33 annonces lues, 0 retenue ; pistes Safran trésorerie Malakoff, Caisse d Epargne IDF à vérifier"
+    },
+    {
+      "heure": "07:01",
+      "texte": "Côte d Azur/Monaco + famille 4 IDF : ~65 pages, 0 retenue (Nexus HR Monaco comptable) ; vérification personnelle des meilleures pistes"
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
