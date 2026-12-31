@@ -1,63 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-30T06:48+01:00",
-  "maj": "2026-12-30T07:10+01:00",
+  "en_cours": true,
+  "debut": "2026-12-31T06:48+01:00",
+  "maj": "2026-12-31T06:48+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé (passage approfondi) : 2 nouvelles offres en Île-de-France (Kering Contrôleur Financier Luxury Division, Bouygues SA Auditeur Interne Groupe – date à confirmer) ; ~185 annonces ouvertes",
-  "etapes_faites": 8,
+  "etape": "Lancement : aucune piste du robot en attente ; 4 recherches parallèles en cours (IDF prioritaire)",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Hellowork",
-    "Welcome to the Jungle",
-    "Jobijoba",
-    "Meteojob",
-    "Jooble",
-    "France Travail (copies)",
-    "Talent.com (erreur)",
-    "Michael Page",
-    "Robert Half",
-    "Comptalents (via Hellowork)",
-    "Talents Finance (via Hellowork)",
-    "Approach People (via Hellowork)",
-    "Nexus HR (via Hellowork)",
-    "Junior Job Finance",
-    "Wizbii",
-    "eFinancialCareers (bloqué)",
-    "Built In",
-    "Société Générale carrières",
-    "BNP Paribas carrières",
-    "Crédit Agricole CIB (site fermé jusqu au 04/01)",
-    "BPCE (illisible)",
-    "Bouygues carrières (bloqué)",
-    "Engie carrières",
-    "EDF carrières (erreur)",
-    "Safran (erreur)",
-    "Agicap (Lever)",
-    "Sia Partners",
-    "Forvis Mazars",
-    "TotalEnergies carrières",
-    "iagora",
-    "SBM Offshore carrières",
-    "EY carrières",
-    "Spendesk carrières",
-    "Atradius",
-    "Accel job board",
-    "Jobs.makesense",
-    "emploi.paris.fr",
-    "Workable (Q Energy)",
-    "Jobintree",
-    "iteradvisors.com",
-    "Kering carrières",
-    "Dassault Systèmes carrières",
-    "Lactalis (via iagora)",
-    "Bouygues (via Wizbii)"
-  ],
-  "offres_trouvees": 2,
+  "sources_faites": [],
+  "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "06:48",
-      "texte": "Veille approfondie du 24/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
-    },
     {
       "heure": "07:11",
       "texte": "Recherches (a) et (b) : ~75 annonces ouvertes ; pistes Saint-Gobain, Balenciaga, France Télévisions, Entech, Malt à vérifier ; trésorerie : tout en 3 ans et plus ou déjà connu"
@@ -213,6 +164,10 @@
     {
       "heure": "07:10",
       "texte": "Terminé : 2 offres ajoutées avec leurs lettres (Kering Contrôleur Financier Paris 22/12 ; Bouygues SA Audit interne, date à confirmer) ; Lactalis (CDD) et LP Services (VBA/SQL) écartées ; 44 sources"
+    },
+    {
+      "heure": "06:48",
+      "texte": "Veille approfondie du 31/12 lancée : aucune piste du robot en attente ; 4 recherches parallèles (IDF prioritaire)"
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
