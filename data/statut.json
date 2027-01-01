@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2027-01-01T06:50+01:00",
-  "maj": "2027-01-01T07:05+01:00",
+  "maj": "2027-01-01T07:25+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Étapes 1 à 7 faites (4 recherches parallèles revenues) ; vérification personnelle des meilleures pistes en cours",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; aucune piste du robot ; 55 sources, ~170 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork",
@@ -55,18 +55,16 @@
     "Groupe Actual",
     "connexion-emploi",
     "climatebase",
-    "Robert Walters (bloqué)"
+    "Robert Walters (bloqué)",
+    "Club Med carrières",
+    "Alstom (via AuditFriendly)",
+    "Eutelsat (via Indeed)",
+    "Worldline (WTTJ, illisible)",
+    "Chateauform (via Jobijoba)",
+    "Engagement Jeunes"
   ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "07:09",
-      "texte": "Cabinets et sites finance (Junior Job Finance, Michael Page, Fed Finance, Hays…) : postes seniors ou intérim ; pistes Caisse d'Epargne IDF, Lactalis à vérifier"
-    },
-    {
-      "heure": "07:09",
-      "texte": "Sites carrières (BNP, SG, EDF, TotalEnergies, Kering, Bouygues…) : ~50 fiches, une vingtaine de pistes récentes bloquées à revérifier"
-    },
     {
       "heure": "07:09",
       "texte": "Côte d'Azur/Monaco et Autres métiers : 2 pistes (Kering Financial Analyst Paris, Nexus HR Finance Officer Monaco) ; marché azuréen très senior"
@@ -218,6 +216,14 @@
     {
       "heure": "07:05",
       "texte": "(d) Côte d'Azur/Monaco + autres métiers : ~31 fiches, aucune conforme ; fiches France Travail CDG Biot/Nice vides"
+    },
+    {
+      "heure": "07:22",
+      "texte": "Vérification personnelle : Chateauform (contrat non affiché), Club Med FO & Trade Finance (sans date), Alstom FP&A Cash (5-7 ans), Michael Page CDG Puteaux (ESN exigée) : aucune retenue"
+    },
+    {
+      "heure": "07:25",
+      "texte": "Fin du passage : aucune nouvelle offre vérifiée ; 55 sources consultées"
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
