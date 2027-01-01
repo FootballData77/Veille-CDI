@@ -1,65 +1,14 @@
 {
-  "en_cours": false,
-  "debut": "2026-12-31T06:48+01:00",
-  "maj": "2026-12-31T07:04+01:00",
+  "en_cours": true,
+  "debut": "2027-01-01T06:50+01:00",
+  "maj": "2027-01-01T06:50+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Terminé (passage approfondi) : aucune nouvelle offre vérifiée ; aucune piste du robot ; 53 sources, ~180 annonces ouvertes",
-  "etapes_faites": 8,
+  "etape": "Démarrage : lecture des consignes et des pistes du robot (aucune piste en attente), lancement de 4 recherches parallèles",
+  "etapes_faites": 0,
   "etapes_total": 8,
-  "sources_faites": [
-    "Hellowork",
-    "Welcome to the Jungle",
-    "Jobijoba",
-    "Meteojob",
-    "Talent.com",
-    "Indeed",
-    "Glassdoor",
-    "Jooble (illisible)",
-    "France Travail (bloqué)",
-    "JobTeaser (bloqué)",
-    "Michael Page",
-    "Robert Half",
-    "Fed Finance (via Jobijoba)",
-    "Talents Finance",
-    "Comptalents",
-    "Nexus HR",
-    "Spendesk carrières",
-    "Wizbii",
-    "eFinancialCareers",
-    "Free-work",
-    "Jobs.makesense",
-    "Agefiph emploi",
-    "BNP Paribas carrières",
-    "Société Générale (via Jobijoba)",
-    "Natixis (via Jobijoba)",
-    "TotalEnergies carrières",
-    "Junior Job Finance",
-    "Dassault Systèmes carrières",
-    "Sia Partners",
-    "KPMG",
-    "Forvis Mazars",
-    "Kyriba (via WTTJ)",
-    "Safran (erreur)",
-    "BPCE (bloqué)",
-    "Randstad",
-    "CMB Monaco",
-    "Kepler Cheuvreux",
-    "Rothschild & Co",
-    "Citi",
-    "Atradius",
-    "Flatchr",
-    "Lagardère (via Wizbii)",
-    "Groupe Casino (via Wizbii)",
-    "Hermès (via WTTJ)",
-    "Artefact (Greenhouse)",
-    "Agefiph espace emploi"
-  ],
+  "sources_faites": [],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "07:00",
-      "texte": "Recherches (c) grands groupes/banques/conseil et (d) Côte d’Azur + autres métiers : ~95 annonces ouvertes ; pistes Action Logement ONV, Belvedia (Cagnes-sur-Mer), Swan, Hays Nice ; Monaco : rien de conforme"
-    },
     {
       "heure": "07:07",
       "texte": "Vérification : Action Logement ONV, LTD, Lynx RH et Belvedia retenus (lettres rédigées) ; Emerson (Big 4 exigé), Michael Page Puteaux (3-5 ans), Saint Laurent (retirée), Monoprix (stages), Direct Assurance et Primexis (2 ans en assurance/conseil) écartés"
@@ -215,6 +164,10 @@
     {
       "heure": "07:04",
       "texte": "Vérification personnelle (Safran, Artefact, Fed Finance, Casino, Lagardère, Caisse d Epargne…) : aucune offre conforme datée ; fin du passage – aucune nouvelle offre vérifiée"
+    },
+    {
+      "heure": "06:50",
+      "texte": "Début du passage approfondi du 01/01/2027 : aucune piste du robot à vérifier ; 4 recherches parallèles lancées (IDF plateformes, cabinets/finance, grands groupes/banques/conseil, Côte d'Azur + autres métiers)."
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
