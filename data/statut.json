@@ -1,30 +1,53 @@
 {
   "en_cours": true,
   "debut": "2027-01-02T06:50+01:00",
-  "maj": "2027-01-02T06:50+01:00",
+  "maj": "2027-01-02T07:12+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Démarrage : pistes du robot (aucune en attente), lancement de 4 recherches parallèles",
-  "etapes_faites": 0,
+  "etape": "Vérification personnelle des meilleures pistes et rédaction des lettres",
+  "etapes_faites": 7,
   "etapes_total": 8,
-  "sources_faites": [],
+  "sources_faites": [
+    "Hellowork",
+    "Welcome to the Jungle",
+    "Jobijoba",
+    "Meteojob",
+    "Michael Page",
+    "Jooble",
+    "France Travail (fiches partielles)",
+    "Connexion-emploi",
+    "Artefact (Greenhouse)",
+    "Orano",
+    "EDF (erreur)",
+    "Robert Half",
+    "Curium",
+    "iBanFirst (Greenhouse)",
+    "Dassault Systèmes",
+    "Jobted",
+    "BNP Paribas carrières",
+    "Wizbii (bloqué)",
+    "JobTeaser (bloqué)",
+    "Club Med carrières",
+    "TotalEnergies carrières",
+    "Accor carrières",
+    "SmartRecruiters",
+    "Bouygues (Talentsoft)",
+    "Bouygues Construction carrières",
+    "Vinci carrières",
+    "Engie carrières",
+    "Sia Partners",
+    "Agefiph emploi",
+    "Handicap.fr",
+    "Jobleads",
+    "Builtin",
+    "KPMG Monaco",
+    "iAgora Monaco",
+    "Indeed",
+    "SAP Jobs",
+    "Junior Job Finance",
+    "Paris.fr emploi"
+  ],
   "offres_trouvees": 0,
   "journal": [
-    {
-      "heure": "07:15",
-      "texte": "Vérification : Kering Financial Analyst (comptable/consolidation), Nexus HR Finance Officer Monaco (moitié comptable), Thales (CDI non confirmé) écartés ; pistes BPCE/Lactalis/Bouygues illisibles"
-    },
-    {
-      "heure": "07:15",
-      "texte": "Fin du passage : aucune nouvelle offre vérifiée ; aucune piste du robot en attente"
-    },
-    {
-      "heure": "06:48",
-      "texte": "Démarrage du passage du 27/12 : aucune piste du robot en attente ; 4 recherches parallèles lancées"
-    },
-    {
-      "heure": "07:04",
-      "texte": "Plateformes généralistes IDF (Hellowork 75-95, WTTJ, Meteojob, Talent.com, Jobijoba, Indeed…) : ~42 fiches, quasi tout à 3 ans et plus ; 4 pistes à vérifier"
-    },
     {
       "heure": "07:04",
       "texte": "Cabinets et sites finance : ~30 fiches ; pistes Kering Cash Manager, Saint Laurent CdG Wholesale, Direct Assurance, Parlym, Hays Nice à vérifier"
@@ -168,6 +191,22 @@
     {
       "heure": "06:50",
       "texte": "Début du passage du 02/01/2027 : aucune piste du robot en attente ; 4 recherches parallèles lancées (IDF plateformes, cabinets/finance, grands groupes/banques/conseil, Côte d'Azur/Autres métiers)"
+    },
+    {
+      "heure": "07:05",
+      "texte": "Étapes 1-2 plateformes IDF (Jobijoba, WTTJ, Meteojob, Hellowork, France Travail) : ~40 fiches, 0 offre entièrement vérifiée ; pistes Chateauform, Artefact, Klépierre à revoir"
+    },
+    {
+      "heure": "07:08",
+      "texte": "Étapes 3-4 cabinets et sites finance : ~37 pages ; Michael Page CDG central (déjà écarté), Curium pourvu, Sinclair/Comptalents ≥3 ans"
+    },
+    {
+      "heure": "07:10",
+      "texte": "Étapes 5-6 grands groupes, banques, conseil : ~58 pages ; Club Med FO & Trade Finance (date inconnue), Accor Middle Office, Bouygues Bâtiment contrôleur financier à vérifier ; TotalEnergies trésorier débutant = contrat pro"
+    },
+    {
+      "heure": "07:12",
+      "texte": "Étape 7 Côte d'Azur/Monaco et Autres métiers : ~40 fiches ; KPMG Monaco CDG interne (date inconnue) ; Action Logement contrôleur financier, Lactalis CDG commercial à ouvrir"
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
