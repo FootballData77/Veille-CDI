@@ -1,10 +1,10 @@
 {
-  "en_cours": true,
+  "en_cours": false,
   "debut": "2027-01-02T06:50+01:00",
-  "maj": "2027-01-02T07:12+01:00",
+  "maj": "2027-01-02T07:40+01:00",
   "titre": "Veille approfondie – Île-de-France prioritaire et Côte d'Azur (30 jours, 4 familles)",
-  "etape": "Vérification personnelle des meilleures pistes et rédaction des lettres",
-  "etapes_faites": 7,
+  "etape": "Terminé (passage approfondi) : 3 nouvelles offres en Île-de-France (Klepierre, Bouygues Bâtiment IDF, Club Med ; 2 en date à confirmer) ; aucune piste du robot ; 58 sources, ~200 annonces ouvertes",
+  "etapes_faites": 8,
   "etapes_total": 8,
   "sources_faites": [
     "Hellowork",
@@ -16,13 +16,13 @@
     "France Travail (fiches partielles)",
     "Connexion-emploi",
     "Artefact (Greenhouse)",
-    "Orano",
-    "EDF (erreur)",
+    "Orano carrières",
+    "EDF Recrute (erreur)",
     "Robert Half",
     "Curium",
     "iBanFirst (Greenhouse)",
     "Dassault Systèmes",
-    "Jobted",
+    "Jobted (illisible)",
     "BNP Paribas carrières",
     "Wizbii (bloqué)",
     "JobTeaser (bloqué)",
@@ -37,6 +37,7 @@
     "Sia Partners",
     "Agefiph emploi",
     "Handicap.fr",
+    "Hello Handicap",
     "Jobleads",
     "Builtin",
     "KPMG Monaco",
@@ -44,18 +45,29 @@
     "Indeed",
     "SAP Jobs",
     "Junior Job Finance",
-    "Paris.fr emploi"
+    "Paris.fr emploi",
+    "Choisir le service public",
+    "La bonne alternance",
+    "Simplify",
+    "Workable (erreur)",
+    "ZipRecruiter",
+    "Sinclair Ressources (via Hellowork)",
+    "Comptalents",
+    "Nexus HR",
+    "Talents Finance",
+    "Adecco Monaco (via Jooble)",
+    "Kering carrières",
+    "Chanel (via Hellowork)",
+    "Alan (WTTJ)",
+    "KPMG France (WTTJ)",
+    "Kyriba (WTTJ)",
+    "Klepierre (via Hellowork)",
+    "Action Logement (Talentsoft, bloqué)",
+    "Lactalis (bloqué)",
+    "BPCE recrutement (bloqué)"
   ],
-  "offres_trouvees": 0,
+  "offres_trouvees": 3,
   "journal": [
-    {
-      "heure": "07:04",
-      "texte": "Cabinets et sites finance : ~30 fiches ; pistes Kering Cash Manager, Saint Laurent CdG Wholesale, Direct Assurance, Parlym, Hays Nice à vérifier"
-    },
-    {
-      "heure": "07:04",
-      "texte": "Banques, grands groupes, éditeurs, conseil : ~42 fiches ; sites BPCE/SG/Kering/Bouygues bloqués ; piste Coallia Trésorier"
-    },
     {
       "heure": "07:04",
       "texte": "Côte d'Azur/Monaco : marché très senior/comptable, aucune retenue ; Autres métiers IDF : piste BP Rives de Paris financements de projet adjoint"
@@ -207,6 +219,14 @@
     {
       "heure": "07:12",
       "texte": "Étape 7 Côte d'Azur/Monaco et Autres métiers : ~40 fiches ; KPMG Monaco CDG interne (date inconnue) ; Action Logement contrôleur financier, Lactalis CDG commercial à ouvrir"
+    },
+    {
+      "heure": "07:35",
+      "texte": "Vérification : Klepierre Group Asset Management Analyst (25/12, ~2 ans) retenue ; Bouygues Bâtiment IDF Contrôleur Financier Multi-Projets (débutant) et Club Med FO & Trade Finance (2-5 ans) retenues en date à confirmer ; Chateauform, Action Logement, Lactalis non vérifiables"
+    },
+    {
+      "heure": "07:40",
+      "texte": "Fin du passage : 3 nouvelles offres (IDF), lettres rédigées"
     }
   ],
   "fin": "2026-12-30T07:10+01:00"
